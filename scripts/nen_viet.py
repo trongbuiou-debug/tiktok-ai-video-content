@@ -10,6 +10,9 @@ nen(im, "hem", t) dán nền có chuyển động lên im. Các loại:
   vanphong công ty nhỏ: tủ hồ sơ, đồng hồ, bằng khen, bình nước, mèo thần tài          chuyện sếp và nhân viên, tăng ca
   dalat   đồi thông Đà Lạt: sương trôi, nhà gỗ, cẩm tú cầu                         đi chơi, lạnh, sương mờ
   song    miền sông nước: ghe chợ nổi, dừa nước, cầu khỉ                          đồ câu, đi chơi, mát mẻ
+  coxua   trường quay định giá đồ cổ: tủ gốm, lồng đèn, câu đối, bảng tên            khoe đồ cũ, họp báo, trao giải, chuyện lố
+  xedo    trong xe đò: cửa sổ cảnh chạy ngang, ghế nệm, rèm, quạt, bao đồ            đi đường xa, xóc, về quê, đồ mang theo
+  hutieu  quán hủ tiếu: tủ kính, nồi nước lèo bốc khói, bảng giá                    ăn uống, tin nóng, tám chuyện
 mo=0..1 làm nhạt nền cho nhân vật nổi lên. Mặt đất bắt đầu ở y khoảng 930; chừa y dưới 200 cho phụ đề."""
 import cairosvg as _cs, io as _io
 _IN = "#4E3229"; _nv = {}
@@ -134,6 +137,24 @@ def _tinh(k):
         o += _r(300, 700, 150, 130, "#B97A4B", 4, 5) + _p("M280 706 L375 620 L470 706 Z", "#A8443A", 5) + _r(354, 760, 42, 70, "#6E4630", 3, 4) + _r(314, 730, 30, 32, "#FFE7A0", 3, 3) + _r(408, 730, 30, 32, "#FFE7A0", 3, 3) + _p("M-10 840 Q200 790 380 830 Q560 790 740 840 V960 H-10 Z", "#8DBE74", 4)
         o += "".join(_c(x + a * 13, y + b * 10, 13, m, 2) for x, y, m in ((50, 890, "#8FA8F0"), (130, 910, "#C79BEA"), (590, 895, "#8FA8F0"), (676, 905, "#E9A3D0")) for a, b in ((-1, 0), (1, 0), (0, -1), (0, 1), (0, 0))) + _r(0, 940, W, 340, "#A9C98A", 0, 4) + _r(460, 846, 116, 44, "#F2D9A0", 4, 4) + _chu(518, 878, 28, "ĐÀ LẠT", "#4E3229") + _r(512, 890, 12, 50, "#7A5236", 2, 3)
         return o, _lg("dl", "#BFD9EA", "#EAF2F0")
+    if k == "coxua":
+        binh = lambda x, y, s, m, h: _p(f"M{x-14*s} {y-112*s} H{x+14*s} L{x+10*s} {y-88*s} Q{x+46*s} {y-66*s} {x+36*s} {y-30*s} Q{x+30*s} {y-8*s} {x+20*s} {y} H{x-20*s} Q{x-30*s} {y-8*s} {x-36*s} {y-30*s} Q{x-46*s} {y-66*s} {x-10*s} {y-88*s} Z", m, 4) + _p(f"M{x-34*s} {y-52*s} q{11*s} {-16*s} {22*s} 0 t{22*s} 0 t{22*s} 0", s=h, v=5)
+        o = _r(0, 0, W, 950, "#2F6F62", 0, 0) + "".join(_p(f"M{x} {y} l18 24 l-18 24 l-18 -24 Z", "#3B7F71", 0) for x in range(20, W, 76) for y in range(200, 900, 96)) + _r(0, 880, W, 70, "#7A4A2E", 0, 4)
+        for x in (52, 496):
+            o += _r(x, 420, 172, 500, "#8A5532", 8, 6) + "".join(_r(x + 14, y, 144, 138, "#F2D9A8", 4, 4) for y in (436, 594, 752)) + _p(f"M{x-12} 420 H{x+184} L{x+168} 388 H{x+4} Z", "#A86A3E", 5)
+        o += binh(102, 570, 1.0, "#E9F1F7", "#3E6FB6") + binh(176, 570, .72, "#C9694A", "#FFE1A0") + binh(136, 728, 1.05, "#7DB7A0", "#F4FFF6") + binh(108, 886, .8, "#F2B233", "#A8443A") + binh(178, 886, .95, "#E9F1F7", "#3E6FB6") + binh(546, 570, .85, "#F2B233", "#A8443A") + binh(616, 570, 1.0, "#E9F1F7", "#3E6FB6") + binh(582, 728, 1.05, "#C9694A", "#FFE1A0") + binh(544, 886, .95, "#7DB7A0", "#F4FFF6") + binh(618, 886, .75, "#E9F1F7", "#3E6FB6")
+        o += _r(214, 250, 292, 74, "#B8342F", 12, 6) + _r(224, 260, 272, 54, "none", 8, 3, 'style="stroke:#FFD640"') + _chu(360, 300, 33, "ĐỊNH GIÁ CỔ VẬT", "#FFE36B") + "".join(_r(x, 360, 46, 340, "#D93B3B", 4, 4) + "".join(_chu(x + 23, 402 + q * 62, 32, c, "#FFE36B") for q, c in enumerate(s_)) for x, s_ in ((252, ("CÀNG", "CŨ", "CÀNG", "QUÝ")), (424, ("CÀNG", "CÃI", "CÀNG", "LÌ")))).replace('font-size="32"', 'font-size="17"')
+        o += _r(0, 950, W, 330, "#B5533F", 0, 0) + "".join(_p(f"M{360+a*96} 950 L{360+a*240} 1280", s="#9A4231", v=4) for a in range(-5, 6)) + _p("M130 950 L20 1280 H700 L590 950 Z", "#D9A441", 4) + _p("M156 950 L60 1280 H660 L564 950 Z", "#C2453A", 3); return o, ""
+    if k == "xedo":
+        o = _r(0, 0, W, H, "#F3E2BE", 0, 0) + _r(0, 200, W, 50, "#D8B988", 0, 4) + "".join(_r(x, 318, 300, 260, "#9FD8EE", 26, 8) for x in (42, 378))
+        o += _r(0, 600, W, 60, "#3E8E86", 0, 4) + _r(0, 660, W, 300, "#E7CF9F", 0, 0) + "".join(_r(x, 640, 200, 320, "#C8503F", 34, 6) + _r(x + 20, 660, 160, 72, "#FFF3E0", 18, 4) + "".join(_p(f"M{x+q} 750 V950", s="#A53D30", v=5) for q in (66, 134)) for x in (20, 260, 500)) + _r(0, 950, W, 330, "#8C8F94", 0, 0) + "".join(_p(f"M0 {y} H{W}", s="#777A80", v=5) for y in (985, 1040, 1110, 1190))
+        o += "".join(_p(f"M{x} 300 q26 130 -8 290 h{s*-1*0+64} q34 -150 0 -290 Z", "#F2A33C", 5) + "".join(_p(f"M{x+q} 306 q22 130 -6 276", s="#D07F22", v=4) for q in (18, 38)) for x, s in ((34, 1), (330, 1), (636, 1))) + _r(0, 290, W, 18, "#A9825A", 4, 4); return o, ""
+    if k == "hutieu":
+        o = _r(0, 0, W, 950, "#BFE0CF", 0, 0) + "".join(_r(x + (y // 46 % 2) * 23 - 23, y, 44, 44, "#D3ECDF", 2, 2) for x in range(0, W + 46, 46) for y in range(660, 950, 46)) + _r(0, 646, W, 14, "#3F8F86", 0, 3)
+        o += _r(60, 252, 296, 78, "#D93B3B", 12, 6) + _chu(208, 306, 44, "HỦ TIẾU DÌ TƯ", "#FFE36B").replace('font-size="44"', 'font-size="37"') + _r(410, 262, 196, 214, "#FFF8E8", 8, 5) + "".join(_chu(508, 304 + q * 42, 26, s_, m) for q, (s_, m) in enumerate((("Tô nhỏ: 35", "#4E3229"), ("Tô lớn: 45", "#4E3229"), ("Thêm vua:", "#C0392B"), ("hết rồi", "#C0392B"))))
+        o += _r(54, 420, 270, 330, "#8FB7C4", 10, 6) + _r(66, 432, 246, 178, "#E8F7FA", 4, 4) + "".join(_p(f"M{x} 436 v34", s="#8D8278", v=5) + _p(f"M{x-20} 470 q20 -14 40 0 l-4 80 q-16 20 -32 0 Z", m, 4) for x, m in ((104, "#C9694A"), (160, "#D98A5C"), (216, "#C9694A"), (270, "#E0A070"))) + _r(66, 620, 246, 118, "#F2D9A8", 4, 4) + _chu(189, 694, 38, "HỦ TIẾU", "#C0392B") + _r(40, 744, 300, 206, "#B9824F", 6, 5)
+        o += _p("M430 620 H640 L622 800 H448 Z", "#C7CED3", 6) + _c(535, 620, 105, "#E9A95C", 6, 24) + _r(414, 796, 244, 154, "#A9634A", 8, 5) + _p("M500 850 q34 -60 68 0 q20 60 -34 70 q-54 -10 -34 -70 Z", "#FFB23C", 4) + _cay(676, 950, 1.0)
+        o += _gach(950, "#E7D3B4", "#D3B88F", "#8F7154"); return o, ""
     if k == "song":
         o = _r(0, 0, W, H, "url(#a)", 0, 0) + _c(170, 480, 80, "#FFF3C4", 0) + _p("M0 640 Q100 570 220 620 T460 600 T720 620 V720 H0 Z", "#6FB56C", 4) + "".join(_dua(x, 690, .5, 460, n) for x, n in ((70, 50), (520, -40), (610, 40), (690, -50))) + _r(0, 690, W, 590, "url(#b)", 0, 0) + _p("M0 690 H720", v=5)
         o += "".join(_p(f"M{x} 700 Q{x+a} {620} {x+a*2.2} {580} Q{x+a*1.2} {650} {x+12} 700 Z", "#4E9A54", 3) for x in (6, 40, 670, 700) for a in (-24, -6, 14, 30)); return o, _lg("a", "#FFB27A", "#FFE0A8") + _lg("b", "#8CCFC8", "#4F9DA8")
@@ -209,6 +230,22 @@ def nen(im, k, t=0.0, mo=.14):
         L = Image.new("RGBA", (W // 4, H // 4), (0, 0, 0, 0)); e = ImageDraw.Draw(L)
         for q in range(9): x = ((q * 47 + t * (7 + q % 3 * 4)) % 260) - 40; y = 118 + (q * 37) % 100; e.ellipse((x - 44, y - 11, x + 44, y + 13), fill=(255, 255, 255, 105))
         im.alpha_composite(L.resize((W, H), Image.BILINEAR))
+    elif k == "xedo":                     # cảnh ngoài cửa sổ chạy ngang, xe lắc nhẹ
+        for x0 in (50, 386):
+            L = Image.new("RGB", (284, 244), (159, 216, 238)); e = ImageDraw.Draw(L); e.rectangle((0, 168, 284, 244), fill=(142, 198, 112)); e.rectangle((0, 214, 284, 244), fill=(150, 150, 156))
+            for q in range(5):
+                x = (q * 130 - t * 210 + x0) % 650 - 160; e.rectangle((x + 34, 96, x + 44, 176), fill=(122, 82, 54)); e.ellipse((x, 40, x + 80, 116), fill=(78, 154, 84), outline=(78, 50, 41), width=4)
+            for q in range(3): x = (q * 217 - t * 120 + x0) % 650 - 200; e.rectangle((x, 116, x + 92, 176), fill=(255, 231, 189), outline=(78, 50, 41), width=4); e.polygon([(x - 12, 118), (x + 46, 78), (x + 104, 118)], fill=(201, 98, 63), outline=(78, 50, 41))
+            m = Image.new("L", L.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, 283, 243), 20, fill=255); im.paste(L, (x0, 326), m)
+        for x in (34, 330, 636): b = 7 * math.sin(t * 5 + x); ImageDraw.Draw(im).polygon([(x, 302), (x + 62, 302), (x + 66 + b, 450), (x + 54 + b, 588), (x - 8 + b, 588), (x + 14 + b, 450)], fill=(242, 163, 60), outline=(78, 50, 41), width=5)
+        d = ImageDraw.Draw(im)
+        for q in range(5): x = 70 + q * 146; g = 12 * math.sin(t * 4 + q * .3); d.line((x, 250, x + g, 288), fill=(78, 50, 41), width=5); d.ellipse((x + g - 17, 284, x + g + 17, 318), outline=(78, 50, 41), width=8)
+    elif k == "hutieu":
+        for q in range(7): u = (t * .42 + q / 7) % 1; X = 470 + (q * 41) % 140 + 14 * math.sin(t * 2.4 + q); r = 10 + 26 * u; Y = 606 - 210 * u; d.ellipse((X - r, Y - r, X + r, Y + r), outline=(255, 255, 255), width=6)
+        for q in range(3): h = 10 * math.sin(t * 13 + q * 2); X = 512 + q * 24; d.polygon([(X - 12, 926), (X, 868 + h), (X + 12, 926)], fill=(255, 226, 107), outline=(226, 100, 40))
+    elif k == "coxua":
+        for sx in (150, 572):
+            g = 9 * math.sin(t * 2 + sx); d.line((sx, 200, sx + g, 262), fill=(78, 50, 41), width=4); d.ellipse((sx + g - 40, 258, sx + g + 40, 336), fill=(230, 60, 52), outline=(78, 50, 41), width=5); d.arc((sx + g - 18, 258, sx + g + 18, 336), 90, 270, fill=(255, 150, 90), width=4); d.rectangle((sx + g - 18, 250, sx + g + 18, 262), fill=(255, 214, 64), outline=(78, 50, 41), width=3); d.line((sx + g, 336, sx + g * 1.6, 376), fill=(255, 214, 64), width=7)
     elif k == "song":
         _bay(im, _manh("ghe", _ghe_thuyen, 240, 124), (t * 28 + 60) % (W + 300) - 260, 640 + 4 * math.sin(t * 2))
         for q in range(16): x = (q * 97 + 26 * math.sin(t + q)) % W; y = 780 + q * 30; d.arc((x, y, x + 90, y + 18), 190, 350, fill=(224, 244, 242), width=5)

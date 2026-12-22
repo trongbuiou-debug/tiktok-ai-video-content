@@ -219,6 +219,9 @@ Gọi `nen(im, "loại", t)` ở đầu hàm cảnh. Nền tự vẽ, có vật 
 | `loto` | Sân khấu hội chợ lô tô | lộ sản phẩm, tấu hài |
 | `vanphong` | Công ty nhỏ, tủ hồ sơ, bằng khen, bình nước, mèo thần tài | sếp và nhân viên, tăng ca, phỏng vấn |
 | `dalat` | Đồi thông, sương trôi, nhà gỗ | đi chơi, trời lạnh, sương mờ |
+| `coxua` | Trường quay định giá đồ cổ, tủ gốm, lồng đèn | khoe đồ cũ, họp báo, trao giải |
+| `xedo` | Trong xe đò, cảnh chạy ngoài cửa sổ | đi đường xa, về quê, xe xóc |
+| `hutieu` | Quán hủ tiếu, tủ kính, nồi nước lèo bốc khói | ăn uống, tin nóng, tám chuyện |
 | `phong` | Phòng trọ, cửa sổ song sắt, lịch bloc, quạt máy, thằn lằn | thói quen xấu khi ở một mình, hàng xóm nghe qua vách |
 | `song` | Miền sông nước, ghe chợ nổi | đồ câu, đi chơi |
 - Mỗi video ít nhất 4 nền khác nhau. Không dùng nền trơn hay nền tia sáng trống cho quá 1 cảnh.

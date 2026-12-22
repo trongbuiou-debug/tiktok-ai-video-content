@@ -1,0 +1,5 @@
+Link sản phẩm gốc của các ví dụ (ảnh thật thuộc shop nên không kèm trong gói):
+10, 11, 12  Kính camera:        https://vt.tiktok.com/ZS9apfHyLWMvM-JCQFY/
+13          Cáp sạc bọc dù:     https://vt.tiktok.com/ZS9apfpn8PqXf-g067a/
+14          Cờ vua nam châm:    https://vt.tiktok.com/ZS9apPerLtaDd-u6A0l/
+Tải: python scripts/tai-anh-san-pham.py "LINK" -o video/thu

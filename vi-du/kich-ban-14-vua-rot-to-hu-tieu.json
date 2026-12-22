@@ -1,0 +1,166 @@
+[
+ [
+  [
+   "B",
+   "Tin nóng! Vua rớt vô tô hủ tiếu!",
+   {
+    "kieu": "la"
+   }
+  ],
+  [
+   "M",
+   "Hèn chi cục xương này nhai hoài hông mềm!",
+   {
+    "kieu": "xiu"
+   }
+  ]
+ ],
+ [
+  [
+   "A",
+   "Trẫm đang đứng yên, xe lắc một cái, trẫm bay luôn!",
+   {
+    "kieu": "nhi"
+   }
+  ],
+  [
+   "B",
+   "Còn quân hậu đâu rồi?",
+   {
+    "kieu": "thuong"
+   }
+  ],
+  [
+   "A",
+   "Nằm dưới dép bác tài!",
+   {
+    "kieu": "nhi"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Xem lại tình huống! Bàn cờ thường, đi trên xe đò!",
+   {
+    "kieu": "loa"
+   }
+  ],
+  [
+   "M",
+   "Chiếu tướng! Ủa? Quân đâu hết trơn rồi?!",
+   {
+    "kieu": "la"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Cờ vua nam châm đây! Quân hít dính lên bàn!",
+   {
+    "kieu": "loa"
+   }
+  ],
+  [
+   "M",
+   "Xe lắc nữa nè! Ủa, vua đứng yên luôn!",
+   {
+    "kieu": "la"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Hướng dẫn nhanh nè! Một, mở bàn cờ ra.",
+   {
+    "kieu": "thuong"
+   }
+  ],
+  [
+   "B",
+   "Hai, đặt quân vô từng ô. Ba, chơi xong gập lại, bỏ túi!",
+   {
+    "kieu": "thuong"
+   }
+  ],
+  [
+   "M",
+   "Bốn, lén đi hai nước!",
+   {
+    "kieu": "xiu"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Shop ghi mở ra mười ba phân, vuông vức. Gập lại, gọn trong tay!",
+   {
+    "kieu": "thuong",
+    "doc": "Sốp ghi mở ra mười ba phân, vuông vức. Gập lại, gọn trong tay!"
+   }
+  ],
+  [
+   "M",
+   "Nhỏ vầy, tui tưởng kiến chơi cờ!",
+   {
+    "kieu": "treu"
+   }
+  ],
+  [
+   "B",
+   "Quân nhỏ xíu, đừng để em bé cầm nha!",
+   {
+    "kieu": "thuong"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Khoan, để tui húp miếng hủ tiếu đã!",
+   {
+    "kieu": "treu"
+   }
+  ],
+  [
+   "A",
+   "Ủa? Sao trẫm dính vô cái muỗng?!",
+   {
+    "kieu": "nhi"
+   }
+  ],
+  [
+   "B",
+   "Tin nóng! Vua đi tắm hủ tiếu lần hai!",
+   {
+    "kieu": "la"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Cờ tui để ở giỏ hàng, đi xe đò nhớ đem theo!",
+   {
+    "kieu": "thuong"
+   }
+  ],
+  [
+   "M",
+   "Gửi cho đứa nào thua cờ là đổ thừa xe lắc!",
+   {
+    "kieu": "treu"
+   }
+  ],
+  [
+   "A",
+   "Ai cho trẫm mượn cái khăn!",
+   {
+    "kieu": "nhi"
+   }
+  ]
+ ]
+]

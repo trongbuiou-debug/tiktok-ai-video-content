@@ -1,0 +1,168 @@
+[
+ [
+  [
+   "M",
+   "Định giá giùm! Cổ vật gia truyền ba đời nè!",
+   {
+    "kieu": "loa"
+   }
+  ],
+  [
+   "B",
+   "Cái này đời nhà Quấn. Quấn bảy lớp băng keo!",
+   {
+    "kieu": "xiu"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Muốn sạc phải đứng một chân, nghiêng dây ba mươi độ!",
+   {
+    "kieu": "treu"
+   }
+  ],
+  [
+   "A",
+   "Qua trái! Lố rồi! Qua phải!",
+   {
+    "kieu": "nhi"
+   }
+  ],
+  [
+   "M",
+   "Vô được một phần trăm rồi!",
+   {
+    "kieu": "la"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Dây hở lõi rồi, bỏ đi, đừng quấn nữa!",
+   {
+    "kieu": "la"
+   }
+  ],
+  [
+   "M",
+   "Thêm lớp nữa là thành bánh tét!",
+   {
+    "kieu": "treu"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Cáp bọc dù đây! Bốn màu, một mét với hai mét!",
+   {
+    "kieu": "loa"
+   }
+  ],
+  [
+   "M",
+   "Hai mét? Nằm võng sạc luôn!",
+   {
+    "kieu": "treu"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Hướng dẫn nhanh nè! Một, đầu Type-C cắm vô củ sạc.",
+   {
+    "kieu": "thuong",
+    "doc": "Hướng dẫn nhanh nè! Một, đầu tai xi cắm vô củ sạc."
+   }
+  ],
+  [
+   "B",
+   "Hai, đầu dẹt cắm vô máy. Ba, rút thì cầm đầu, đừng giật dây!",
+   {
+    "kieu": "thuong"
+   }
+  ],
+  [
+   "M",
+   "Bốn, đưa võng!",
+   {
+    "kieu": "xiu"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Shop ghi 20W, nhớ xài củ sạc 20W mới lẹ!",
+   {
+    "kieu": "thuong",
+    "doc": "Sốp ghi hai mươi oát, nhớ xài củ sạc hai mươi oát, mới lẹ!"
+   }
+  ],
+  [
+   "M",
+   "Củ sạc cổ của tui cắm hông vừa!",
+   {
+    "kieu": "la"
+   }
+  ],
+  [
+   "B",
+   "Phải củ có lỗ Type-C, ông đồ cổ ơi!",
+   {
+    "kieu": "treu",
+    "doc": "Phải củ có lỗ tai xi, ông đồ cổ ơi!"
+   }
+  ]
+ ],
+ [
+  [
+   "A",
+   "Khoan! Cổ vật thiệt là ổng kìa!",
+   {
+    "kieu": "nhi"
+   }
+  ],
+  [
+   "B",
+   "Gấu đời cũ, hơi lì, còn xài được. Ba ngàn!",
+   {
+    "kieu": "xiu"
+   }
+  ],
+  [
+   "M",
+   "Ba ngàn?! Tui có kèm cái nón mà!",
+   {
+    "kieu": "la"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Cáp tui để ở giỏ hàng, coi đúng cổng máy nha!",
+   {
+    "kieu": "thuong"
+   }
+  ],
+  [
+   "M",
+   "Gửi cho đứa nào còn xài dây sạc bánh tét!",
+   {
+    "kieu": "treu"
+   }
+  ],
+  [
+   "A",
+   "Ba ngàn hả? Tui mua ổng!",
+   {
+    "kieu": "nhi"
+   }
+  ]
+ ]
+]

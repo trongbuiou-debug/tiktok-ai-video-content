@@ -1,6 +1,6 @@
 # Gói skill tạo video TikTok: Bông và Mít
 
-**Phiên bản: 1.3** (đóng gói ngày 22/12/2026)
+**Phiên bản: 1.4** (đóng gói ngày 22/12/2026)
 
 Gói này là bản sao độc lập, giúp một AI khác (Antigravity, Cursor, Codex...) làm được video cùng phong cách. Xóa lúc nào cũng được, không ảnh hưởng đến Claude hay project gốc.
 
@@ -12,7 +12,7 @@ Gói này là bản sao độc lập, giúp một AI khác (Antigravity, Cursor,
 | `scripts/tai-video-tiktok.py` | Tải video từ link TikTok |
 | `scripts/tai-anh-san-pham.py` | Tải tên và ảnh thật của sản phẩm từ link TikTok Shop |
 | `scripts/loc_tu.py` | Lọc từ nhạy cảm trong lời thoại và chữ trên hình, tự chạy trước khi dựng |
-| `scripts/nen_viet.py` | 9 nền Việt Nam có chuyển động, tự vẽ |
+| `scripts/nen_viet.py` | 12 nền Việt Nam có chuyển động, tự vẽ |
 | `scripts/lam-video.py` | Tạo giọng đọc, vẽ hình, ghép âm thanh thành video |
 | `scripts/` (các file còn lại) | Phần vẽ gấu, giọng đọc, nhạc, hiệu ứng mà `lam-video.py` gọi tới |
 | `so-kich-ban.md` | Sổ các kịch bản đã làm, để video sau không lặp hook và trò đùa |
@@ -20,7 +20,7 @@ Gói này là bản sao độc lập, giúp một AI khác (Antigravity, Cursor,
 | `hook-va-am-thanh.md` | Ngân hàng câu hook cà khịa, âm thanh đang trend, nguồn và bản quyền |
 | `scripts/am_thanh.py` | Kho hiệu ứng âm thanh tự tạo. Chạy không kèm gì để xem danh sách, kèm tên thư mục để xuất mp3 |
 | `am-thanh/giong/` | Câu chêm hài bằng giọng máy |
-| `vi-du/` | 8 kịch bản và 8 bộ cảnh. Bộ 12 đúng chuẩn mới nhất (dưới 1 phút, có hướng dẫn dùng nhanh, khung cận, ảnh thật). Chỉ chép cách vẽ và cách gọi hàm, không chép cốt truyện. Bộ 11 dài 80 giây nên phải thêm `--toi-da 90` khi dựng. Các bộ cũ hơn viết trước bộ lọc từ nhạy cảm, có thể phải đổi vài câu |
+| `vi-du/` | 10 kịch bản và 10 bộ cảnh. Bộ 12, 13, 14 đúng chuẩn mới nhất (dưới 1 phút, có hướng dẫn dùng nhanh, khung cận, ảnh thật). Chỉ chép cách vẽ và cách gọi hàm, không chép cốt truyện. Bộ 11 dài 80 giây nên phải thêm `--toi-da 90` khi dựng. Các bộ cũ hơn viết trước bộ lọc từ nhạy cảm, có thể phải đổi vài câu |
 | `nhan-vat/kieu-D.png` | Hình chuẩn của nhân vật kiểu D |
 | `phan-tich/` | Báo cáo phong cách kênh mẫu |
 | `giong-mau/` | Giọng mẫu: Mỹ Duyên (Bông), Đức Trí (Mít) |
@@ -94,12 +94,13 @@ Khi có bản mới: vào thư mục đó, chạy `git pull`.
 
 ## Lưu ý
 
-- Ví dụ 10, 11 và 12 cần ảnh thật: chạy `tai-anh-san-pham.py` với link trong `vi-du/kich-ban-10-den-12-nguon.txt` trước khi dựng. Các ví dụ cũ dùng hình vẽ minh họa. Thông số phải lấy từ nhãn thật, không để AI tự nghĩ ra.
+- Ví dụ 10 đến 14 cần ảnh thật: chạy `tai-anh-san-pham.py` với link trong `vi-du/kich-ban-10-den-14-nguon.txt` trước khi dựng. Các ví dụ cũ dùng hình vẽ minh họa. Thông số phải lấy từ nhãn thật, không để AI tự nghĩ ra.
 - Video tải từ kênh khác chỉ để học cách làm, không đăng lại.
 - Mỗi lần tạo giọng cho kết quả hơi khác nhau, nên nghe lại trước khi đăng.
 
 ## Lịch sử phiên bản
 
+- **1.4** (22/12/2026): Thêm 3 nền: trường quay đồ cổ, trong xe đò, quán hủ tiếu. Thêm ví dụ 13 (cáp sạc, định giá cổ vật) và 14 (cờ vua nam châm, tin nóng vua rớt vô tô hủ tiếu).
 - **1.3** (22/12/2026): Tốc độ 1x, tối đa 1 phút, mỗi video một hook và kịch bản khác hẳn, có hướng dẫn dùng nhanh 3 bước, ảnh sản phẩm thật xuyên suốt, 9 nền Việt Nam, khung hình né giao diện TikTok, bộ lọc từ nhạy cảm, hiệu ứng nhỏ hơn lời thoại, ví dụ 10, 11, 12.
 - **1.2** (22/12/2026): Theo góp ý người xem: hook cà khịa 3 giây đầu, lời cãi nhau thay cho giảng bài, nhịp 1.2x, kho hơn 50 hiệu ứng âm thanh tự tạo và 10 câu chêm, hiệu ứng meme, ngân hàng câu hook kèm nguồn, ví dụ 07 và 09.
 - **1.1** (22/12/2026): Học thêm kênh chamdacungtom: cốt truyện 5 dòng, 7 kiểu chuyển cảnh, 12 biểu cảm, máy quay, nhân vật mini, nhân vật má, nhạc theo cảm xúc, dựng hình nhanh hơn nhờ chạy song song, ví dụ 06.
