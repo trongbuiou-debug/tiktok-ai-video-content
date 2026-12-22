@@ -1,6 +1,6 @@
 # Gói skill tạo video TikTok: Bông và Mít
 
-**Phiên bản: 1.4** (đóng gói ngày 22/12/2026)
+**Phiên bản: 1.5** (đóng gói ngày 22/12/2026)
 
 Gói này là bản sao độc lập, giúp một AI khác (Antigravity, Cursor, Codex...) làm được video cùng phong cách. Xóa lúc nào cũng được, không ảnh hưởng đến Claude hay project gốc.
 
@@ -100,6 +100,7 @@ Khi có bản mới: vào thư mục đó, chạy `git pull`.
 
 ## Lịch sử phiên bản
 
+- **1.5** (22/12/2026): Luật kịch bản chặt (bỏ tình tiết thừa, lặp, không dính sản phẩm) và cách nhấn câu bật cười bằng CHOT: dừng, zoom, phụ đề to, nhạc im. Viết lại ví dụ 13 và 14 theo luật này.
 - **1.4** (22/12/2026): Thêm 3 nền: trường quay đồ cổ, trong xe đò, quán hủ tiếu. Thêm ví dụ 13 (cáp sạc, định giá cổ vật) và 14 (cờ vua nam châm, tin nóng vua rớt vô tô hủ tiếu).
 - **1.3** (22/12/2026): Tốc độ 1x, tối đa 1 phút, mỗi video một hook và kịch bản khác hẳn, có hướng dẫn dùng nhanh 3 bước, ảnh sản phẩm thật xuyên suốt, 9 nền Việt Nam, khung hình né giao diện TikTok, bộ lọc từ nhạy cảm, hiệu ứng nhỏ hơn lời thoại, ví dụ 10, 11, 12.
 - **1.2** (22/12/2026): Theo góp ý người xem: hook cà khịa 3 giây đầu, lời cãi nhau thay cho giảng bài, nhịp 1.2x, kho hơn 50 hiệu ứng âm thanh tự tạo và 10 câu chêm, hiệu ứng meme, ngân hàng câu hook kèm nguồn, ví dụ 07 và 09.

@@ -25,6 +25,9 @@ nen_noi = np.clip(em(noi, .25) * 1.6, 0, 1)                         # nhỏ dầ
 sfx *= LUC_NGHI + (LUC_NOI - LUC_NGHI) * nen_noi
 to_ = np.sqrt(np.maximum(em(sfx ** 2, .12), 0)); sfx *= np.minimum(1, TRAN / (to_ + 1e-9))   # chặn cú đập nào vọt lên
 nhac = doc(D + "/music.wav"); nhac = np.pad(nhac, (0, max(0, n - len(nhac))))[:n]
+im_ = np.ones(n)                                                    # nhạc im phăng phắc sau câu bật cười
+for a, b in TL.get("lang", []): im_[int(a * SR):int((b - .08) * SR)] = 0
+nhac *= em(im_, .06)
 keu = np.clip(np.sqrt(np.maximum(em(sfx ** 2, .15), 0)) / .1, 0, 1)
 y = vo + sfx + nhac * .17 * (1 - .45 * noi) * (1 - .6 * keu)
 y = np.tanh(y * 1.25) / 1.25 * 1.1

@@ -17,29 +17,6 @@
  ],
  [
   [
-   "A",
-   "Trẫm đang đứng yên, xe lắc một cái, trẫm bay luôn!",
-   {
-    "kieu": "nhi"
-   }
-  ],
-  [
-   "B",
-   "Còn quân hậu đâu rồi?",
-   {
-    "kieu": "thuong"
-   }
-  ],
-  [
-   "A",
-   "Nằm dưới dép bác tài!",
-   {
-    "kieu": "nhi"
-   }
-  ]
- ],
- [
-  [
    "B",
    "Xem lại tình huống! Bàn cờ thường, đi trên xe đò!",
    {
@@ -56,8 +33,17 @@
  ],
  [
   [
+   "A",
+   "Trẫm đứng hông vững, xe lắc là trẫm bay!",
+   {
+    "kieu": "nhi"
+   }
+  ]
+ ],
+ [
+  [
    "B",
-   "Cờ vua nam châm đây! Quân hít dính lên bàn!",
+   "Cờ vua nam châm đây! Quân bám bàn như Mít bám má!",
    {
     "kieu": "loa"
    }
@@ -83,13 +69,6 @@
    "Hai, đặt quân vô từng ô. Ba, chơi xong gập lại, bỏ túi!",
    {
     "kieu": "thuong"
-   }
-  ],
-  [
-   "M",
-   "Bốn, lén đi hai nước!",
-   {
-    "kieu": "xiu"
    }
   ]
  ],
@@ -153,13 +132,6 @@
    "Gửi cho đứa nào thua cờ là đổ thừa xe lắc!",
    {
     "kieu": "treu"
-   }
-  ],
-  [
-   "A",
-   "Ai cho trẫm mượn cái khăn!",
-   {
-    "kieu": "nhi"
    }
   ]
  ]

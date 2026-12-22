@@ -3,19 +3,20 @@ Cú lật: vua nam châm dính vô muỗng inox rồi đi tắm hủ tiếu lầ
 import os
 GOI = os.environ["GOI_SKILL"]; VD = os.environ["THU_MUC_VIDEO"]
 TEN_PHU = "Đức vua"
-NGHI = {(0, 1): .4, (0, "cuoi"): .1, (1, 1): .1, (1, 2): .1, (1, "cuoi"): .15, (2, 1): .15, (2, "cuoi"): .35, (3, "cuoi"): .15, (4, 1): .15, (4, "cuoi"): .2, (5, 1): .1, (6, 1): .2, (6, 2): .3, (7, 2): .15, (7, "cuoi"): .7}
-CHUYEN = {1: ("lao", {"x": 330, "y": 860}), 2: "lia", 3: "lia", 4: "cat", 5: "cat", 6: "lia", 7: ("tron", {"x": 360, "y": 800})}
-NHAC = {0: "bua", 2: "cang", 3: "hung", 4: "vui", 5: "vui", 6: "bua"}
+NGHI = {(0, 1): .35, (1, 1): .1, (3, 1): .1, (4, 1): .1, (4, "cuoi"): .1, (5, 1): .1, (6, 1): .15, (6, 2): .3, (7, "cuoi"): .6}
+CHOT = {(0, 1): (.95, 540, 900), (1, 1): (.75, 360, 850), (2, 0): (.6, 440, 780), (5, 1): (.75, 360, 800), (6, 1): (.6, 400, 800), (6, 2): (1.0, 385, 880)}
+CHUYEN = {1: "lia", 2: ("lao", {"x": 360, "y": 1000}), 3: "lia", 4: "cat", 5: "cat", 6: "lia", 7: ("tron", {"x": 360, "y": 800})}
+NHAC = {0: "bua", 1: "cang", 3: "hung", 4: "vui", 5: "vui", 6: "bua"}
 AN_PHU_DE = {(0, 0)}
-MEME = [(0, 0, "hủ", "dap", .4, 330, 860), (0, 1, ("cuoi", -.1), "dap", .3, 540, 900), (2, 1, "Ủa?", "xam", .5, 360, 760), (3, 1, "Ủa,", "dap", .35, 360, 760), (4, 2, "lén", "dap", .35, 440, 860), (6, 1, "dính", "dap", .35, 400, 760), (6, 2, "Vua", "chop", .2), (7, 2, 0, "dap", .35, 330, 900)]
-TIENG = [(0, 0, 0, "bao_dong", .7), (0, 0, "rớt", "huyt_xuong", .8), (0, 0, "hủ", "nuoc"), (0, 0, ("cuoi", 0), "boom"), (0, 1, "cục", "rop"), (0, 1, "nhai", "rop"), (0, 1, ("cuoi", .03), "keng"),
-         (1, 0, 0, "pop"), (1, 0, "lắc", "boing"), (1, 0, "bay", "huyt_len"), (1, 1, 0, "nghi", .6), (1, 2, "dưới", "phich"), (1, 2, ("cuoi", 0), "bum"),
-         (2, 0, 0, "dung_dia", .7), (2, 0, "xe", "ken", .5), (2, 1, "tướng!", "dam", .8), (2, 1, ("tướng!", .3), "no", .7), (2, 1, "Ủa?", "ngo"), (2, 1, ("cuoi", .05), "clink"),
-         (3, 0, -.2, "thien_than"), (3, 0, "nam", "tada", .7), (3, 0, "hít", "click", 1.2), (3, 1, 0, "ken", .5), (3, 1, "Ủa,", "nghi", .8), (3, 1, ("cuoi", 0), "thang", .7),
-         (4, 0, "Một,", "ding"), (4, 0, "mở", "whoosh", .7), (4, 1, "Hai,", "ding"), (4, 1, "từng", "click", 1.2), (4, 1, "Ba,", "ding"), (4, 1, "gập", "phich", .7), (4, 1, "túi!", "vut"), (4, 2, "lén", "hihi"), (4, 2, ("cuoi", 0), "buzz", .7),
-         (5, 0, "mười", "lap_lanh"), (5, 0, "gập", "vut"), (5, 1, "kiến", "hihi"), (5, 1, ("cuoi", 0), "quac"), (5, 2, "đừng", "buzz", .7),
-         (6, 0, "húp", "slurp"), (6, 1, 0, "dun_dun", .8), (6, 1, "dính", "clink"), (6, 2, -.22, "huyt_xuong", .7), (6, 2, "tắm", "nuoc"), (6, 2, ("cuoi", 0), "g_que"),
-         (7, 0, "giỏ", "kaching"), (7, 1, "thua", "ngo", .7), (7, 1, "lắc!", "boing"), (7, 2, 0, "drip"), (7, 2, "khăn!", "vut"), (7, 2, ("cuoi", .1), "g_cuoi", .8)]
+MEME = [(0, 0, "hủ", "dap", .4, 330, 860), (3, 0, "Mít", "dap", .35, 300, 1000), (3, 1, "Ủa,", "dap", .35, 360, 760), (6, 2, "Vua", "chop", .2)]
+TIENG = [(0, 0, 0, "bao_dong", .7), (0, 0, "rớt", "huyt_xuong", .8), (0, 0, "hủ", "nuoc"), (0, 0, ("cuoi", 0), "boom"), (0, 1, "cục", "rop"), (0, 1, "nhai", "rop"), (0, 1, ("cuoi", .05), "keng", 1.2), (0, 1, ("cuoi", .45), "g_que"),
+         (1, 0, 0, "dung_dia", .7), (1, 0, "xe", "ken", .5), (1, 1, "tướng!", "dam", .8), (1, 1, ("tướng!", .3), "no", .7), (1, 1, "Ủa?", "ngo"), (1, 1, ("cuoi", .05), "clink"), (1, 1, ("cuoi", .35), "bum", 1.2),
+         (2, 0, 0, "pop"), (2, 0, "lắc", "boing"), (2, 0, "bay!", "huyt_len"), (2, 0, ("cuoi", .1), "quac"),
+         (3, 0, -.2, "thien_than"), (3, 0, "nam", "tada", .7), (3, 0, "bám", "click", 1.2), (3, 0, "Mít", "chut"), (3, 1, 0, "ken", .5), (3, 1, "Ủa,", "nghi", .8), (3, 1, ("cuoi", 0), "thang", .7),
+         (4, 0, "Một,", "ding"), (4, 0, "mở", "whoosh", .7), (4, 1, "Hai,", "ding"), (4, 1, "từng", "click", 1.2), (4, 1, "Ba,", "ding"), (4, 1, "gập", "phich", .7), (4, 1, "túi!", "vut"), (4, 1, ("cuoi", 0), "lap_lanh", .7),
+         (5, 0, "mười", "lap_lanh"), (5, 0, "Gập", "vut"), (5, 1, "kiến", "hihi"), (5, 1, ("cuoi", .05), "bonk"), (5, 1, ("cuoi", .35), "hihi", 1.2), (5, 2, "đừng", "buzz", .7),
+         (6, 0, "húp", "slurp"), (6, 1, 0, "dun_dun", .8), (6, 1, "dính", "clink"), (6, 1, ("cuoi", .05), "boing", 1.2), (6, 2, -.22, "huyt_xuong", .7), (6, 2, "tắm", "nuoc"), (6, 2, ("cuoi", .05), "boom"), (6, 2, ("cuoi", .4), "g_cuoi"),
+         (7, 0, "giỏ", "kaching"), (7, 1, "thua", "ngo", .7), (7, 1, "lắc!", "boing")]
 exec(open(os.path.join(GOI, "scripts", "engine.py"), encoding="utf-8").read())
 INK5 = C["ink"]; SP = "sp_01.png"; MO_TA = "Ảnh thật, thông tin theo mô tả của shop"
 # mép món hàng đo trên ảnh gốc 630x630
@@ -95,15 +96,8 @@ def S0(t, ss):    # hook: vua rớt vô tô hủ tiếu, đưa tin trực tiếp
         to(im, 300, 1005, 320, False); to(im, 300, 1005, 320); khoi(im, 300, 900, t, 3); n = 9 * math.sin(t * 16); quan(im, 490, 955 + n * .5, 190, "vua", t, "gian", 62 + n, noi=0); tay_gau(im, 640, 1150, 462, 1015, 44, "M"); label(im, "NHAI NHẦM ĐỨC VUA!", 360, 400, C["orange"], t, 58, -3, delay=luc(1, "cục")); truc_tiep(im, t)
     mic(im, 235, 960, .55, 20); gap_mat(im, 560, 610, 125, t, "so", -1, 5); return may_quay(im, 1 + .008 * t, 360, 760, rung(t, rot_, .3, 16))
 
-def S1(t, ss):    # phỏng vấn đức vua
-    im = khung(); s1 = ss[1] - .06; s2 = ss[2] - .06; nen(im, "hutieu", t + 3); lac = luc(0, "lắc"); bay = luc(0, "bay")
-    if t < s2:
-        hb = B(im, 160, 1185, 410, t, "normal" if t < s1 else "shock", arms=(30, 112), face=0, turn=1, look=(2, -1)); ban_an(im); to(im, 480, 1000, 360, False); y = 815 - 90 * max(0, math.sin(math.pi * min(1, max(0, (t - bay) / .5)))); quan(im, 465 + (18 * math.sin(t * 30) if lac < t < lac + .5 else 0), y, 440, "vua", t, "gian" if t < lac else "so", 5 * math.sin(t * 4), soi_=True, noi=speaking("A", GT)); to(im, 480, 1000, 360); mic(im, 320, 940, .75, 30); toe(im, 465, 900, t, bay)
-        gap_mat(im, 120, 610, 130, t, "mo", 1, -5); label(im, "NHÂN CHỨNG: ĐỨC VUA", 360, 396, C["blue"], t, 54, -3, delay=.15) if t < s1 else label(im, "TÌM QUÂN HẬU!!!", 360, 396, C["red"], t, 62, 3, delay=s1 + .1); truc_tiep(im, t, x=580, y=490); return im
-    ban_an(im, 1130, (178, 120, 74)); quan(im, 420, 985, 300, "hau", t, "so", 78 + 3 * math.sin(t * 20)); dep(im, 330, 860 + 8 * math.sin(t * 7), 1.9, 74); quan(im, 120, 890, 330, "vua", t, "gian", -4 + 4 * math.sin(t * 12), soi_=True, noi=speaking("A", GT)); gap_mat(im, 610, 650, 130, t, "so", -1, 5); label(im, "DƯỚI DÉP BÁC TÀI!", 360, 396, C["orange"], t, 62, -4, delay=luc(2, "dưới")); return im
-
 QUAN = [("vua", 0), ("tot", 0), ("ma", 1), ("hau", 1), ("tot", 1), ("tot", 0), ("ma", 0), ("tot", 1)]
-def S2(t, ss):    # tua lại: bàn cờ thường trên xe đò, xóc một cái là bay
+def S1(t, ss):    # tua lại: bàn cờ thường trên xe đò, xóc một cái là bay
     im = khung(); s1 = ss[1] - .08; ct = luc(1, "tướng!"); xoc = ct + .28; ua = luc(1, "Ủa?"); nen(im, "xedo", t); b = 7 * math.sin(t * 17)
     B(im, 150, 1290 + b, 370, t, "normal" if t < xoc else "shock", arms=(30, 40) if t < xoc else (112, 112), face=0, turn=1, look=(2, 0 if t < xoc else -2)); M(im, 560, 1290 - b, 380, t, ("smug" if t < s1 else "brave") if t < xoc else "panic", arms=(40 if t < s1 or t > xoc else 96, 40 if t < xoc else 112), face=0, turn=-1, look=(-2, 0 if t < xoc else -2), rot=0 if t < xoc else 5 * math.sin(t * 15))
     d = ImageDraw.Draw(im); d.rounded_rectangle((120, 1120, 610, 1160), 12, fill=(214, 150, 96), outline=INK5, width=6); d.rectangle((150, 1160, 580, 1560), fill=(166, 106, 66), outline=INK5, width=6); ban_co(im, 360, 1076 + b * .4, 330, 0 if t < xoc else 5)
@@ -117,12 +111,18 @@ def S2(t, ss):    # tua lại: bàn cờ thường trên xe đò, xóc một cá
     else: label(im, "CHIẾU... CÁI SÀN XE", 360, 396, C["blue"], t, 56, 3, delay=ua)
     return may_quay(im, 1.03, 360, 760, rung(t, xoc, .5, 26))
 
+def S2(t, ss):    # phỏng vấn đức vua: vì sao bay
+    im = khung(); nen(im, "hutieu", t + 3); lac = luc(0, "lắc"); bay = luc(0, "bay!")
+    B(im, 160, 1185, 410, t, "normal" if t < bay else "shock", arms=(30, 112), face=0, turn=1, look=(2, -1)); ban_an(im); to(im, 480, 1000, 360, False); y = 815 - 90 * max(0, math.sin(math.pi * min(1, max(0, (t - bay) / .5)))); quan(im, 480 + (18 * math.sin(t * 30) if lac < t < lac + .5 else 0), y, 440, "vua", t, "gian" if t < lac else "so", 5 * math.sin(t * 4), soi_=True, noi=speaking("A", GT)); to(im, 480, 1000, 360); mic(im, 320, 940, .75, 30); toe(im, 480, 900, t, bay)
+    gap_mat(im, 120, 610, 130, t, "mo", 1, -5); label(im, "NHÂN CHỨNG: ĐỨC VUA", 360, 396, C["blue"], t, 54, -3, delay=.15); truc_tiep(im, t, x=580, y=490) if not dang_chot(GT) else None; return im
+
 def S3(t, ss):    # lộ hàng thật, xe lắc mà quân đứng yên
-    im = khung(); s1 = ss[1] - .06; hit = luc(0, "hít")
+    im = khung(); s1 = ss[1] - .06; hit = luc(0, "bám"); ma = luc(0, "như")
     if t < s1:
         nen(im, "loto", t, .04); tia_nhan(im, max(0, 1 - t / .7), 360, 720, r=330, t=t); dan_sp(im, BAN(425), 362, 725 + 7 * math.sin(t * 2.4), 2 * math.sin(t * 1.8), ease_out_back((t + .08) / .4))
-        B(im, 130, 1295, 300, t, "happy", arms=(20, 120), face=0, turn=1, look=(1, -2)); M(im, 590, 1295, 290, t, "shock" if t < hit else "love", arms=(60, 60), face=0, turn=-1, look=(-1, -2))
-        label(im, "CỜ VUA NAM CHÂM", 360, 362, C["green"], t, 62, -3, delay=.12) if t < hit else label(im, "QUÂN HÍT DÍNH LÊN BÀN", 360, 362, C["orange"], t, 52, 3, delay=hit); small_caption(im, MO_TA, 360, 436, t, .25); return may_quay(im, 1 + .2 * max(0, 1 - t / .4), 360, 700)
+        if t < ma: B(im, 130, 1295, 300, t, "happy", arms=(20, 120), face=0, turn=1, look=(1, -2)); M(im, 590, 1295, 290, t, "shock" if t < hit else "love", arms=(60, 60), face=0, turn=-1, look=(-1, -2))
+        else: x = kf(t, (ma, 590), (ma + .3, 425)); A(im, 195, 1300, 350, t, "shock", arms=(40, 40), face=0, turn=1, look=(2, 0), rot=-6 * min(1, (t - ma) / .3)); M(im, x, 1290, 290, t, "love", arms=(116, 40), face=0, turn=-1, look=(-2, 0), rot=-14); B(im, 640, 1295, 250, t, "laugh", arms=(100, 20), face=0, turn=-1)
+        label(im, "CỜ VUA NAM CHÂM", 360, 362, C["green"], t, 62, -3, delay=.12) if t < hit else label(im, "CÓ NAM CHÂM, BÁM BÀN", 360, 362, C["orange"], t, 52, 3, delay=hit); small_caption(im, MO_TA, 360, 436, t, .25); return may_quay(im, 1 + .2 * max(0, 1 - t / .4), 360, 700)
     nen(im, "xedo", t); ua = luc(1, "Ủa,"); b = (20 if t < ua else 8) * math.sin(t * 21); B(im, 130, 1290 + b, 350, t, "laugh", arms=(100, 40), face=0, turn=1, look=(1, 0), rot=b * .4); M(im, 580, 1290 - b, 370, t, "brave" if t < ua else "shock", arms=(100, 100), face=0, turn=-1, look=(-2, -1), rot=-b * .5)
     dan_sp(im, BAN(400), 360, 720 + b * .5, b * .22); label(im, "LẮC NỮA! LẮC NỮA!", 360, 392, C["red"], t, 60, -4, delay=ss[1]) if t < ua else label(im, "VUA ĐỨNG YÊN LUÔN!", 360, 392, C["green"], t, 58, -3, delay=ua)
     return may_quay(im, 1.03, 360, 760, (b * .6, 0))
@@ -137,9 +137,7 @@ def tui(im, y=930):      # túi quần
     if "tq" not in _nv: _nv["tq"] = _svg(_r(0, 0, 900, 700, "#5B87B8", 0, 0) + "".join(_p(f"M{x} 0 V700", s="#4F79A8", v=3) for x in range(0, 900, 16)) + _p("M0 8 H900", s="#3D6592", v=16) + _p("M260 60 H680 V330 Q470 420 260 330 Z", "#6E9DCB", 7) + _p("M276 78 H664 V320 Q470 402 276 320 Z", s="#F4B64C", v=5, them='stroke-dasharray="16 11"') + _c(270, 66, 11, "#E2A04A", 4) + _c(670, 66, 11, "#E2A04A", 4), 900, 700)
     dan_sp(im, _nv["tq"], 425, y + 290)
 def S4(t, ss):    # hướng dẫn nhanh: mở, đặt, gập bỏ túi; bước 4 đi lén
-    im = khung(); h2 = ss[1] - .05; b3 = luc(1, "Ba,") - .05; dl = ss[2] - .06
-    if t > dl:
-        nen(im, "xedo", t + 3, .2); B(im, 130, 1290, 350, t, "normal" if t < dl + 1.3 else "angry", arms=(20, 20), face=0, turn=-2 if t < dl + 1.3 else 2, look=(-2, -1) if t < dl + 1.3 else (2, 0)); M(im, 560, 1290, 400, t, "smug", arms=(40, 40), face=0, turn=-1, look=(-2, 1), rot=3 * math.sin(t * 9)); dan_sp(im, BAN(330), 330, 690, 0); u = (t - dl) * 2.1 % 1; x = 470 - 130 * u; y = 640 - 60 * math.sin(math.pi * u); quan(im, x, y, 120, "ma", t, None, 0, True); tay_gau(im, 660, 1040, x + 62, y + 46, 42, "M"); label(im, "4. LÉN ĐI 2 NƯỚC!", 360, 392, C["red"], t, 64, -4, delay=luc(2, "lén")); return im
+    im = khung(); h2 = ss[1] - .05; b3 = luc(1, "Ba,") - .05
     n = 1 if t < h2 else (2 if t < b3 else 3); nen(im, "caphe", t, .3); d = ImageDraw.Draw(im); d.rounded_rectangle((-40, 1090, 880, 1560), 20, fill=(196, 134, 82), outline=INK5, width=6)
     if n == 1:
         m = luc(0, "mở"); k = (t - m) / .35
@@ -168,7 +166,7 @@ def mui_ten(im, a, b, chu, k, lech=(0, 0)):      # mũi tên hai đầu ghi kíc
 def S5(t, ss):    # kích thước thật, kiến chơi cờ, lưu ý em bé
     im = khung(); s1 = ss[1] - .06; s2 = ss[2] - .06
     if t < s1:
-        nen(im, "loto", t, .04); g = luc(0, "gập") - .08; k = luc(0, "mười")
+        nen(im, "loto", t, .04); g = luc(0, "Gập") - .08; k = luc(0, "mười")
         if t < g:
             dan_sp(im, BAN(340), 385, 660, 0); mui_ten(im, (145, 768), (548, 878), "13 cm", (t - k + .1) / .3, (0, 4)); mui_ten(im, (100, 705), (200, 495), "13 cm", (t - k - .15) / .3, (-10, 0)); label(im, "SHOP GHI: 13 x 13 CM", 360, 362, C["yellow"], t, 56, -3, delay=.12)
         else:
@@ -191,14 +189,10 @@ def S6(t, ss):    # cú lật: vua nam châm dính muỗng, tắm hủ tiếu l�
     label(im, "VUA TẮM LẦN HAI!", 360, 396, C["red"], t, 66, -4, delay=luc(2, "Vua")); truc_tiep(im, t, y=500) if t > tam else None; return may_quay(im, 1.02, 360, 760, rung(t, tam, .35, 18))
 
 def S7(t, ss):    # chốt đơn
-    im = khung(); nen(im, "xedo", t + 8); g = ss[1] - .1; b2 = ss[2] - .06; b = 6 * math.sin(t * 15)
-    dan_sp(im, BAN(385), 362, 690 + b * .5, 1.5 * math.sin(t * 2), ease_out_back((t + .02) / .35)); B(im, 140, 1300 + b, 335, t, "happy" if t < g else "laugh", arms=(20, 100 + 8 * math.sin(t * 7)), face=0, turn=1); M(im, 580, 1300 - b, 340, t, "normal" if t < g else ("brave" if t < b2 else "smug"), arms=(40, 45), face=0, turn=-1, look=(-2, -1) if t < g else (0, 0), rot=3 * math.sin(t * 6)); d = ImageDraw.Draw(im); cart(d, 640, 500, .6, t) if t < g else None
-    if t > b2 - .15:
-        y = kf(t, (b2 - .15, 1500), (b2 + .15, 985)); quan(im, 362, y, 330, "vua", t, "gian", 5 * math.sin(t * 16), soi_=True, noi=speaking("A", GT)); d = ImageDraw.Draw(im)
-        for q in range(4): u = (t * 1.7 + q / 4) % 1; X = 290 + q * 48; Y = y + 40 + 120 * u; d.ellipse((X - 8, Y - 12, X + 8, Y + 12), fill=(240, 183, 101), outline=INK5, width=3)
+    im = khung(); nen(im, "xedo", t + 8); g = ss[1] - .1; b = 6 * math.sin(t * 15)
+    dan_sp(im, BAN(385), 362, 690 + b * .5, 1.5 * math.sin(t * 2), ease_out_back((t + .02) / .35)); B(im, 140, 1300 + b, 335, t, "happy" if t < g else "laugh", arms=(20, 100 + 8 * math.sin(t * 7)), face=0, turn=1); M(im, 580, 1300 - b, 340, t, "normal" if t < g else "brave", arms=(40, 45), face=0, turn=-1, look=(-2, -1) if t < g else (0, 0), rot=3 * math.sin(t * 6)); d = ImageDraw.Draw(im); cart(d, 640, 500, .6, t) if t < g else None
     if t < g: label(im, "ĐI XE ĐÒ NHỚ ĐEM THEO", 350, 368, C["green"], t, 50, -3, delay=luc(0, "đi"))
-    elif t < b2: label(im, "GỬI ĐỨA ĐỔ THỪA XE LẮC!", 360, 368, C["yellow"], t, 48, -4, delay=g + .3)
-    else: label(im, "KHĂN ĐÂU?!", 360, 368, C["orange"], t, 72, 4, delay=ss[2])
-    d = ImageDraw.Draw(im); arrow_down(d, 362, 1085, t) if t < b2 - .15 else None; small_caption(im, "Ảnh và thông tin theo mô tả của shop", 360, 440, t, .3); return im
+    else: label(im, "GỬI ĐỨA ĐỔ THỪA XE LẮC!", 360, 368, C["yellow"], t, 48, -4, delay=g + .3)
+    d = ImageDraw.Draw(im); arrow_down(d, 362, 1085, t); small_caption(im, "Ảnh và thông tin theo mô tả của shop", 360, 440, t, .3); return im
 SC = [S0, S1, S2, S3, S4, S5, S6, S7]
 if __name__ == "__main__": run()

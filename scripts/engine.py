@@ -20,7 +20,9 @@ PAUSE, SCENE_TAIL = 0.16, 0.18
 #     mốc: số giây tính từ đầu câu, hoặc "cuoi" (hết câu), hoặc một chữ trong câu (đúng lúc nói chữ đó), hoặc ("cuoi", 0.2) để cộng trừ
 #   AN_PHU_DE = {(cảnh, câu)}: giấu phụ đề câu đó, dùng khi chu_hook() đã hiện nguyên câu
 NHIP = globals().get("NHIP", 1.0); TIENG = globals().get("TIENG", []); MEME = globals().get("MEME", []); AN_PHU_DE = globals().get("AN_PHU_DE", set())
-NGHI = globals().get("NGHI", {}); CHUYEN = globals().get("CHUYEN", {}); NHAC = globals().get("NHAC", {0: "vui"})
+CHOT = globals().get("CHOT", {})     # {(cảnh, câu): (giây dừng[, cx, cy])}: câu bật cười. Sau câu đó: dừng lại, zoom vô mặt (cx, cy) rồi giữ, phụ đề to vàng đứng yên, nhạc im
+NGHI = dict(globals().get("NGHI", {})); CHUYEN = globals().get("CHUYEN", {}); NHAC = globals().get("NHAC", {0: "vui"})
+for (i, j), (g, *_) in CHOT.items(): k = (i, j + 1) if j + 1 < len(DURS[i]) else (i, "cuoi"); NGHI[k] = NGHI.get(k, 0) + g
 SENT, SC_START, SC_LEN = [], [], []
 cur = 0.0
 for i, ds in enumerate(DURS):
@@ -60,7 +62,11 @@ def ev(key, kind, at=None, to=1.0):
 def once(key, kind, t, t0, to=1.0):      # phát một lần khi tới giây t0 của cảnh
     if t >= t0: ev(key, kind, GT - t + t0, to)
 _label = label
+_small_caption = small_caption
+def small_caption(im, *a, **k):
+    if not dang_chot(GT): _small_caption(im, *a, **k)
 def label(im, text, cx, cy, col, t, size=46, rot=-3, txtcol=None, delay=0):
+    if dang_chot(GT): return             # nhường chỗ cho phụ đề to của câu bật cười
     if t >= delay: ev("L" + text, "phich" if col in (C["red"], C["orange"]) else "pop", GT - (t - delay), 0.8)
     # nhãn co lại biến mất ngay trước khi hết cảnh, cho cảnh mới vô sạch
     con = SC_LEN[CUR_SC] - (GT - SC_START[CUR_SC])
@@ -124,7 +130,14 @@ def moc(i, j, m):
     return a + m
 def luc(j, m): return moc(CUR_SC, j, m) - SC_START[CUR_SC]   # như moc() nhưng tính theo giây trong cảnh đang vẽ
 MEME_GT = [(moc(i, j, m), k, (tuple(x) + (None,) * 3)[:3]) for i, j, m, k, *x in MEME]
+CHOT_GT = [(moc(i, j, "cuoi") - .12, moc(i, j, "cuoi") + x[0], (tuple(x[1:]) + (None, None))[:2], i) for (i, j), x in CHOT.items()]
+def dang_chot(gt): return next((c for c in CHOT_GT if c[0] <= gt < c[1]), None)
 def ve_meme(im, gt):
+    c = dang_chot(gt)
+    if c and c[3] == CUR_SC:
+        cx, cy = c[2][0] or W / 2, c[2][1] or H * .7
+        if CUR_SC in KHUNG_LON: cx, cy = ra_man(cx, cy)
+        u = gt - c[0]; im = may_quay(im, 1 + .34 * ease_out_back(u / .22) + .05 * u, cx, cy + 90, rung(gt, c[0] + .04, .3, 16))
     for a, k, (dai, cx, cy) in MEME_GT:
         dai = dai or {"dap": .45, "xam": .9, "chop": .25}[k]; u = (gt - a) / dai
         if not 0 <= u < 1: continue
@@ -155,19 +168,24 @@ for i, sc in enumerate(SCRIPT):
         st, d = SENT[i][j]; base = SC_START[i] + st
         for ch in chunks(words_timing(text, d)):
             CAPS.append((base + ch[0][1], base + ch[-1][2], (who, ten), [(w_, base + a, base + b) for w_, a, b in ch]))
-fcap = font(34, FONT2); fname = font(26)
+for (i, j), x in CHOT.items():      # lúc dừng: hiện trọn câu bật cười, câu dài thì chỉ vế cuối
+    if (i, j) in AN_PHU_DE: continue
+    c = SCRIPT[i][j][1]; b = moc(i, j, "cuoi")
+    if len(c) > 48: c = [y for y in c.replace("?", "?|").replace("!", "!|").replace(".", ".|").split("|") if y.strip()][-1].strip()
+    CAPS.append((b - .07, b + x[0] - .3, (SCRIPT[i][j][0], TEN_RIENG.get((i, j))), [(w_, b, b) for w_ in c.split()]))
+fcap34, fcap46 = font(34, FONT2), font(42, FONT2); fname = font(26)
 def draw_caption(im, gt):
     cur = None
     for a, b, who, ws in CAPS:
         if a - 0.05 <= gt < b + 0.3: cur = (who, ws)
     if not cur: return
-    (who, ten), ws = cur
+    (who, ten), ws = cur; to = dang_chot(gt); fcap = fcap46 if to else fcap34; h = 34 if to else 26
     lines, ln, acc = [], [], 0
     for w_ in ws:
-        if ln and acc + len(w_[0]) > 20: lines.append(ln); ln, acc = [], 0
+        if ln and acc + len(w_[0]) > (23 if to else 20): lines.append(ln); ln, acc = [], 0
         ln.append(w_); acc += len(w_[0]) + 1
     lines.append(ln)
-    d = ImageDraw.Draw(im); y = 198      # bắt đầu dưới ô tìm kiếm của TikTok
+    d = ImageDraw.Draw(im); y = 198 + (8 if to else 0)      # bắt đầu dưới ô tìm kiếm của TikTok
     tagcol = {"B": (226, 60, 70), "M": (50, 140, 90), "A": (140, 80, 170)}[who]
     name = ten or {"B": "Bông", "M": "Mít", "A": globals().get("TEN_PHU", "Má")}[who]
     rn = max(50, fname.getbbox(name)[2] / 2 + 14); d.rounded_rectangle((W / 2 - rn, 139, W / 2 + rn, 171), 10, fill=tagcol, outline=(255, 255, 255), width=2)
@@ -175,11 +193,11 @@ def draw_caption(im, gt):
     for ln in lines:
         txt = " ".join(w_[0] for w_ in ln); tw = fcap.getbbox(txt)[2]
         x = W / 2 - tw / 2
-        d.rounded_rectangle((x - 16, y - 26, x + tw + 16, y + 26), 12, fill=(20, 30, 60), outline=tagcol, width=3)
+        d.rounded_rectangle((x - 16, y - h, x + tw + 16, y + h), 12, fill=(20, 30, 60) if not to else (150, 20, 40), outline=tagcol, width=3)
         for w_, a, b in ln:
-            col = (255, 214, 64) if a <= gt < b + 0.05 else (255, 255, 255)
+            col = (255, 214, 64) if to or a <= gt < b + 0.05 else (255, 255, 255)
             d.text((x, y), w_, font=fcap, fill=col, anchor="lm"); x += fcap.getbbox(w_ + " ")[2]
-        y += 58
+        y += 2 * h + 6
 
 def B(im, x, y, size, t, mood="happy", arms=(12, 12), face=0.3, hop=0.0, held=None, **kw):
     return bear(im, "B", x, y, size, t, mood, speaking("B", GT), arms, face, hop, held, **kw)
@@ -283,5 +301,5 @@ def run():
     os.remove(f"{D}/phan.txt")
     ds = list(gop.values()) + [(moc(i, j, m), kind, x[0] if x else 1.0) for i, j, m, kind, *x in TIENG]
     json.dump({"total": n / FPS, "nhip": NHIP, "vo": [[x / NHIP for x in v] for v in VO_TIMES], "events": sorted([max(0, a / NHIP), k, to] for a, k, to in ds),
-               "nhac": [[SC_START[i] / NHIP, m] for i, m in sorted(NHAC.items())]}, open(f"{D}/timeline.json", "w"))
+               "lang": [[a / NHIP, b / NHIP] for a, b, *_ in CHOT_GT], "nhac": [[SC_START[i] / NHIP, m] for i, m in sorted(NHAC.items())]}, open(f"{D}/timeline.json", "w"))
     print(f"dài {n / FPS:.1f}s, {len(ds)} hiệu ứng, {len({k for _, k, _ in ds})} loại")

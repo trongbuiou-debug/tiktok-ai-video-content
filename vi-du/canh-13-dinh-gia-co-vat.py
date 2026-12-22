@@ -1,21 +1,21 @@
 """Cáp sạc bọc dù, bản 1 phút: "Định giá cổ vật". Kiểu hook: nghi lễ lố, dây sạc quấn băng keo đem đi định giá đồ cổ.
-Cú lật: cổ vật thiệt là Mít, định giá ba ngàn."""
+Mạch: khoe cổ vật, thử vô pin, định giá không đồng, đổi sợi mới, chỉ cách xài. Cú lật: Mít lấy băng keo quấn luôn sợi mới."""
 import os
 GOI = os.environ["GOI_SKILL"]; VD = os.environ["THU_MUC_VIDEO"]
-TEN_PHU = "Dây cũ"
-NGHI = {(0, 1): .3, (0, "cuoi"): .1, (1, 2): .1, (1, "cuoi"): .15, (2, 1): .1, (2, "cuoi"): .15, (3, "cuoi"): .15, (4, 1): .15, (4, "cuoi"): .2, (5, 1): .1, (6, 1): .25, (6, 2): .15, (7, 2): .15, (7, "cuoi"): .7}
+NGHI = {(0, 1): .3, (1, 1): .1, (1, "cuoi"): .05, (2, 1): .15, (3, 1): .1, (4, 1): .1, (4, 2): .1, (5, 1): .1, (6, 1): .15, (7, "cuoi"): .6}
+CHOT = {(0, 1): (.95, 300, 800), (1, 1): (.7, 440, 850), (2, 1): (.95, 400, 900), (4, 2): (.75, 480, 880), (5, 2): (.45, 260, 900), (6, 1): (1.25, 425, 880)}
 CHUYEN = {1: ("lao", {"x": 360, "y": 730}), 2: "cat", 3: "lia", 4: "cat", 5: "cat", 6: "lia", 7: ("tron", {"x": 360, "y": 800})}
 NHAC = {0: "bua", 2: "cang", 3: "hung", 4: "vui", 5: "vui", 6: "bua"}
 AN_PHU_DE = {(0, 0)}
-MEME = [(0, 0, "Cổ", "dap", .4, 360, 690), (0, 1, "Quấn", "dap", .35, 360, 690), (1, 2, 0, "dap", .4, 420, 700), (2, 0, 0, "chop", .2), (4, 2, "đưa", "dap", .35, 360, 800), (5, 2, ("cuoi", 0), "xam", .3, 420, 800), (6, 1, "Ba", "dap", .4, 420, 700), (7, 2, "ổng!", "dap", .35, 520, 900)]
-TIENG = [(0, 0, 0, "trong_don", .7), (0, 0, "Cổ", "boom"), (0, 0, ("cuoi", 0), "tada", .6), (0, 1, 0, "nghi", .7), (0, 1, "Quấn.", "bonk"), (0, 1, ("cuoi", .02), "g_que"),
-         (1, 0, "đứng", "boing"), (1, 0, "nghiêng", "gay", .8), (1, 1, "trái!", "vut"), (1, 1, "Lố", "buzz", .7), (1, 1, "phải!", "vut"), (1, 2, 0, "thang", .7),
-         (2, 0, 0, "bao_dong", .7), (2, 0, "bỏ", "bonk"), (2, 1, "lớp", "rop"), (2, 1, "bánh", "ding"), (2, 1, ("cuoi", .02), "bum"),
-         (3, 0, -.2, "thien_than"), (3, 0, "Bốn", "tada", .7), (3, 0, "hai", "huyt_len", .7), (3, 1, 0, "nghi", .6), (3, 1, "võng", "boing"),
-         (4, 0, "Một,", "ding"), (4, 0, "cắm", "click", 1.2), (4, 1, "Hai,", "ding"), (4, 1, "cắm", "click", 1.2), (4, 1, "Ba,", "ding"), (4, 1, "giật", "buzz", .7), (4, 2, 0, "ngo", .6), (4, 2, "đưa", "whoosh"),
-         (5, 0, "20W,", "phich"), (5, 0, "lẹ!", "len_cap", .8), (5, 1, "cắm", "keng", .8), (5, 1, ("cuoi", 0), "quac"), (5, 2, "lỗ", "ding"), (5, 2, "đồ", "bonk", .8),
-         (6, 0, 0, "dun_dun"), (6, 0, "ổng", "boom", .8), (6, 1, "hơi", "quay_so", .6), (6, 1, "Ba", "kaching"), (6, 2, 0, "g_oi_doi_oi", .7), (6, 2, "nón", "pop"),
-         (7, 0, "giỏ", "kaching"), (7, 0, "đúng", "ding"), (7, 1, "bánh", "bum", .8), (7, 2, 0, "clink"), (7, 2, "mua", "phich"), (7, 2, ("cuoi", .1), "g_cuoi", .8)]
+MEME = [(0, 0, "Cổ", "dap", .4, 360, 690), (2, 0, 0, "chop", .2), (2, 0, "không", "dap", .4, 400, 800), (3, 0, "áo", "dap", .35, 360, 720), (6, 0, 0, "dap", .35, 360, 850)]
+TIENG = [(0, 0, 0, "trong_don", .7), (0, 0, "Cổ", "boom"), (0, 0, ("cuoi", 0), "tada", .6), (0, 1, 0, "nghi", .7), (0, 1, ("cuoi", .05), "bonk", 1.2), (0, 1, ("cuoi", .4), "g_que"),
+         (1, 0, "Đứng", "boing"), (1, 0, "nghiêng", "gay", .8), (1, 0, "vô", "buzz", .7), (1, 1, 0, "thang", .7), (1, 1, ("cuoi", .1), "ken", .8),
+         (2, 0, 0, "bao_dong", .7), (2, 0, "đừng", "bonk"), (2, 0, "không", "phich", 1.2), (2, 1, 0, "de", .6), (2, 1, ("cuoi", .05), "quac", 1.2), (2, 1, ("cuoi", .5), "tic"),
+         (3, 0, -.2, "thien_than"), (3, 0, "áo", "tada", .7), (3, 0, "khỏi", "rop"), (3, 1, "hai", "huyt_len", .7), (3, 1, "võng", "boing"),
+         (4, 0, "Một,", "ding"), (4, 0, "cắm", "click", 1.2), (4, 1, "Hai,", "ding"), (4, 1, "cắm", "click", 1.2), (4, 1, "Ba,", "ding"), (4, 1, "giật", "buzz", .7), (4, 2, 0, "dun_dun", .8), (4, 2, ("cuoi", .05), "boom"), (4, 2, ("cuoi", .3), "g_oi_doi_oi", .8),
+         (5, 0, "20W,", "phich"), (5, 0, "lẹ!", "len_cap", .8), (5, 1, "cắm", "keng", .8), (5, 2, "lỗ", "ding"), (5, 2, ("cuoi", .05), "bonk"),
+         (6, 0, 0, "dung_dia", .8), (6, 0, "quấn", "rop"), (6, 1, 0, "nghi", .7), (6, 1, "ba", "lap_lanh"), (6, 1, ("cuoi", .05), "boom", 1.2), (6, 1, ("cuoi", .45), "g_cuoi"),
+         (7, 0, "giỏ", "kaching"), (7, 0, "đúng", "ding"), (7, 1, "quấn", "rop"), (7, 1, ("cuoi", .1), "ngo", .7)]
 exec(open(os.path.join(GOI, "scripts", "engine.py"), encoding="utf-8").read())
 INK5 = C["ink"]; SP = "sp_01.png"; MO_TA = "Ảnh thật, thông tin theo mô tả của shop"
 # mép từng sợi cáp đo trên ảnh gốc 630x630
@@ -71,22 +71,15 @@ def day_cu(im, x, y, s=1.0, t=0.0, mat="thuong", rot=0.0, noi=None):
         o += (_c(295, 160, 12, "#B84A5A", 5, (5, 10, 17)[int(noi * 2.9)]) if noi > .1 else _p("M283 162 q12 7 24 0", v=5)) + _p("M295 142 q-14 -10 -40 6 q18 12 40 0 q22 12 40 0 q-26 -16 -40 -6 Z", "#fff", 3.5)
         _nv[k] = _svg(f'<g transform="translate(6 24)">{o}</g>', 620, 240)
     L = _nv[k]; dan_sp(im, L.resize((int(620 * s), int(240 * s)), Image.BILINEAR), x, y, rot)
-def banh_tet(im, x, y, s=1.0, rot=0.0, k=1.0):
-    if "tet" not in _nv: _nv["tet"] = _svg(_r(20, 30, 460, 130, "#4E9A54", 60, 7) + "".join(_p(f"M{a} 34 q18 60 0 122", s="#3B7F42", v=5) for a in (90, 170, 330, 410)) + "".join(_p(f"M{a} 30 V160", s="#F2D9A0", v=9) for a in (70, 130, 190, 250, 310, 370, 430)) + _p("M22 95 H478", s="#F2D9A0", v=9) + _p("M250 30 q-40 -40 -8 -22 q10 6 8 22 q0 -18 14 -22 q30 -14 -14 22", s="#F2D9A0", v=7), 500, 190)
-    L = _nv["tet"]; dan_sp(im, L.resize((int(500 * s), int(190 * s)), Image.BILINEAR), x, y, rot, k)
 def be(im, y=850, w=430):       # bệ trưng bày cổ vật, gối nhung
     if "be" not in _nv: _nv["be"] = _svg(_p("M70 90 H430 L400 150 H100 Z", "#8A5532", 7) + _r(110, 150, 280, 420, "#A86A3E", 0, 7) + _r(140, 190, 220, 340, "#8A5532", 6, 5) + _p("M20 60 Q250 -6 480 60 Q500 90 474 104 Q250 130 26 104 Q0 90 20 60 Z", "#C42E3C", 7) + _p("M40 66 Q250 14 460 66", s="#F07C7C", v=6) + _c(20, 82, 17, "#FFD640", 5) + _c(480, 82, 17, "#FFD640", 5), 500, 580)
     s = w / 500; dan_sp(im, _nv["be"].resize((w, int(580 * s)), Image.BILINEAR), 360, y + 230 * s)
-def chuong(im, x, y, w, h):     # chuông kính úp cổ vật
-    k = f"ck{w}{h}"
-    if k not in _nv: _nv[k] = _svg(_p(f"M8 {h-8} V{w*.5} A{w*.5-8} {w*.42} 0 0 1 {w-8} {w*.5} V{h-8} Z", "#CFF1FF", 6, them='fill-opacity=".22"') + _p(f"M{w*.14} {h*.8} V{w*.5} Q{w*.16} {w*.26} {w*.32} {w*.18}", s="#fff", v=11, them='opacity=".85"') + _c(w / 2, 14, 13, "#FFD640", 5), w, h)
-    dan_sp(im, _nv[k], x, y)
 def kinh_lup(im, x, y, s=1.0, rot=0.0):
     if "lup" not in _nv: _nv["lup"] = _svg(_r(88, 176, 24, 120, "#8A5532", 10, 6) + _c(100, 96, 80, "#CFF1FF", 0).replace("/>", ' fill-opacity=".35"/>') + f'<circle cx="100" cy="96" r="80" fill="none" stroke="{_IN}" stroke-width="22"/><circle cx="100" cy="96" r="80" fill="none" stroke="#FFD640" stroke-width="11"/>' + _p("M58 80 q10 -30 36 -36", s="#fff", v=9), 200, 304)
     dan_sp(im, _nv["lup"].resize((int(200 * s), int(304 * s)), Image.BILINEAR), x, y, rot)
 def bien_gia(im, x, y, chu, s=1.0, rot=0.0, k=1.0, mau="#FFF6DC"):
     q = f"bg{chu}"
-    if q not in _nv: w = 60 + 30 * len(chu); _nv[q] = _svg(_r(8, 8, w - 16, 104, mau, 14, 8) + _chu(w / 2, 84, 68, chu, "#C0392B"), w, 120)
+    if q not in _nv: w = 70 + 38 * len(chu); _nv[q] = _svg(_r(8, 8, w - 16, 104, mau, 14, 8) + _chu(w / 2, 84, 68, chu, "#C0392B"), w, 120)
     L = _nv[q]; dan_sp(im, L.resize((int(L.width * s), int(120 * s)), Image.BILINEAR), x, y, rot, k)
 def cu_sac(im, x, y, s=1.0, cu=False, rot=0.0):    # củ sạc: đời cũ lỗ dẹt, hoặc lỗ tròn dài
     k = f"cs{cu}"
@@ -106,6 +99,9 @@ def dt(im, x, y, h, pin, t=0.0, rot=0.0, sac=True):  # điện thoại hiện ph
         m = "#E2483D" if pin < 20 else "#43A35E"; q = pin / 100 if not sac else max(pin / 100, (int(t * 3) % 3 + 1) / 3 if pin >= 20 else .08)
         _nv[k] = _svg(_r(0, 0, 200, 200, "#22283A", 0, 0) + _r(30, 22, 124, 66, "none", 14, 7, 'style="stroke:#fff"') + _r(158, 42, 12, 26, "#fff", 4, 0) + _r(40, 32, 104 * q, 46, m, 6, 0) + _chu(100, 168, 74, f"{pin}%", "#FF7B6B" if pin < 20 else "#8BE8A4"), 200, 200)
     may_truoc(im, x, y, h, 0, rot, _nv[k])
+def cuon(im, x, y, s=1.0, rot=0.0):           # cuộn băng keo
+    if "cuon" not in _nv: _nv["cuon"] = _svg(_p("M150 236 H288 V262 L276 250 L264 262 L252 250 L240 262 H150 Z", "#EFE6C6", 6) + _c(130, 140, 118, "#E8DDB4", 8) + _c(130, 140, 88, "#D3C595", 4) + _c(130, 140, 62, "#A86A3E", 7) + _c(130, 140, 44, "#FFF6E2", 5) + _p("M52 92 Q74 52 112 42", s="#fff", v=10), 300, 280)
+    dan_sp(im, _nv["cuon"].resize((int(300 * s), int(280 * s)), Image.BILINEAR), x, y, rot)
 def vong(im, t, bien=8):        # Mít nằm võng sạc điện thoại; trả về độ lắc
     g = bien * math.sin(t * 3.2); a = math.radians(g); P = lambda x, y: (360 + (x - 360) * math.cos(a) - (y - 520) * math.sin(a), 520 + (x - 360) * math.sin(a) + (y - 520) * math.cos(a)); d = ImageDraw.Draw(im)
     for x in (-10, 730): d.line((x, 420, x, 1300), fill=INK5, width=44); d.line((x, 420, x, 1300), fill=(150, 98, 58), width=32)
@@ -126,37 +122,33 @@ def S0(t, ss):    # hook: đem dây sạc băng keo đi định giá cổ vật
     else: label(im, "NIÊN ĐẠI: ĐỜI NHÀ QUẤN", 360, 400, C["orange"], t, 50, -3, delay=luc(1, "nhà"))
     return may_quay(im, 1 + .008 * t, 360, 760, rung(t, co, .3, 18))
 
-def S1(t, ss):    # muốn vô điện phải đứng một chân, nghiêng dây
-    im = khung(); nen(im, "phong", t + 2); tr = luc(1, "trái!"); lo = luc(1, "Lố"); ph = luc(1, "phải!"); vo = ss[2] - .08
+def S1(t, ss):    # thử vô pin: đứng một chân, nghiêng dây
+    im = khung(); nen(im, "phong", t + 2); du = luc(0, "Đứng"); ng = luc(0, "nghiêng"); vo = ss[1] - .08
     if t < vo:
-        r = kf(t, (0, 0), (.4, 12), (tr, 12), (tr + .25, -13), (lo + .1, -13), (ph, -13), (ph + .25, 20)) + 3 * math.sin(t * 14)
-        hm = M(im, 400, 1290, 420, t, "worry" if t < tr else "panic", arms=(110, 126), face=0, turn=-1, look=(-2, -1), rot=r, step=1); x, y = hm[1]; dt(im, min(615, x + 10), y - 95, 250, 0, t, r * .8, False); d = ImageDraw.Draw(im); mo_hoi(d, 400 + r * 6, 810, t, 1.3)
-        a, b = hm[0]; soi(im, [(-40, 1010), (60, 1250), (40, 1000), (a - 90, b + 30)], 16, (214, 208, 196), (180, 172, 158)); day_cu(im, a + 8, b - 22, .6, t, "gian" if tr < t < ph else "so", -38 + r * .8)
-        cap_dung(im, 640, 600, 300, t, "duong", "so", -6 + 3 * math.sin(t * 9))
-        if t < ss[1] - .05: label(im, "TƯ THẾ SẠC PIN CHUẨN", 360, 390, C["orange"], t, 52, -3, delay=luc(0, "đứng"))
-        else: label(im, "TRÁI... LỐ RỒI... PHẢI!", 360, 390, C["blue"], t, 52, 3, delay=ss[1])
-        return im
-    M(im, 560, 1330, 410, t, "cry", arms=(116, 40), face=0, turn=-1, look=(-2, -1), rot=5 * math.sin(t * 13)); dt(im, 260, 780, 600, 1, t, -5 + 2 * math.sin(t * 8)); day_cu(im, 250, 1090, .55, t, "cuoi", 4, 0); cap_dung(im, 620, 670, 320, t, "duong", "gian", 7); label(im, "1%! MỪNG RỚT NƯỚC MẮT", 360, 390, C["green"], t, 48, -3, delay=ss[2]); return im
+        r = kf(t, (du - .1, 0), (du + .15, 13), (ng, 13), (ng + .25, -13)) + 3 * math.sin(t * 14)
+        hm = M(im, 400, 1290, 420, t, "smug" if t < ng else "panic", arms=(110, 126), face=0, turn=-1, look=(-2, -1), rot=r, step=1 if t > du else 0); x, y = hm[1]; dt(im, min(615, x + 10), y - 95, 250, 0, t, r * .8, False); d = ImageDraw.Draw(im); mo_hoi(d, 400 + r * 6, 810, t, 1.3) if t > du else None
+        a, b = hm[0]; soi(im, [(-40, 1010), (60, 1250), (40, 1000), (a - 90, b + 30)], 16, (214, 208, 196), (180, 172, 158)); day_cu(im, a + 8, b - 22, .6, t, "so" if t < ng else "gian", -38 + r * .8, 0)
+        cap_dung(im, 640, 600, 300, t, "duong", "so", 6 + 3 * math.sin(t * 9)); label(im, "TƯ THẾ SẠC PIN GIA TRUYỀN", 360, 390, C["orange"], t, 48, -3, delay=du); return im
+    M(im, 560, 1330, 410, t, "cry", arms=(116, 40), face=0, turn=-1, look=(-2, -1), rot=5 * math.sin(t * 13)); dt(im, 260, 780, 600, 1, t, -5 + 2 * math.sin(t * 8)); day_cu(im, 250, 1090, .55, t, "cuoi", 4, 0); cap_dung(im, 620, 670, 320, t, "duong", "gian", 7); label(im, "MỪNG RỚT NƯỚC MẮT", 360, 390, C["green"], t, 54, -3, delay=ss[1]); return im
 
-def S2(t, ss):    # hở lõi thì bỏ, quấn nữa thành bánh tét
-    im = khung(); nen(im, "coxua", t + 5); te = ss[1] - .08; bt = luc(1, "bánh")
+def S2(t, ss):    # phán quyết: hở lõi thì bỏ, giá không đồng
+    im = khung(); nen(im, "coxua", t + 5); te = ss[1] - .08; kd = luc(0, "không")
     if t < te:
         be(im, 900, 470); day_cu(im, 380, 790, .92, t, "so", 3 * math.sin(t * 16), 0); d = ImageDraw.Draw(im)
         if int(t * 9) % 3: [sparkle(d, 118 + 26 * math.sin(q * 2.1 + t * 7), 780 + 60 * math.cos(q * 1.7 + t * 5), 30, C["yellow"]) for q in range(4)]
-        k = (t - luc(0, "hở")) / .3; [d.arc((52 - q, 700 - q, 196 + q, 868 + q), -100, -100 + 372 * max(0, min(1, k)), fill=(226, 40, 50), width=9) for q in (0, 5)] if k > 0 else None
-        B(im, 190, 1310, 390, t, "angry", arms=(30, 126 if t < luc(0, "bỏ") else 84), face=0, turn=1, look=(1, -2), rot=4 * math.sin(t * 13)); cap_dung(im, 600, 960, 330, t, "hong", "gian", 8 + 3 * math.sin(t * 7)); label(im, "HỞ LÕI: BỎ LIỀN!", 360, 392, C["red"], t, 66, -4, delay=luc(0, "hở")); return im
-    hm = M(im, 360, 1340, 480, t, "brave" if t < bt else "love", arms=(108, 108), face=0, look=(0, -2), rot=4 * math.sin(t * 10)); y = min(hm[0][1], hm[1][1]) - 20
-    if t < bt: day_cu(im, 360, y, .86, t, "gian", 6 * math.sin(t * 22), 0)
-    else: banh_tet(im, 360, y - 4, 1.02, 3 * math.sin(t * 7), .6 + .4 * ease_out_back((t - bt) / .3)); tia_nhan(im, max(0, 1 - (t - bt) / .5), 360, y, r=330, t=t)
-    cap_dung(im, 85, 760, 340, t, "hong", "so", -7 + 3 * math.sin(t * 9)); label(im, "BÁNH TÉT NHÂN DÂY SẠC", 360, 392, C["green"], t, 52, -3, delay=bt); return im
+        k = (t - luc(0, "Hở")) / .3; [d.arc((52 - q, 700 - q, 196 + q, 868 + q), -100, -100 + 372 * max(0, min(1, k)), fill=(226, 40, 50), width=9) for q in (0, 5)]
+        B(im, 170, 1310, 390, t, "angry", arms=(30, 126 if t < kd else 84), face=0, turn=1, look=(1, -2), rot=4 * math.sin(t * 13)); cap_dung(im, 610, 960, 330, t, "hong", "gian" if t < kd else "cuoi", 8 + 3 * math.sin(t * 7))
+        if t >= kd: bien_gia(im, 415, 960, "0 ĐỒNG", 1.35, -6, ease_out_back((t - kd + .03) / .25))
+        label(im, "HỞ LÕI: ĐỪNG XÀI NỮA!", 360, 392, C["red"], t, 54, -4, delay=luc(0, "đừng")); return im
+    hm = M(im, 370, 1265, 470, t, "worry", arms=(108, 108), face=0, look=(0, 0), rot=2 * math.sin(t * 5)); y = min(hm[0][1], hm[1][1]) + 150; cuon(im, 370, y, .7, 5 * math.sin(t * 5)); cap_dung(im, 85, 760, 340, t, "hong", "so", -7 + 3 * math.sin(t * 9)); day_cu(im, 590, 690, .42, t, "gian", 8, 0); return im
 
 def S3(t, ss):    # lộ hàng thật, rồi nằm võng sạc
     im = khung(); vg = ss[1] - .06
     if t < vg:
-        nen(im, "loto", t, .04); tia_nhan(im, max(0, 1 - t / .7), 360, 740, r=330, t=t); m2 = luc(0, "một"); dan_sp(im, BON(570), 360, 712 + 7 * math.sin(t * 2.4), 2.5 * math.sin(t * 1.8), ease_out_back((t + .08) / .4))
+        nen(im, "loto", t, .04); tia_nhan(im, max(0, 1 - t / .7), 360, 740, r=330, t=t); m2 = luc(0, "áo"); dan_sp(im, BON(570), 360, 712 + 7 * math.sin(t * 2.4), 2.5 * math.sin(t * 1.8), ease_out_back((t + .08) / .4))
         B(im, 130, 1290, 300, t, "happy", arms=(20, 120), face=0, turn=1, look=(1, -2)); M(im, 590, 1290, 290, t, "shock" if t < m2 else "love", arms=(60, 60), face=0, turn=-1, look=(-1, -2))
-        label(im, "CÁP BỌC DÙ, 4 MÀU", 360, 362, C["green"], t, 58, -3, delay=.12) if t < m2 else label(im, "DÀI 1 MÉT HOẶC 2 MÉT", 360, 362, C["orange"], t, 52, 3, delay=m2); small_caption(im, MO_TA, 360, 436, t, .25); return may_quay(im, 1 + .2 * max(0, 1 - t / .4), 360, 720)
-    nen(im, "nha", t); P = vong(im, t, 8); x, y = P(520, 700); soi(im, [(40, 1120), (180, 1320), (640, 1220), (x + 10, y + 150)], 22); dt(im, x, y, 300, 80, t, 6 * math.sin(t * 3.2)); cap_dung(im, x + 4, y + 236, 200, t, "la", "cuoi", 5 * math.sin(t * 3.2)); label(im, "NẰM VÕNG SẠC LUÔN!", 360, 392, C["green"], t, 58, -4, delay=luc(1, "Nằm")); return im
+        label(im, "CÁP BỌC DÙ, 4 MÀU", 360, 362, C["green"], t, 58, -3, delay=.12) if t < m2 else label(im, "MAY ÁO DÙ SẴN LUÔN!", 360, 362, C["orange"], t, 54, 3, delay=m2); small_caption(im, MO_TA, 360, 436, t, .25); return may_quay(im, 1 + .2 * max(0, 1 - t / .4), 360, 720)
+    nen(im, "nha", t); P = vong(im, t, 8); x, y = P(520, 700); soi(im, [(40, 1120), (180, 1320), (640, 1220), (x + 10, y + 150)], 22); dt(im, x, y, 300, 80, t, 6 * math.sin(t * 3.2)); cap_dung(im, x + 4, y + 236, 200, t, "la", "cuoi", 5 * math.sin(t * 3.2)); label(im, "SHOP CÓ LOẠI 1 MÉT, 2 MÉT", 360, 392, C["green"], t, 48, -3, delay=luc(1, "hai")); return im
 
 def buoc(im, n, t):   # thanh ba bước, bước xong thì đánh dấu xanh
     d = ImageDraw.Draw(im)
@@ -166,7 +158,9 @@ def buoc(im, n, t):   # thanh ba bước, bước xong thì đánh dấu xanh
         else: d.text((x, 452), str(q + 1), font=font(44), fill=INK5, anchor="mm")
 def S4(t, ss):    # hướng dẫn nhanh: Type-C vô củ, đầu dẹt vô máy, rút cầm đầu
     im = khung(); h2 = ss[1] - .05; b3 = luc(1, "Ba,") - .05; dv = ss[2] - .06
-    if t > dv: nen(im, "nha", t + 3); P = vong(im, t * 1.5, 19); x, y = P(520, 700); dt(im, x, y, 270, 90, t, 14 * math.sin(t * 4.8)); cap_dung(im, x + 4, y + 214, 190, t, "la", "so", 12 * math.sin(t * 4.8)); label(im, "4. ĐƯA VÕNG!", 360, 392, C["red"], t, 74, -4, delay=luc(2, "đưa")); return im
+    if t > dv:       # hóa ra thủ phạm làm hư sợi cũ là Mít
+        nen(im, "phong", t + 3); g = abs(math.sin((t - dv) * 6)); hm = M(im, 470 + 26 * g, 1320, 450, t, "shock" if t > dv + .5 else "brave", arms=(104, 40), face=0, turn=-1, look=(-2, -1) if t < dv + .5 else (0, 0), rot=8 * g); d = ImageDraw.Draw(im); d.rounded_rectangle((44, 700, 124, 800), 12, fill=(250, 246, 236), outline=INK5, width=6); [d.rectangle((x, 730, x + 8, 762), fill=INK5) for x in (68, 92)]
+        a, b = hm[0]; soi(im, [(90, 770), (150, 840 + 60 * (1 - g)), (160, 850), (a - 160, b + 10)], 16, (214, 208, 196), (180, 172, 158)); day_cu(im, a - 58, b + 10, .6, t, "so", -12, 0); cap_dung(im, 615, 640, 280, t, "la", "gian", 6); label(im, "THỦ PHẠM LỘ DIỆN!", 360, 392, C["red"], t, 60, -4, delay=ss[2] + .1); return im
     n = 1 if t < h2 else (2 if t < b3 else 3); nen(im, "caphe", t, .3); d = ImageDraw.Draw(im); d.rounded_rectangle((-40, 1090, 880, 1560), 20, fill=(196, 134, 82), outline=INK5, width=6)
     if n == 1:
         c = luc(0, "cắm"); u = ease((t - c + .3) / .32); y = 1075 - 135 * u; soi(im, [(400, y + 90), (400, 1290), (640, 1240), (780, 1180)], 24); dau_c(im, 400, y, 1.15); cu_sac(im, 400, 735, 1.5); tay_gau(im, 220, 1200, 366, y + 44, 48, "B"); once("c1", "click", t, c)
@@ -196,32 +190,32 @@ def S5(t, ss):    # 20W trên ảnh thật; củ đời cũ cắm không vừa
         c = luc(1, "cắm"); v = abs(math.sin((t - c + .2) * 13)) if t > c - .2 else 1; M(im, 520, 1320, 450, t, "panic", arms=(120, 40), face=0, turn=-1, look=(-2, -1), rot=5 * math.sin(t * 15)); cu_sac(im, 215, 690, 1.5, True, 3 * math.sin(t * 20)); y = 945 + 60 * v; soi(im, [(215, y + 90), (215, 1300), (90, 1300), (-60, 1250)], 24); dau_c(im, 215, y, 1.1, 5 * math.sin(t * 22)); tay_gau(im, 420, 1130, 250, y + 40, 50, "M"); cap_dung(im, 640, 690, 220, t, "tim", "so", 7); label(im, "KHÔNG VỪA!", 360, 392, C["red"], t, 74, -4, delay=c); return im
     l = luc(2, "lỗ"); B(im, 190, 1330, 440, t, "smug", arms=(30, 124), face=0, turn=1, look=(2, -1), rot=3 * math.sin(t * 8)); cu_sac(im, 460, 745, 1.75, False, 2 * math.sin(t * 4)); s = 1.75; khoanh(im, 460, 745 + (203 - 122) * s, 105, 46, (t - l + .1) / .3); cap_dung(im, 640, 1010, 260, t, "tim", "cuoi", 7); label(im, "CỦ CÓ LỖ TYPE-C", 360, 392, C["green"], t, 62, -3, delay=l - .15); return im
 
-def S6(t, ss):    # cổ vật thiệt là Mít
-    im = khung(); nen(im, "coxua", t + 9); gia = ss[1] - .08; cai = ss[2] - .06
-    if t < gia:
-        o = luc(0, "ổng"); M(im, 535, 1310, 420, t, "normal" if t < o else "shock", arms=(30, 30), face=0, turn=-1, look=(-2, 0)); day_cu(im, 190, 830, .7, t, "gian", -8 + 5 * math.sin(t * 9)); cap_dung(im, 100, 1060, 250, t, "duong", "so", -5); d = ImageDraw.Draw(im); cham_than(d, 535, 700, t, o, 1.0)
-        if t > o - .2: X = 345 + 22 * math.sin(t * 12); d.polygon([(X, 900), (X + 74, 900), (X + 74, 868), (X + 130, 922), (X + 74, 976), (X + 74, 944), (X, 944)], fill=C["red"], outline=INK5, width=6)
-        label(im, "CỔ VẬT THIỆT NÈ!", 360, 392, C["red"], t, 64, -4, delay=o); return im
-    be(im, 1040, 420); ba = luc(1, "Ba"); y0 = kf(t, (gia, 990), (gia + .2, 1062)); M(im, 415, y0, 360, t, ("dizzy" if t < ba else "shock") if t < cai else "angry", arms=(12, 12) if t < cai else (112, 112), face=0, look=(-1, 0), rot=0 if t < cai else 5 * math.sin(t * 17)); chuong(im, 415, 830, 400, 510) if t < cai else None
-    hb = B(im, 130, 1310, 350, t, "smug", arms=(30, 118), face=0, turn=1, look=(2, -2)); kinh_lup(im, hb[1][0] + 40, hb[1][1] - 80, .8, 22 + 5 * math.sin(t * 5)) if t < ba else None
-    day_cu(im, 575, 1130, .42, t, "cuoi", 5 * math.sin(t * 6), 0); cap_dung(im, 655, 700, 200, t, "duong", "cuoi", 6)
-    if t >= ba: bien_gia(im, 430, 1080, "3.000 Đ", 1.0, -4, ease_out_back((t - ba + .03) / .3))
-    if t < ba: label(im, "GẤU ĐỜI CŨ, HƠI LÌ", 360, 392, C["blue"], t, 56, -3, delay=luc(1, "Gấu") + .15)
-    elif t < cai: label(im, "GIÁ CHỐT: 3.000 Đ!", 360, 392, C["orange"], t, 60, 3, delay=ba)
-    else: label(im, "CÓ KÈM CÁI NÓN!", 360, 392, C["red"], t, 64, -4, delay=luc(2, "kèm"))
+@lru_cache(maxsize=8)
+def _duong_day(cao):     # đường giữa sợi cáp xanh lá sau khi dựng đứng, tính từ tâm hình
+    g = math.radians(133); cx, cy = DAU["la"]; q = lambda x, y: ((x - cx) * math.cos(g) - (y - cy) * math.sin(g), (x - cx) * math.sin(g) + (y - cy) * math.cos(g))
+    v = [q(*p) for p in CAP["la"]]; x0, x1, y0, y1 = min(p[0] for p in v), max(p[0] for p in v), min(p[1] for p in v), max(p[1] for p in v); s = cao / (y1 - y0)
+    return [((x - (x0 + x1) / 2) * s, (y - (y0 + y1) / 2) * s) for x, y in (q(*p) for p in ((462, 372), (490, 328), (513, 277), (532, 220), (543, 170), (547, 120), (547, 70), (544, 25)))], s
+def _quan_keo(im, x, y, cao, u, t):     # sợi cáp thật bị Mít quấn băng keo, u từ 0 đến 1
+    cap_dung(im, x, y, cao, t, "la", "so" if u < 1 else "gian", 0); d = ImageDraw.Draw(im); p, s = _duong_day(cao); n = 13
+    for q in range(int(u * n)):
+        v = q / n * (len(p) - 1); a = int(v); f = v - a; (x0, y0), (x1, y1) = p[a], p[a + 1]; X, Y = x + x0 + (x1 - x0) * f, y + y0 + (y1 - y0) * f; g = math.atan2(y1 - y0, x1 - x0) + .35 * (-1) ** q; l, w = 15 * s, 20 * s
+        d.polygon([(X + l * i * math.cos(g) - w * k * math.sin(g), Y + l * i * math.sin(g) + w * k * math.cos(g)) for i, k in ((-1, -1), (1, -1), (1, 1), (-1, 1))], fill=((239, 230, 198), (226, 72, 61), (90, 93, 102), (239, 230, 198), (62, 127, 196))[q % 5], outline=INK5, width=5)
+def S6(t, ss):    # cú lật: dây mới tinh mà cũng đem quấn băng keo
+    im = khung(); nen(im, "coxua", t + 9); s1 = ss[1] - .06; bn = luc(1, "ba")
+    if t < s1:
+        M(im, 540, 1310, 420, t, "brave", arms=(116, 40), face=0, turn=-1, look=(-2, 0), rot=4 * math.sin(t * 16)); _quan_keo(im, 330, 770, 500, min(1, .35 + t * .4), t); a = t * 11; cuon(im, 330 + 105 * math.cos(a), 800 + 40 * math.sin(a), .5, t * 300 % 360)
+        B(im, kf(t, (0, -160), (.3, 120)), 1310, 370, t, "shock", arms=(30, 118), face=0, turn=1, look=(2, -1), rot=4 * math.sin(t * 13)); label(im, "DÂY MỚI TINH MÀ?!", 360, 392, C["red"], t, 64, -4, delay=luc(0, "mới")); return im
+    _quan_keo(im, 262, 770, 440, 1, t); hm = M(im, 540, 1300, 430, t, "smug", arms=(100, 40), face=0, turn=-1, look=(-1, 0), acc=("kinh",), rot=3 * math.sin(t * 6)); B(im, 90, 1330, 300, t, "dizzy", arms=(20, 20), face=0, turn=1)
+    if t > bn: bien_gia(im, 302, 1030, "ĐỒ CỔ 2100", .48, -4, ease_out_back((t - bn + .03) / .3))
     return im
 
-def S7(t, ss):    # chốt đơn, ông dây cũ mua Mít
-    im = khung(); nen(im, "cho", t + 8); g = ss[1] - .1; b2 = ss[2] - .08; mu = luc(2, "mua")
+def S7(t, ss):    # chốt đơn
+    im = khung(); nen(im, "cho", t + 8); g = ss[1] - .1; bk = luc(1, "quấn")
     dan_sp(im, BON(500), 365, 705 + 8 * math.sin(t * 2.6), 3 * math.sin(t * 2), ease_out_back((t + .02) / .35)); B(im, 160, 1300, 345, t, "happy" if t < g else "laugh", arms=(20, 100 + 8 * math.sin(t * 7)), face=0, turn=1)
-    M(im, 565, 1300, 340, t, "normal" if t < g else ("brave" if t < mu else "cry"), arms=(40, 45), face=0, turn=-1, look=(-2, -1) if t < g else (0, 0), rot=3 * math.sin(t * 6)); d = ImageDraw.Draw(im); cart(d, 625, 560, .8, t) if t < g else None
-    if t > b2 - .2:
-        x = kf(t, (b2 - .2, -200), (b2 + .25, 345)); day_cu(im, x, 1120 - 26 * abs(math.sin(t * 9)), .5, t, "cuoi", 6 * math.sin(t * 8)); [bien_gia(im, x - 50 + q * 50, 1050 - 26 * abs(math.sin(t * 9)) - (q % 2) * 12, "1.000", .34, -14 + 14 * q, 1, "#BFE3C4") for q in range(3)]
-        if t > mu: bien_gia(im, 575, 1160, "ĐÃ BÁN", .8, -12, ease_out_back((t - mu) / .25))
-    elif t > g and (t < b2): banh_tet(im, 610, 600, .42, -14 + 5 * math.sin(t * 6), ease_out_back((t - luc(1, "bánh") + .1) / .3))
+    M(im, 565, 1300, 340, t, "normal" if t < g else "brave", arms=(40, 45), face=0, turn=-1, look=(-2, -1) if t < g else (0, 0), rot=3 * math.sin(t * 6)); d = ImageDraw.Draw(im); cart(d, 625, 560, .8, t) if t < g else None
+    if t > bk: day_cu(im, 575, 610, .42 * ease_out_back((t - bk + .05) / .3), t, "so", -14 + 5 * math.sin(t * 8), 0)
     if t < g: label(im, "COI ĐÚNG CỔNG MÁY NHA", 350, 368, C["red"], t, 50, -3, delay=luc(0, "coi"))
-    elif t < b2: label(im, "GỬI ĐỨA XÀI DÂY BÁNH TÉT!", 360, 368, C["yellow"], t, 46, -4, delay=g + .3)
-    else: label(im, "BÁN MÍT GIÁ 3.000 Đ!", 360, 368, C["orange"], t, 54, 4, delay=ss[2])
-    d = ImageDraw.Draw(im); arrow_down(d, 362, 1085, t) if t < b2 - .2 else None; small_caption(im, "Ảnh và thông tin theo mô tả của shop", 360, 440, t, .3); return im
+    else: label(im, "GỬI ĐỨA QUẤN BĂNG KEO!", 360, 368, C["yellow"], t, 50, -4, delay=g + .3)
+    d = ImageDraw.Draw(im); arrow_down(d, 362, 1085, t); small_caption(im, "Ảnh và thông tin theo mô tả của shop", 360, 440, t, .3); return im
 SC = [S0, S1, S2, S3, S4, S5, S6, S7]
 if __name__ == "__main__": run()

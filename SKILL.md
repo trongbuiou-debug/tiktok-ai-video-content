@@ -18,6 +18,9 @@ Học từ 7 video mẫu của một kênh affiliate TikTok Shop. Mỗi video g�
 8. Không dùng từ nhạy cảm (mục Từ nhạy cảm).
 9. Khung hình cận, nhân vật và chữ không bị giao diện TikTok che (mục Khung an toàn).
 
+10. Kịch bản chặt: bỏ mọi tình tiết thừa, lặp, không dính tới sản phẩm (mục Kịch bản chặt).
+11. Câu bật cười phải nổi bật, có khoảng dừng riêng, không lướt qua (mục Nhấn câu bật cười).
+
 Ngân hàng câu hook và cách chọn âm thanh: `hook-va-am-thanh.md`.
 
 ## Khi người dùng gửi link TikTok: tự tải về rồi phân tích
@@ -112,6 +115,21 @@ Hết bảng thì tự nghĩ kiểu mới rồi thêm vô bảng. Không cứ ph
 5. Một đến hai thông tin chỉ thẳng trên ảnh thật (phóng to, khoanh đỏ bằng `khoanh()`), và một điều món này không làm được. Hay nhất là cho điều đó thành cú lật cuối (màn hình cũng xin nghỉ vì kính không che nó).
 6. Câu kêu gọi gắn với trò đùa của riêng video đó.
 
+## Kịch bản chặt: mỗi câu phải có việc để làm
+Người dùng đã chê bản đầu của ví dụ 13: đoạn "gấu đời cũ, hơi lì, ba ngàn, có kèm cái nón" mắc cười một chút nhưng không dính gì tới sợi cáp. Viết xong thì rà từng câu trước khi thu giọng:
+1. **Câu này làm việc gì?** Chỉ giữ câu lộ ra vấn đề, đẩy chuyện đi tiếp, giới thiệu sản phẩm, hoặc là câu bật cười về chính vấn đề hay sản phẩm đó.
+2. **Bỏ thử câu đó.** Chuyện vẫn hiểu và không bớt cười thì bỏ luôn.
+3. **Nối cảnh bằng "nên" hoặc "nhưng".** Cảnh nào chỉ nối được bằng "rồi" là cảnh rời, bỏ hoặc viết lại. Viết mạch truyện ra một dòng trước khi viết thoại. Ví dụ 13: khoe cổ vật → thử vô pin mới được 1% → hở lõi nên định giá không đồng → đổi sợi mới → chỉ cách xài thì lộ ra Mít làm hư sợi cũ → sợi mới cũng bị đem quấn băng keo.
+4. **Không nói lại.** Một chuyện, một trò đùa, một cảnh chỉ xuất hiện một lần. Đã cho xem thì khỏi kể. Chỉ được nhắc lại khi nhắc để lật.
+5. **Cú lật cuối phải mọc ra từ sản phẩm** (dây mới cũng đem quấn băng keo, vua nam châm dính vô muỗng), không lôi chuyện ngoài vô.
+6. **Đoạn giới thiệu sản phẩm là đoạn phải mắc cười nhất.** Mỗi thông tin gói trong một câu ví von đời thường: "Có áo sẵn, khỏi quấn băng keo!", "Quân bám bàn như Mít bám má!". Hình phải diễn đúng câu ví von đó.
+
+## Nhấn câu bật cười
+- Mỗi video chọn 4 đến 6 câu mắc cười nhất, khai trong `canh.py`: `CHOT = {(cảnh, câu): (giây dừng, cx, cy)}`. Sau câu đó máy tự zoom vô (cx, cy) rồi giữ, phụ đề hiện trọn câu chữ to màu vàng, nhạc im, nhãn khác ẩn đi.
+- Dừng 0,6 đến 1 giây, cú lật cuối 1 đến 1,3 giây. (cx, cy) là mặt người vừa nói hoặc món đồ gây cười, kiểm tra để mặt không lọt ra ngoài khung.
+- Rải một tiếng đập ở `("cuoi", .05)` rồi một tiếng dư âm ở `("cuoi", .4)`. Mặt nhân vật giữ nguyên vẻ tỉnh rụi hay sốc trong lúc dừng.
+- Giờ dành cho khoảng dừng lấy từ câu thừa đã bỏ, không lấy bằng cách đọc nhanh hơn. Không nhấn quá 6 câu, nhấn hết thì không còn câu nào nổi.
+
 **Sản phẩm là một nhân vật:** có mặt mũi, phản ứng theo chuyện. Chỉ thêm mắt miệng vô chỗ trống của ảnh thật (`the_mat()`), không che chữ. Lúc lộ hàng và đọc thông tin thì dùng ảnh không mặt.
 **Kiểm tra nguyên nhân trước khi viết,** con số dẫn từ ngoài phải ghi rõ là nói về cái gì, chỗ shop không ghi thì nói là không ghi.
 Phân tích video mẫu người dùng khen: `phan-tich/phan-tich-video-7-toner-danh-ghen.md`.
@@ -121,11 +139,11 @@ Phân tích video mẫu người dùng khen: `phan-tich/phan-tich-video-7-toner-
 - Có thanh 1, 2, 3 trên màn hình, bước xong thì đánh dấu xanh (`buoc()` trong ví dụ 12). Mở bằng nhãn "HƯỚNG DẪN NHANH".
 - Quay cận: tay gấu, sản phẩm thật và chỗ cần dùng chiếm phần lớn khung hình.
 - Bước phải đúng với nhãn, trang sản phẩm hoặc cách dùng thông thường của loại đồ đó. Không chắc thì hỏi người dùng. Đồ ăn, thuốc, mỹ phẩm, đồ điện thì kèm một lưu ý an toàn.
-- Kết bằng một "bước 4" tào lao của Mít cho khỏi giống tờ hướng dẫn ("Bốn, tăng ca!").
+- Sau 3 bước có thể thêm một câu của Mít, nhưng chỉ khi nó dính tới bước vừa nói ("Rút thì cầm đầu, đừng giật dây!" rồi Mít: "Trời! Tui giật ba năm nay!"). Không có câu hay thì qua cảnh luôn.
 
 ## Độ dài: tối đa 1 phút
-- Thành phẩm **55 đến 60 giây**, không bao giờ quá 60. `lam-video.py` báo lỗi khi quá.
-- Tốc độ 1x nên phải cắt chữ: cả kịch bản khoảng 155 đến 170 chữ, 19 đến 22 câu, 8 cảnh. Dài quá thì bỏ bớt câu, không tua nhanh.
+- Thành phẩm **50 đến 60 giây**, không bao giờ quá 60. `lam-video.py` báo lỗi khi quá.
+- Tốc độ 1x nên phải cắt chữ: cả kịch bản khoảng 150 đến 170 chữ, 16 đến 18 câu, 8 cảnh, chừa 4 đến 6 giây cho các khoảng dừng. Dài quá thì bỏ bớt câu, không tua nhanh.
 - Chia giờ: hook 5 giây, vấn đề 12, lộ hàng 6, hướng dẫn 8, thông tin 10, cú lật 8, kêu gọi 8.
 
 ## Khung tham khảo (chỉ dùng khi bí, không áp cho mọi video)

@@ -18,16 +18,9 @@
  [
   [
    "M",
-   "Muốn sạc phải đứng một chân, nghiêng dây ba mươi độ!",
+   "Xài ngon! Đứng một chân, nghiêng dây, là vô pin!",
    {
     "kieu": "treu"
-   }
-  ],
-  [
-   "A",
-   "Qua trái! Lố rồi! Qua phải!",
-   {
-    "kieu": "nhi"
    }
   ],
   [
@@ -41,30 +34,30 @@
  [
   [
    "B",
-   "Dây hở lõi rồi, bỏ đi, đừng quấn nữa!",
+   "Hở lõi rồi, đừng xài nữa! Định giá: không đồng!",
    {
     "kieu": "la"
    }
   ],
   [
    "M",
-   "Thêm lớp nữa là thành bánh tét!",
+   "Ủa? Băng keo còn mới mà!",
    {
-    "kieu": "treu"
+    "kieu": "xiu"
    }
   ]
  ],
  [
   [
    "B",
-   "Cáp bọc dù đây! Bốn màu, một mét với hai mét!",
+   "Cáp sạc bọc dù nè! Có áo sẵn, khỏi quấn băng keo!",
    {
     "kieu": "loa"
    }
   ],
   [
    "M",
-   "Hai mét? Nằm võng sạc luôn!",
+   "Có sợi hai mét hả? Nằm võng sạc luôn!",
    {
     "kieu": "treu"
    }
@@ -88,9 +81,9 @@
   ],
   [
    "M",
-   "Bốn, đưa võng!",
+   "Trời! Tui giật ba năm nay!",
    {
-    "kieu": "xiu"
+    "kieu": "la"
    }
   ]
  ],
@@ -121,24 +114,17 @@
  ],
  [
   [
-   "A",
-   "Khoan! Cổ vật thiệt là ổng kìa!",
-   {
-    "kieu": "nhi"
-   }
-  ],
-  [
    "B",
-   "Gấu đời cũ, hơi lì, còn xài được. Ba ngàn!",
+   "Ủa? Dây mới mà quấn băng keo chi?!",
    {
-    "kieu": "xiu"
+    "kieu": "la"
    }
   ],
   [
    "M",
-   "Ba ngàn?! Tui có kèm cái nón mà!",
+   "Quấn trước, ba đời sau thành cổ vật!",
    {
-    "kieu": "la"
+    "kieu": "xiu"
    }
   ]
  ],
@@ -152,16 +138,9 @@
   ],
   [
    "M",
-   "Gửi cho đứa nào còn xài dây sạc bánh tét!",
+   "Gửi cho đứa nào còn xài dây quấn băng keo!",
    {
     "kieu": "treu"
-   }
-  ],
-  [
-   "A",
-   "Ba ngàn hả? Tui mua ổng!",
-   {
-    "kieu": "nhi"
    }
   ]
  ]
