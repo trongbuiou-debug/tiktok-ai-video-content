@@ -1,0 +1,163 @@
+[
+ [
+  [
+   "A",
+   "Sếp ơi! Tui nộp đơn nghỉ việc!",
+   {
+    "doc": "Sếp ơi! Tui nộp đơn nghỉ việc!",
+    "kieu": "nhi"
+   }
+  ],
+  [
+   "M",
+   "Ủa? Có trả lương đâu mà nghỉ?",
+   {
+    "kieu": "xiu"
+   }
+  ]
+ ],
+ [
+  [
+   "A",
+   "Sáng, ông nhét tui chung túi với chìa khóa!",
+   {
+    "kieu": "nhi"
+   }
+  ],
+  [
+   "A",
+   "Trưa, ông lau tui bằng áo dính nước mắm!",
+   {
+    "kieu": "nhi"
+   }
+  ],
+  [
+   "M",
+   "Nước mắm ngon mà!",
+   {
+    "kieu": "treu"
+   }
+  ]
+ ],
+ [
+  [
+   "A",
+   "Chụp sếp ra củ khoai lang, cũng đổ thừa tui!",
+   {
+    "kieu": "nhi"
+   }
+  ],
+  [
+   "M",
+   "Góc đó tui ăn ảnh mà!",
+   {
+    "kieu": "treu"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Khoan ký! Phát đồ bảo hộ cho nó liền!",
+   {
+    "kieu": "la"
+   }
+  ],
+  [
+   "B",
+   "Kính camera hai tầng! Ba con mắt, ba cái nón!",
+   {
+    "doc": "Kính ca mê ra hai tầng! Ba con mắt, ba cái nón!",
+    "kieu": "loa"
+   }
+  ],
+  [
+   "M",
+   "Hai tầng? Có thang máy hông?",
+   {
+    "kieu": "xiu"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Hướng dẫn nhanh nè! Một, lau sạch bụi."
+  ],
+  [
+   "B",
+   "Hai, đặt đúng từng mắt. Ba, ấn nhẹ cho khít!"
+  ],
+  [
+   "M",
+   "Bốn, tăng ca!",
+   {
+    "kieu": "xiu"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Trên tấm ghi AR cộng AF, shop nói chống mờ sương.",
+   {
+    "doc": "Trên tấm ghi ây a, cộng ây ép. Sốp nói, chống mờ sương!"
+   }
+  ],
+  [
+   "M",
+   "Vậy mai đi Đà Lạt săn mây!",
+   {
+    "kieu": "treu"
+   }
+  ],
+  [
+   "B",
+   "Muốn gỡ thì có sẵn đồ tháo trên tấm nè!"
+  ]
+ ],
+ [
+  [
+   "A",
+   "Có nón rồi, tui rút đơn!",
+   {
+    "kieu": "nhi"
+   }
+  ],
+  [
+   "A",
+   "Còn tui? Kính đó đâu có che màn hình!",
+   {
+    "kieu": "xiu",
+    "ten": "Màn hình"
+   }
+  ],
+  [
+   "M",
+   "Trời ơi! Nghỉ hết rồi ai làm?!",
+   {
+    "kieu": "la"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Kính tui để ở giỏ hàng, nhớ chọn đúng đời máy nha!"
+  ],
+  [
+   "M",
+   "Gửi cho ông sếp nào hay hành camera!",
+   {
+    "doc": "Gửi cho ông sếp nào, hay hành ca mê ra!"
+   }
+  ],
+  [
+   "B",
+   "Tui cũng nộp đơn luôn nè!",
+   {
+    "kieu": "treu"
+   }
+  ]
+ ]
+]

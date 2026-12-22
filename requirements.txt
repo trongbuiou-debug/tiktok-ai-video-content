@@ -1,0 +1,8 @@
+pillow>=11
+numpy
+cairosvg>=2.7
+vieneu>=3.9
+tokenizers>=0.20,<1   # bản 1.0 làm VieNeu báo lỗi "no attribute encode"
+librosa>=0.11
+soundfile
+yt-dlp[default,curl-cffi]

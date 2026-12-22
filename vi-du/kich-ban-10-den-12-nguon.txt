@@ -1,0 +1,3 @@
+Link sản phẩm: https://vt.tiktok.com/ZS9apfHyLWMvM-JCQFY/
+Ảnh thật thuộc shop Phụ Kiện Táo VN nên không kèm trong gói.
+Tải: python scripts/tai-anh-san-pham.py "LINK" -o video/thu
