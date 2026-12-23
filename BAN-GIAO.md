@@ -66,7 +66,7 @@ File mp4 nằm ở thư mục `videos/` của project trên Claude, không có t
 | 14 | Cờ vua nam châm mini | `video-14b-co-vua-vua-rot-to-hu-tieu` | [link](https://vt.tiktok.com/ZS9apPerLtaDd-u6A0l/) | Ảnh thật, 53,9 giây, có gói đăng bài mẫu |
 | 15 | Cáp sạc, viết theo cách mới | chưa dựng | như số 13 | Chỉ có kịch bản và nghiên cứu trong `vi-du/` |
 
-Chủ kênh nói đã đăng một số video, nhưng chưa nói video nào và chưa gửi số liệu.
+Ảnh chụp ngày 22/12 cho thấy ít nhất video máy hút bụi và video cần câu đã đăng. Các video khác chưa rõ, và chưa có số liệu đầy đủ của video nào.
 
 ---
 
@@ -96,7 +96,7 @@ Chi tiết từng luật nằm trong `SKILL.md`. Bảng này ghi điều gì đ�
 | Giọng VieNeu-TTS: Bông là "Mỹ Duyên", Mít là "Đức Trí", má là "Kim Thanh" | Giọng miền Nam, miễn phí, chạy được trên CPU. Hai giọng chính đọc rõ chữ nhất khi thử |
 | Tốc độ giữ **1x**, dài 50 đến 60 giây, không quá 1 phút | Từng thử 1.2x theo góp ý người xem, chủ kênh nghe xong bảo giữ 1x. Dài quá thì cắt câu, không tua |
 | Ảnh sản phẩm thật có mặt xuyên suốt | Chủ kênh yêu cầu, thay cho hình vẽ minh họa ở các video đầu |
-| Mặt nhân vật và chữ nằm trong x 40 đến 592, y 138 đến 975 | Video 10 đăng lên bị ô tìm kiếm, cột nút và thẻ sản phẩm che. Số đo lấy từ ảnh chụp thật |
+| Mặt nhân vật và chữ nằm trong x 40 đến 592, y 138 đến 975 | Video đăng lên bị ô tìm kiếm, cột nút và thẻ sản phẩm che. Số đo lấy từ hai ảnh chụp video đã đăng |
 | Hiệu ứng âm thanh nhỏ hơn lời ít nhất 12 dB khi đang nói | Chủ kênh thấy hiệu ứng át lời thoại |
 | Nền đậm chất Việt Nam, tự vẽ | Chủ kênh yêu cầu, và tự vẽ thì không vướng bản quyền |
 
@@ -119,7 +119,7 @@ Chi tiết từng luật nằm trong `SKILL.md`. Bảng này ghi điều gì đ�
 
 1. **Chọn sản phẩm cho video kế tiếp.** Đã có 10 món tra được hoa hồng, đang chờ chủ kênh chọn. Đề nghị làm trước [máy ép tóc ZLIFE](https://shop.tiktok.com/vn/pdp/1734053588834550942): dễ diễn, hoa hồng khá. Bảng đầy đủ kèm link và ý tưởng: `du-lieu-rieng/san-loc/top-co-hoa-hong-2026-12-22.md`. Chưa món nào được thêm vào giỏ.
 2. **Dựng video đầu tiên theo bản 1.6.** Đây là lần thử thật đầu tiên của cả cách viết "có ích" lẫn quy trình chọn hook trước. Nếu muốn thử nhanh hơn thì dựng kịch bản 15 (cáp sạc): lời đã có, còn thiếu `canh.py`.
-3. **Xin số liệu các video đã đăng:** lượt xem, thời gian xem trung bình, tỷ lệ xem hết, lượt bấm giỏ. Ghi vào `so-hoc.md` và `so-dang-bai.md`. Hiện chưa có số nào, nên mọi luật vẫn là suy từ kênh khác và góp ý.
+3. **Xin số liệu các video đã đăng:** lượt xem, thời gian xem trung bình, tỷ lệ xem hết, lượt bấm giỏ. Ghi vào `so-hoc.md` và `so-dang-bai.md`. Hiện mới có lượt xem của hai video lúc vừa đăng, nên mọi luật vẫn là suy từ kênh khác và góp ý.
 4. **Xử lý chuyện video gắn giỏ lên view chậm** (chủ kênh báo ngày 22/12). Chưa rõ nguyên nhân. Các mẹo đã đưa đều chưa kiểm chứng, cần số liệu ở bước 3.
 5. **Quét sản phẩm lần hai.** Điểm "tốc độ tăng" chỉ có từ lần quét thứ hai. Chép `du-lieu-rieng/san-loc/lich-su.json` vào `cac-skill-khac/tiktok-san-loc-san-pham-viral/ket-qua/` trước khi chấm.
 
@@ -150,7 +150,7 @@ Chi tiết từng luật nằm trong `SKILL.md`. Bảng này ghi điều gì đ�
 |---|---|
 | GitHub | tài khoản `trongbuiou-debug`, repo [tiktok-ai-video-content](https://github.com/trongbuiou-debug/tiktok-ai-video-content), nhánh `main` |
 | Project trên Claude | [TIKTOK-VIDEO](https://claude.ai/code/project/chan_01RB9MZhaxMZ84mnHAAeWddW), chứa toàn bộ video và lịch sử trò chuyện |
-| TikTok của kênh | Đăng nhập sẵn trong Chrome của chủ kênh. Tên kênh chưa được ghi lại |
+| TikTok của kênh | Đăng nhập sẵn trong Chrome của chủ kênh. Tên hiển thị của kênh ghi trong `du-lieu-rieng/DOC-TRUOC.md` |
 | Giỏ hàng affiliate | [Trang trưng bày](https://shop.tiktok.com/streamer/showcase/product/list), cần đăng nhập |
 
 Không có mật khẩu hay khóa API nào được lưu trong project. Các công cụ đang dùng đều chạy không cần khóa.
