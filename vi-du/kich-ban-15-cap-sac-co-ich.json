@@ -1,0 +1,18 @@
+[
+ [["M", "Sao dây sạc nào của tui cũng hư ngay cái cổ vậy?", {"viec": "hook", "kieu": "la"}],
+  ["B", "Tại mỗi lần rút, ông nắm sợi dây mà giật đó!", {"viec": "vi_sao"}]],
+ [["B", "Trong cổ dây là mớ sợi đồng nhỏ xíu. Giật hoài thì nó đứt từ từ ở trỏng.", {"viec": "vi_sao", "nguon": "Engadget"}],
+  ["M", "Hèn chi ngoài còn nguyên, mà lúc vô pin lúc không!", {"viec": "vi_sao", "kieu": "la"}]],
+ [["B", "Bạn sờ thử cổ dây nhà mình đi. Nứt hay hở lõi thì đừng xài nữa.", {"viec": "tu_kiem", "nguon": "Engadget"}],
+  ["M", "Tui quấn băng keo xài tiếp hông được hả?", {"viec": "tu_kiem", "kieu": "treu"}],
+  ["B", "Hông nha, hở điện nguy hiểm lắm.", {"viec": "tu_kiem", "nguon": "ESFI, dẫn lại trên Engadget"}]],
+ [["B", "Dây còn tốt thì nhớ: cầm đầu cắm mà rút, cuộn lỏng tay, đừng để ghế cán lên.", {"viec": "meo", "nguon": "Engadget"}],
+  ["M", "Trời, ba cái tui làm ngược hết!", {"viec": "cuoi", "kieu": "la"}]],
+ [["B", "Sợi nào hư rồi thì coi sợi bọc dù này, có áo ngoài nên đỡ trầy hơn.", {"viec": "san_pham"}],
+  ["M", "Có loại hai mét hả? Nằm võng sạc luôn!", {"viec": "san_pham", "kieu": "treu"}]],
+ [["B", "Đầu Type-C cắm củ sạc, đầu dẹt cắm máy. Củ đời cũ hông có lỗ Type-C thì khoan mua nha.", {"viec": "cach_dung", "doc": "Đầu tai xi cắm củ sạc, đầu dẹt cắm máy. Củ đời cũ hông có lỗ tai xi thì khoan mua nha."}],
+  ["M", "Bọc dù rồi thì tui giật thoải mái hả?", {"viec": "gioi_han", "kieu": "xiu"}],
+  ["B", "Giật hoài thì dây nào cũng hư, ông ơi!", {"viec": "gioi_han", "kieu": "la"}]],
+ [["B", "Cáp tui để ở giỏ hàng, coi đúng cổng máy rồi hãy đặt.", {"viec": "keu_goi"}],
+  ["M", "Gửi cho đứa nào hay nắm dây mà giật đi!", {"viec": "keu_goi", "kieu": "treu"}]]
+]

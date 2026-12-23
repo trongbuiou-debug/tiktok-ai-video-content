@@ -40,6 +40,7 @@ def main():
     if a.anh:
         py(d / "canh.py", "-", a.anh)
         return
+    if a.buoc != "dung": py(s / "soat_kich_ban.py", d)     # chỉ nhắc, không chặn
     if a.buoc != "dung":
         for sub in ("vo_raw", "vo"):
             (d / sub).mkdir(exist_ok=True)

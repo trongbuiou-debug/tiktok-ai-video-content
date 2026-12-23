@@ -1,7 +1,7 @@
 import os, math, random, json, subprocess, sys, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-for _f in ("ve_co_ban.py", "props2.py", "dien_xuat.py", "nen_viet.py", "props3.py"):
+for _f in ("ve_co_ban.py", "props2.py", "dien_xuat.py", "nen_viet.py", "props3.py", "giai_thich.py"):
     exec(open(os.path.join(GOI, "scripts", _f), encoding="utf-8").read())
 from bear_d import bear
 

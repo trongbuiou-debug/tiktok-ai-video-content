@@ -1,10 +1,20 @@
 # Gói skill tạo video TikTok: Bông và Mít
 
-**Phiên bản: 1.5** (đóng gói ngày 22/12/2026)
+**Phiên bản: 1.6** (đóng gói ngày 23/12/2026)
 
 Gói này là bản sao độc lập, giúp một AI khác (Antigravity, Cursor, Codex...) làm được video cùng phong cách. Xóa lúc nào cũng được, không ảnh hưởng đến Claude hay project gốc.
 
-## Trong gói có gì
+## Ba skill trong repo
+
+Mỗi skill nằm riêng, sửa cái này không đụng cái kia. Mới vào thì đọc [BAN-GIAO.md](BAN-GIAO.md) trước.
+
+| Skill | Nằm ở | Việc |
+|---|---|---|
+| `tiktok-hoat-hinh-review-san-pham` | gốc repo (`SKILL.md`, `scripts/`, `vi-du/`) | Viết kịch bản và dựng video |
+| `tiktok-toi-uu-dang-bai` | [cac-skill-khac/tiktok-toi-uu-dang-bai](cac-skill-khac/tiktok-toi-uu-dang-bai/SKILL.md) | Chọn hook trước khi dựng, soạn caption, hashtag, giờ đăng |
+| `tiktok-san-loc-san-pham-viral` | [cac-skill-khac/tiktok-san-loc-san-pham-viral](cac-skill-khac/tiktok-san-loc-san-pham-viral/SKILL.md) | Tìm và chấm điểm 10 sản phẩm mỗi ngày |
+
+## Trong gói có gì (skill tạo video)
 
 | Thư mục, file | Dùng để làm gì |
 |---|---|
@@ -15,12 +25,17 @@ Gói này là bản sao độc lập, giúp một AI khác (Antigravity, Cursor,
 | `scripts/nen_viet.py` | 12 nền Việt Nam có chuyển động, tự vẽ |
 | `scripts/lam-video.py` | Tạo giọng đọc, vẽ hình, ghép âm thanh thành video |
 | `scripts/` (các file còn lại) | Phần vẽ gấu, giọng đọc, nhạc, hiệu ứng mà `lam-video.py` gọi tới |
+| `nghien-cuu-san-pham.md` | Cách tìm hiểu trên mạng trước khi viết kịch bản, chọn nguồn đáng tin |
+| `so-hoc.md` | Sổ học hằng ngày: học từ video nào, đổi gì, kết quả ra sao |
+| `scripts/phan-tich-video.py` | Đo nhịp video mẫu hoặc video của mình, xuất bảng ảnh để xem |
+| `scripts/soat_kich_ban.py` | Soát kịch bản: phần có ích, chữ sách vở, độ dài |
+| `scripts/giai_thich.py` | Hình giải thích: thẻ đố, kính lúp, bảng hợp hay không hợp, cột so sánh |
 | `so-kich-ban.md` | Sổ các kịch bản đã làm, để video sau không lặp hook và trò đùa |
 | `AGENTS.md` | Lời dặn ngắn cho AI agent khi mở thư mục này |
 | `hook-va-am-thanh.md` | Ngân hàng câu hook cà khịa, âm thanh đang trend, nguồn và bản quyền |
 | `scripts/am_thanh.py` | Kho hiệu ứng âm thanh tự tạo. Chạy không kèm gì để xem danh sách, kèm tên thư mục để xuất mp3 |
 | `am-thanh/giong/` | Câu chêm hài bằng giọng máy |
-| `vi-du/` | 10 kịch bản và 10 bộ cảnh. Bộ 12, 13, 14 đúng chuẩn mới nhất (dưới 1 phút, có hướng dẫn dùng nhanh, khung cận, ảnh thật). Chỉ chép cách vẽ và cách gọi hàm, không chép cốt truyện. Bộ 11 dài 80 giây nên phải thêm `--toi-da 90` khi dựng. Các bộ cũ hơn viết trước bộ lọc từ nhạy cảm, có thể phải đổi vài câu |
+| `vi-du/` | 10 kịch bản và 10 bộ cảnh. Bộ 12, 13, 14 đúng chuẩn mới nhất (dưới 1 phút, có hướng dẫn dùng nhanh, khung cận, ảnh thật). Chỉ chép cách vẽ và cách gọi hàm, không chép cốt truyện. Kịch bản 15 (chỉ có lời) là mẫu lời thoại chuẩn mới nhất. Bộ 11 dài 80 giây nên phải thêm `--toi-da 90` khi dựng. Các bộ cũ hơn viết trước bộ lọc từ nhạy cảm, có thể phải đổi vài câu |
 | `nhan-vat/kieu-D.png` | Hình chuẩn của nhân vật kiểu D |
 | `phan-tich/` | Báo cáo phong cách kênh mẫu |
 | `giong-mau/` | Giọng mẫu: Mỹ Duyên (Bông), Đức Trí (Mít) |
@@ -82,7 +97,7 @@ git clone https://github.com/trongbuiou-debug/tiktok-ai-video-content.git tiktok
 ```
 Khi có bản mới: vào thư mục đó, chạy `git pull`.
 
-**Claude Code:** clone vào `~/.claude/skills/tiktok-hoat-hinh-review-san-pham`.
+**Claude Code:** clone vào đâu cũng được, rồi chạy `./cai-skill.sh`. Lệnh này nối cả 3 skill vào `~/.claude/skills/`, về sau chỉ cần `git pull`. Đã clone thẳng vào `~/.claude/skills/tiktok-hoat-hinh-review-san-pham` từ trước thì `git pull` rồi chạy lệnh đó để có thêm 2 skill mới.
 
 **Antigravity:** chép cả thư mục `tiktok-hoat-hinh-review-san-pham` vào `.agents/skills/` trong thư mục dự án. Muốn dùng ở mọi dự án thì chép vào `~/.gemini/config/skills/`. Antigravity tự đọc `SKILL.md` khi bạn nhờ làm video.
 
@@ -100,6 +115,7 @@ Khi có bản mới: vào thư mục đó, chạy `git pull`.
 
 ## Lịch sử phiên bản
 
+- **1.6** (23/12/2026): Có ích là xương sống: tìm hiểu trên mạng trước khi viết (`nghien-cuu-san-pham.md`), 4 khung kịch bản, 7 nhịp, bớt cắt cảnh, lời thoại nối nhau như người nói với người. Thêm sổ học hằng ngày, máy soát kịch bản, máy đo nhịp video, hình giải thích, kịch bản mẫu 15. Kèm thêm 2 skill riêng: tối ưu đăng bài và săn lọc sản phẩm.
 - **1.5** (22/12/2026): Luật kịch bản chặt (bỏ tình tiết thừa, lặp, không dính sản phẩm) và cách nhấn câu bật cười bằng CHOT: dừng, zoom, phụ đề to, nhạc im. Viết lại ví dụ 13 và 14 theo luật này.
 - **1.4** (22/12/2026): Thêm 3 nền: trường quay đồ cổ, trong xe đò, quán hủ tiếu. Thêm ví dụ 13 (cáp sạc, định giá cổ vật) và 14 (cờ vua nam châm, tin nóng vua rớt vô tô hủ tiếu).
 - **1.3** (22/12/2026): Tốc độ 1x, tối đa 1 phút, mỗi video một hook và kịch bản khác hẳn, có hướng dẫn dùng nhanh 3 bước, ảnh sản phẩm thật xuyên suốt, 9 nền Việt Nam, khung hình né giao diện TikTok, bộ lọc từ nhạy cảm, hiệu ứng nhỏ hơn lời thoại, ví dụ 10, 11, 12.

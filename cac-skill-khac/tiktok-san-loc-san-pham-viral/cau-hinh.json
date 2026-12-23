@@ -1,0 +1,14 @@
+{
+  "cach": "mobilecli",
+  "udid": "",
+  "team_id": "",
+  "bundle_tiktok": "",
+  "nguon": [
+    {
+      "ten": "san-san-pham",
+      "tu_man_hinh_hien_tai": true,
+      "duong_di": [],
+      "so_man": 15
+    }
+  ]
+}

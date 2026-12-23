@@ -4,3 +4,9 @@ __pycache__/
 video/
 tiktok-tai-ve/
 .DS_Store
+hoc/
+du-lieu-rieng/
+node_modules/
+.appium/
+ket-qua/
+lich-su.json
