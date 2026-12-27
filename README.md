@@ -23,9 +23,15 @@ Mỗi skill nằm riêng, sửa cái này không đụng cái kia. Mới vào th
 | `videos/src/` | Kịch bản và mã cảnh từng video, để tham khảo cách vẽ |
 | `analysis/` | Bài học từ các video mẫu |
 
-**Chưa có trong repo:** hình và mã khớp của Nợ và Đời (`ma-nguon`, `ma-nguon-khop`), ảnh sản phẩm của shop, file giọng đã thu. Thiếu các thứ này thì bộ dựng chưa chạy được, lấy ở thư mục project trên Claude.
+Cài thêm: `pip install skia-python numpy pillow edge-tts` và ffmpeg. Linux cần `apt-get install libegl1 libgl1`.
 
-Mã đang trỏ tới `/mnt/project-files`, nên khi dùng ở máy khác hãy tạo liên kết `/mnt/project-files` tới thư mục repo, hoặc sửa lại đường dẫn. Vài script trong `loat/` còn dùng thư mục tạm `/home/user/lo`.
+**Sau khi clone, chạy một lần:** `python3 doi-duong-dan.py`. Lệnh này đổi các đường dẫn trong mã cho đúng máy của bạn.
+
+Thu giọng mới cần mạng tới `speech.platform.bing.com`. Giọng cũ nằm sẵn trong `videos/src/*/vo/`.
+
+**Bản quyền:** ảnh trong `videos/src/*/anh/` là của shop bán hàng, không thuộc về repo này.
+
+**Không có trong repo:** video thành phẩm, bảng hoa hồng, lời thoại chép từ kênh khác, lớp hình nháp `ma-nguon/` (đã thay bằng `ma-nguon-khop/`).
 
 ## Trong gói có gì (skill tạo video, bản gấu cũ)
 

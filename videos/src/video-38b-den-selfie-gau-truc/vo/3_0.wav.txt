@@ -1,0 +1,1 @@
+thường|Mỗi ô này hứng ánh sáng để tô màu. Thiếu sáng, tụi nó tô đại!

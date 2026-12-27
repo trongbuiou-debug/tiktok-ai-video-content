@@ -1,0 +1,138 @@
+[
+ [
+  [
+   "B",
+   "Tin nóng! Vua rớt vô tô hủ tiếu!",
+   {
+    "kieu": "la"
+   }
+  ],
+  [
+   "M",
+   "Hèn chi cục xương này nhai hoài hông mềm!",
+   {
+    "kieu": "xiu"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Xem lại tình huống! Bàn cờ thường, đi trên xe đò!",
+   {
+    "kieu": "loa"
+   }
+  ],
+  [
+   "M",
+   "Chiếu tướng! Ủa? Quân đâu hết trơn rồi?!",
+   {
+    "kieu": "la"
+   }
+  ]
+ ],
+ [
+  [
+   "A",
+   "Trẫm đứng hông vững, xe lắc là trẫm bay!",
+   {
+    "kieu": "nhi"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Cờ vua nam châm đây! Quân bám bàn như Mít bám má!",
+   {
+    "kieu": "loa"
+   }
+  ],
+  [
+   "M",
+   "Xe lắc nữa nè! Ủa, vua đứng yên luôn!",
+   {
+    "kieu": "la"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Hướng dẫn nhanh nè! Một, mở bàn cờ ra.",
+   {
+    "kieu": "thuong"
+   }
+  ],
+  [
+   "B",
+   "Hai, đặt quân vô từng ô. Ba, chơi xong gập lại, bỏ túi!",
+   {
+    "kieu": "thuong"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Shop ghi mở ra mười ba phân, vuông vức. Gập lại, gọn trong tay!",
+   {
+    "kieu": "thuong",
+    "doc": "Sốp ghi mở ra mười ba phân, vuông vức. Gập lại, gọn trong tay!"
+   }
+  ],
+  [
+   "M",
+   "Nhỏ vầy, tui tưởng kiến chơi cờ!",
+   {
+    "kieu": "treu"
+   }
+  ],
+  [
+   "B",
+   "Quân nhỏ xíu, đừng để em bé cầm nha!",
+   {
+    "kieu": "thuong"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Khoan, để tui húp miếng hủ tiếu đã!",
+   {
+    "kieu": "treu"
+   }
+  ],
+  [
+   "A",
+   "Ủa? Sao trẫm dính vô cái muỗng?!",
+   {
+    "kieu": "nhi"
+   }
+  ],
+  [
+   "B",
+   "Tin nóng! Vua đi tắm hủ tiếu lần hai!",
+   {
+    "kieu": "la"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Cờ tui để ở giỏ hàng, đi xe đò nhớ đem theo!",
+   {
+    "kieu": "thuong"
+   }
+  ],
+  [
+   "M",
+   "Gửi cho đứa nào thua cờ là đổ thừa xe lắc!",
+   {
+    "kieu": "treu"
+   }
+  ]
+ ]
+]
