@@ -1,0 +1,106 @@
+[
+ [
+  [
+   "B",
+   "Ủa, ai đây? Người tàng hình hả? À, selfie của ông Đời trong phòng tối!",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Tui đẹp trai mà sao hình ra cục than?!",
+   {
+    "viec": "hook",
+    "cx": "buồn",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Máy ảnh cần sáng chiếu vô mặt: quay lưng ra cửa sổ là tối thui, nên đứng đối diện nguồn sáng, giơ máy cao hơn mắt chút xíu.",
+   {
+    "viec": "meo",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Hết sáng thì có đèn selfie kẹp điện thoại này: kẹp vô là có ánh sáng ngay.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Chỉnh được độ sáng, sạc lại được, đi đâu cũng mang theo.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Kẹp đèn lên mép điện thoại, bấm nút bật, rồi chỉnh sáng vừa mặt.",
+   {
+    "viec": "huong_dan",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Cái đèn bé xíu, chiếu được cả phòng hông?",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Không, đèn nhỏ nên hợp chụp gần mặt thôi, chụp xa thì cần đèn lớn hơn.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Giờ tui hết là cục than rồi!",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Gửi đứa nào selfie như cục than! Đèn ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

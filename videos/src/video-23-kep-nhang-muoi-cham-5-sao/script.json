@@ -1,0 +1,129 @@
+[
+ [
+  [
+   "X",
+   "Nhà này năm sao nha, buffet mở cửa suốt đêm!",
+   {
+    "viec": "hook",
+    "cx": "phấn khích",
+    "ten": "Muỗi",
+    "doc": "Nhà này năm sao nha, búp phê mở cửa suốt đêm!"
+   }
+  ],
+  [
+   "M",
+   "Ủa, đứa nào đánh giá nhà tui vậy?",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Tại ông để xô nước đọng, muỗi nó đẻ ở trỏng đó!",
+   {
+    "viec": "vi_sao",
+    "cx": "giận",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Mỗi tuần đổ nước đọng một lần là bớt muỗi liền.",
+   {
+    "viec": "meo",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Tui đốt nhang, cắm vô ổ bánh mì nè!",
+   {
+    "viec": "cuoi",
+    "cx": "tỉnh rụi",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Trời! Tàn rớt đầy bàn kìa!",
+   {
+    "viec": "cuoi",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Xài cái này: kẹp giữ khoanh nhang, khay ở dưới hứng tàn.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Uốn cái cổ, kẹp ngay giữa khoanh, đặt chỗ bằng phẳng.",
+   {
+    "viec": "cach_dung",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Nhớ mở cửa sổ, để xa rèm với đồ dễ cháy nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "X",
+   "Một sao! Khách tới mà hông cho ăn!",
+   {
+    "viec": "cuoi",
+    "cx": "giận",
+    "ten": "Muỗi"
+   }
+  ],
+  [
+   "M",
+   "Cảm ơn quý khách, đừng ghé lại!",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Gửi đứa nào được muỗi chấm năm sao! Kẹp nhang ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

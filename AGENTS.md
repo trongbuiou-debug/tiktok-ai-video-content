@@ -1,6 +1,6 @@
 # Dành cho AI agent
 
-Gốc repo là skill làm video TikTok hoạt hình review sản phẩm bằng tiếng Việt, hai nhân vật Bông và Mít. Hai skill khác nằm riêng trong `cac-skill-khac/`: tối ưu đăng bài và săn lọc sản phẩm. Sửa skill nào chỉ đụng thư mục của skill đó.
+Gốc repo là skill làm video TikTok hoạt hình review sản phẩm bằng tiếng Việt, hai nhân vật Nợ và Đời (`characters/nhan-vat-moi/`). Phần nói về Bông và Mít bên dưới là bộ cũ. Hai skill khác nằm riêng trong `cac-skill-khac/`: tối ưu đăng bài và săn lọc sản phẩm. Sửa skill nào chỉ đụng thư mục của skill đó.
 
 Làm tiếp project này: đọc `BAN-GIAO.md` trước (đã xong gì, đã chốt gì, bước tiếp theo).
 

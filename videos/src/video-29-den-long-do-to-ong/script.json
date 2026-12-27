@@ -1,0 +1,117 @@
+[
+ [
+  [
+   "B",
+   "Ông treo đèn lồng đỏ rực trước nhà, hàng xóm tưởng quán mới khai trương kìa!",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Vậy khách đâu? Tui nấu sẵn nồi hủ tiếu rồi!",
+   {
+    "viec": "hook",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Tui còn tính nhét cây nến vô trong cho nó sáng nè.",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Dừng tay! Đèn giấy với nilon gặp lửa là bén liền!",
+   {
+    "viec": "vi_sao",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Muốn sáng thì xài đèn lét hoặc nến điện, treo xa bếp, xa nhang, xa rèm.",
+   {
+    "viec": "meo",
+    "cx": "thường",
+    "ten": "Nợ",
+    "doc": "Muốn sáng thì xài đèn lét hoặc nến điện, treo xa bếp, xa nhang, xa rèm."
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Còn treo cho đẹp thì có combo đèn lồng đỏ tổ ong mini này nè.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Xòe tròn ra, móc dây, rồi treo lên, có chữ Phúc với tua đỏ luôn.",
+   {
+    "viec": "huong_dan",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Mini mà xinh vậy, cái nào cũng có đèn bên trong hả?",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Đèn này để trang trí thôi, muốn sáng thì tự thêm đèn lét nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ",
+    "doc": "Đèn này để trang trí thôi, muốn sáng thì tự thêm đèn lét nha."
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Vậy tui mở quán hủ tiếu thiệt luôn nha!",
+   {
+    "viec": "cuoi",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Gửi đứa nào treo đèn nhìn như quán khai trương! Đèn lồng ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

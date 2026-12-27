@@ -1,4 +1,4 @@
-"""Hình giải thích cho dễ hiểu: thẻ đố A/B, danh sách ba ô, kính lúp soi bên trong, bảng hợp hay không hợp, số đếm, cột so sánh, ống đo, lịch lật.
+"""Hình giải thích cho dễ hiểu: thẻ đố A/B, danh sách ba ô, kính lúp soi bên trong, bảng hợp hay không hợp, số đếm, cột so sánh, ống đo, lịch lật, thanh mức theo giờ, trích dòng shop ghi, bộ phân loại theo màu.
 engine.py nạp file này, không chạy riêng. Vẽ theo tọa độ trong khung(). t là giây trong cảnh, t0 là lúc món đó hiện ra (lấy bằng luc(câu, "chữ") cho khớp lời)."""
 KEM, NAU = (255, 248, 230), (78, 50, 41)
 def _hien(t, t0, dur=.32): return ease_out_back((t - t0) / dur) if t > t0 else 0
@@ -79,3 +79,33 @@ def lich(im, t, x, y, to, s=1.0):
     d.rounded_rectangle((x - w + 5, y - h + 7, x + w + 5, y + h + 7), 16, fill=C["ink"]); d.rounded_rectangle((x - w, y - h, x + w, y + h), 16, fill=C["white"], outline=C["ink"], width=5); d.rounded_rectangle((x - w, y - h, x + w, y - h * .42), 16, fill=C["red"], outline=C["ink"], width=5)
     for q_ in (-.5, .5): d.line((x + w * q_, y - h - 12, x + w * q_, y - h + 14), fill=C["ink"], width=8)
     d.text((x, y + h * .26), c, font=_vua(c, int(2 * w - 20), int(46 * s)), fill=C["ink"], anchor="mm")
+def thanh_muc(im, t, ten, muc, x=320, y=860, rong=430, t0=0.0, sau="%"):
+    """Thanh mức gắn dưới nhân vật, tụt hoặc đầy theo giờ trôi. muc: 0 đến 1, đổi theo t bằng kf(). Dưới nửa thì vàng, dưới 1/5 thì đỏ."""
+    k = _hien(t, t0)
+    if k < .05: return
+    muc = min(1, max(0, muc)); d = ImageDraw.Draw(im); y += (1 - min(k, 1)) * 60; a, b = x - rong / 2, y - 46; mau = C["red"] if muc < .2 else C["yellow"] if muc < .5 else (90, 180, 250)
+    d.rounded_rectangle((a, b, a + rong, b + 92), 18, fill=(45, 45, 62), outline=C["ink"], width=5); so = f"{muc * 100:.0f}{sau}"; f = font(34); d.text((a + rong - 20, b + 28), so, font=f, fill=mau, anchor="rm")
+    d.text((a + 20, b + 28), ten, font=_vua(ten, rong - 60 - f.getbbox("100" + sau)[2], 32), fill=C["white"], anchor="lm"); o = (a + 20, b + 56, a + rong - 20, b + 76); d.rounded_rectangle(o, 10, fill=(95, 95, 115))
+    if muc > .03: d.rounded_rectangle((o[0], o[1], o[0] + max(20, (rong - 40) * muc), o[3]), 10, fill=mau)
+def trich_shop(im, t, dong, to=(), y=840, x=320, rong=500, t0=0.0, nguon="Trích mô tả của shop"):
+    """Mẩu giấy trích nguyên văn mô tả của shop, bút dạ quang tô dần chữ vừa nói. dong: các dòng chữ chép đúng trang hàng. to: [(số dòng, "chữ cần tô", giây), ...]."""
+    k = _hien(t, t0)
+    if k < .05: return
+    f = font(27, FONT2); cao = 40 * len(dong) + 60; y += (1 - min(k, 1)) * 80; a, b = x - rong / 2, y - cao / 2; d = ImageDraw.Draw(im)
+    d.rounded_rectangle((a + 5, b + 7, a + rong + 5, b + cao + 7), 14, fill=C["ink"]); d.rounded_rectangle((a, b, a + rong, b + cao), 14, fill=C["white"], outline=C["ink"], width=4)
+    for i, chu in enumerate(dong):
+        Y = b + 32 + 40 * i; g = _vua(chu, rong - 40, 27, FONT2)
+        for j, s, t1 in to:
+            if j != i or t < t1: continue
+            p = chu.index(s); u = a + 20 + g.getlength(chu[:p]); d.rounded_rectangle((u - 4, Y - 17, u - 4 + max(8, (g.getlength(s) + 8) * ease((t - t1) / .35)), Y + 17), 6, fill=(255, 224, 80))
+        d.text((a + 20, Y), chu, font=g, fill=C["ink"], anchor="lm")
+    d.text((a + rong - 18, b + cao - 20), nguon, font=font(20, FONT2), fill=(120, 100, 90), anchor="rm")
+def bo_loai(im, t, loai, y=700, x=320, rong=500, dau=None, t_dau=0.0):
+    """Phân loại theo màu: 2 đến 4 viên tròn hiện dần. loai: [("NÂU", (150, 95, 50), t0), ...]. Gọi lại y chang lúc khuyên mua, dau: mỗi loại True (hợp), False (không hợp) hoặc None."""
+    n = len(loai); b = rong / n; r = min(72, b * .4); d = ImageDraw.Draw(im); d.rounded_rectangle((x - rong / 2 + 5, y - r - 30 + 7, x + rong / 2 + 5, y + r + 72 + 7), 22, fill=C["ink"]); d.rounded_rectangle((x - rong / 2, y - r - 30, x + rong / 2, y + r + 72), 22, fill=KEM, outline=C["ink"], width=5)
+    for i, (chu, mau, t0) in enumerate(loai):
+        cx = x + (i - (n - 1) / 2) * b; k = _hien(t, t0)
+        if k < .05: d.text((cx, y), "?", font=font(56), fill=(170, 150, 135), anchor="mm"); continue
+        q = r * k; d.ellipse((cx - q, y - q, cx + q, y + q), fill=mau, outline=C["ink"], width=5); d.ellipse((cx - q * .55, y - q * .65, cx - q * .1, y - q * .35), fill=tuple(min(255, c + 80) for c in mau))
+        d.text((cx, y + r + 34), chu, font=_vua(chu, b - 14, 32), fill=C["ink"], anchor="mm")
+        if dau and dau[i] is not None and t >= t_dau + .15 * i: _dau(d, cx + r * .72, y - r * .72, 25 * min(1, _hien(t, t_dau + .15 * i)), dau[i])

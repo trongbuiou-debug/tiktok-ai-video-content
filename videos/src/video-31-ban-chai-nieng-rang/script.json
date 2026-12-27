@@ -1,0 +1,106 @@
+[
+ [
+  [
+   "B",
+   "Để Nợ lấy kính lúp tìm kho báu trong răng ông: một cọng rau, hai hạt cơm, một cái gì không rõ!",
+   {
+    "viec": "hook",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Hôm qua ăn cơm tấm, nó ở lại làm khách luôn!",
+   {
+    "viec": "hook",
+    "cx": "buồn",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Răng niềng có mắc cài với dây, thức ăn kẹt dễ mà bàn chải thường khó chui vô.",
+   {
+    "viec": "vi_sao",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Cầm bàn chải nghiêng bốn mươi lăm độ sát viền nướu, chải sau mỗi bữa ăn, nhẹ tay thôi.",
+   {
+    "viec": "meo",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Chỗ kẽ thì có bàn chải đầu nhỏ, cổ nghiêng, lông mềm này nè.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Đưa đầu nhỏ vô sát mắc cài, quét lên, rồi quét xuống.",
+   {
+    "viec": "huong_dan",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Vậy khỏi cần bàn chải thường hả?",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Không đâu, vẫn chải thường, vẫn đi khám niềng đúng hẹn nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Giờ răng tui hết kho báu rồi nè!",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Gửi đứa nào niềng răng mà bữa nào cũng để lại kho báu! Bàn chải ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

@@ -1,0 +1,1 @@
+cd /home/user/lo/$1; export NUMBA_CACHE_DIR=/tmp; python3 canh.py gio && python3 /mnt/project-files/skill-nguon/scripts/music4.py . >/dev/null; python3 /mnt/project-files/characters/nhan-vat-moi/bo-dung/tron_am.py .

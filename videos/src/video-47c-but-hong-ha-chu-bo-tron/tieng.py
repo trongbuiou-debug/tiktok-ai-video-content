@@ -1,0 +1,10 @@
+TIENG = [(0, 0, 0, "giat_minh", 1.0), (0, 0, "Chữ", "cuoi_be", .8), (0, 0, "ông", "vut_hoat_hinh", .8), (0, 0, "bò", "xe_giay", .9), (0, 0, "khỏi", "vut", .7), (0, 0, "vở", "tat_giay", .7), (0, 1, 0, "coi", 1.0), (0, 1, "Tui", "vut2", .8), (0, 1, "nộp", "trong_don", .8), (0, 1, "mà", "bich", .7),
+ (1, 0, 0, "vut_cao", .8), (1, 0, .3, "no_tram", 1.0), (1, 0, "nó", "vut_ngan", .6), (1, 0, "Bút", "chum_choe", 1.0), (1, 0, "Hà", "lap_lanh", .8), (1, 0, "kim", "vo_tay", .8),
+ (2, 0, 0, "giay", .9), (2, 0, "nửa", "len_not", .7), (2, 0, "nên", "vut_ngan", .8), (2, 0, "ra", "bop", .8), (2, 0, "đó", "bop2", .8), (2, 0, "ngay", "trong_don", .9), (2, 0, "lối", "ding", .8),
+ (3, 0, 0, "tho_dai", .6), (3, 0, "ngòi", "phet", .9), (3, 0, "e", "bop", .7), (3, 0, "o", "bop2", .7), (3, 0, "dính", "dung_roi", 1.0), (3, 0, "cô", "tat_giay", .8), (3, 0, "tưởng", "len_not", .8), (3, 0, "ngoài", "chuong_xe", .6),
+ (4, 0, 0, "vut", .6), (4, 0, "to", "phet", .8), (4, 0, "lỗ", "bong_bong", .8), (4, 0, "lấp", "bich_nang", .9), (4, 0, "nhỏ", "vut_ngan", .8), (4, 0, "còn", "ding", .9), (4, 0, "ra", "bung_tay", .7),
+ (5, 0, .3, "bat_nay", 1.0), (5, 0, "viết", "giay", .9), (5, 0, "tay", "giay", .7), (5, 0, "đậy", "vut", .6), (5, 0, "cụp", "tach", 1.0), (5, 0, "ngòi", "bung_tay", .7),
+ (6, 0, 0, "lap_lanh", .8), (6, 0, "xấu", "vit", .8), (6, 0, "phép", "xuoc_dia", .9), (6, 0, "đâu", "dung_roi", .8), (6, 0, "Phải", "bat_nay", .7), (6, 0, "luyện", "bich_nang", 1.0),
+ (7, 0, 0, "vut2", .6), (7, 0, "xanh", "bong_bong", .9), (7, 0, "đen", "bong_bong", .9), (7, 0, "tím", "bong_bong", .9), (7, 0, "Nộp", "giay", .8), (7, 0, "đúng", "ding", .9), (7, 0, "nha", "cuoi_be", .5),
+ (8, 0, 0, "tat_giay", .8), (8, 0, "giỏ", "tien", 1.0), (8, 0, "trái", "xu", .6), (8, 0, "năm", "bop", .7), (8, 0, "mười", "bop2", .7), (8, 0, "cây", "bop", .8), (8, 1, 0, "giat_minh", .9), (8, 1, "chữ", "vut_hoat_hinh", .8), (8, 1, "nữa", "xe_giay", .8), (8, 1, ("cuoi", .1), "cuoi_khuc_khich", .8)]
+NHAC = {0: "cang", 1: "vui", 3: "bua", 5: "vui", 6: "bua", 7: "vui"}; NEN_TIENG = {}

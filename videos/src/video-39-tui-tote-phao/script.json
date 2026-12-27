@@ -1,0 +1,106 @@
+[
+ [
+  [
+   "B",
+   "Bác sĩ Nợ chẩn đoán: vai trái của Đời xệ xuống, nguyên nhân do cái túi nhồi cả cái nhà!",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Tui chỉ nhét hai cuốn sách, ba chai nước, một cái sạc thôi mà!",
+   {
+    "viec": "hook",
+    "cx": "buồn",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Túi nặng đeo một bên là vai lệch, mỏi lưng. Để đồ nặng thấp, sát lưng, và nhớ đổi vai.",
+   {
+    "viec": "meo",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Muốn đeo chéo cho gọn thì có túi tote phao này: vải phao phồng, dây đeo chéo.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Túi đa năng, đi học, đi gym, đi làm, đi biển đều hợp.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Xếp đồ nè: nặng nhất nằm dưới đáy sát lưng, nhẹ để lên trên, rồi đeo chéo cho cân.",
+   {
+    "viec": "huong_dan",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Vải phao thì đi biển ướt có sao hông?",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Shop không ghi rõ chống nước, nên coi kỹ mô tả, đồ sợ ướt thì bỏ thêm túi nilon nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Vai tui thẳng như cây tăm!",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Gửi đứa nào nhét cả cái nhà vô túi! Túi ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

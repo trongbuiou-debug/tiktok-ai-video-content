@@ -1,0 +1,128 @@
+[
+ [
+  [
+   "B",
+   "Úp cái bàn phím xuống, rớt ra nguyên dĩa cơm tấm!",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Ủa, miếng sườn tháng trước tui kiếm hoài!",
+   {
+    "viec": "hook",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Ông vừa ăn vừa gõ, vụn lọt xuống khe, phím mới kẹt đó.",
+   {
+    "viec": "vi_sao",
+    "cx": "giận",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Tắt máy, úp xuống, vỗ nhẹ cho rớt bớt đã.",
+   {
+    "viec": "meo",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Còn cái cứng đầu thì có bạn này: hút không dây, tám đầu thay.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Khe nhỏ thì đầu dẹp, bàn phím thì đầu chổi, nệm thì đầu nệm.",
+   {
+    "viec": "cach_dung",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Bay vô hết đi mấy bé vụn!",
+   {
+    "viec": "cuoi",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Ê! Chiếc vớ của tui!",
+   {
+    "viec": "cuoi",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Đồ khô thôi nha, đừng hút nước. Xài xong nhớ giũ lưới lọc.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Sạch rồi! Ăn mừng dĩa cơm tấm nữa!",
+   {
+    "viec": "cuoi",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Tránh xa cái bàn phím ra!",
+   {
+    "viec": "cuoi",
+    "cx": "giận",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Gửi đứa nào nuôi cơm trong bàn phím! Máy ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

@@ -1,0 +1,106 @@
+[
+ [
+  [
+   "M",
+   "Nợ ơi, Tết tới nơi mà cửa kính nhà mình trống trơn như nhà bỏ hoang!",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Ông dán giấy đỏ bằng băng keo hồi hôm, quên rồi hả?",
+   {
+    "viec": "hook",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Sáng ra giấy rớt hết, keo dính nhớp, lau hoài hông sạch.",
+   {
+    "viec": "vi_sao",
+    "cx": "giận",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Muốn dán gì lên kính thì lau cho khô, kính phải trơn nhẵn mới bám.",
+   {
+    "viec": "meo",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Còn muốn khỏi keo thì xài miếng dán tĩnh điện này: chữ tiếng Việt, hoa mai hoa đào.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Lau khô kính, áp miếng dán lên, rồi miết nhẹ từ giữa ra.",
+   {
+    "viec": "huong_dan",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Dán ở trong mà người ngoài đọc được chữ hông?",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Shop ghi dán được hai mặt kính, mà kính nhám hay kính ướt là rớt à nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Hết trơ trọi rồi! Hàng xóm đi ngang chắc xin vía luôn!",
+   {
+    "viec": "cuoi",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Gửi đứa nào còn dán Tết bằng băng keo! Miếng dán ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

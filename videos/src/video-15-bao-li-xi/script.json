@@ -1,0 +1,19 @@
+[
+ [["M","Đứng yên hết! Tờ năm trăm lộn vô bao hai chục rồi!",{"viec":"hook","kieu":"la"}],
+  ["B","Tại ông xài một kiểu bao cho mọi mệnh giá đó!",{"viec":"vi_sao"}]],
+ [["B","Hai tờ này cùng tông xanh, gói vội là dễ cầm nhầm lắm.",{"viec":"vi_sao","nguon":"Techcombank"}],
+  ["M","Mà bao y chang nhau, thám tử cũng bó tay!",{"viec":"vi_sao"}]],
+ [["B","Còn tiền mới hay dính nhau, tưởng một tờ mà ra hai tờ.",{"viec":"vi_sao","nguon":"Ngân hàng Trung ương Anh"}],
+  ["M","Hèn chi năm ngoái thằng Tí khen tui đẹp trai!",{"viec":"cuoi","kieu":"xiu"}]],
+ [["B","Nên gói xong từng xấp một, nhớ tách từng tờ ra.",{"viec":"meo"}],
+  ["B","Rồi chấm bút chì sau bao: một chấm hai chục, hai chấm năm chục.",{"viec":"meo"}]],
+ [["M","Trời, ai đi chúc Tết mà lật bao đếm chấm!",{"viec":"cuoi","kieu":"treu"}],
+  ["B","Vậy xài bao lì xì Tết con dê đi, mỗi mệnh giá một kiểu hình!",{"viec":"san_pham"}]],
+ [["B","Một, chọn kiểu: dê con hai chục, Phúc Lộc năm chục, dê vàng năm trăm.",{"viec":"cach_dung"}],
+  ["B","Hai, chụp hình lại kẻo quên. Ba, để riêng từng xấp.",{"viec":"cach_dung"}]],
+ [["M","Vậy mua về là có sẵn tiền ở trỏng luôn hả?",{"viec":"cuoi","kieu":"treu"}],
+  ["B","Mơ đi! Nhớ coi kỹ mẫu với số lượng rồi hãy đặt nha.",{"viec":"gioi_han"}]],
+ [["M","Yên tâm, bí mật này chỉ hai đứa mình biết!",{"viec":"cuoi"}],
+  ["B","Ủa, vậy sao đứa nào cũng đòi bao dê vàng?",{"viec":"cuoi","kieu":"la"}]],
+ [["B","Bao ở giỏ hàng nè. Gửi đứa hay lì xì lộn, nhớ giấu tụi nhỏ nha!",{"viec":"keu_goi"}]]
+]

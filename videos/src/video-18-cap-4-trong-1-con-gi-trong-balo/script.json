@@ -1,0 +1,128 @@
+[
+ [
+  [
+   "B",
+   "Á! Trong balo ông có con gì kìa!",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Bình tĩnh, sợi dây sạc thôi.",
+   {
+    "viec": "hook",
+    "cx": "tỉnh rụi",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Một sợi mà dắt theo nguyên bầy vậy hả?",
+   {
+    "viec": "vi_sao",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Tại mỗi máy đòi một đầu cắm khác nhau.",
+   {
+    "viec": "vi_sao",
+    "cx": "buồn",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Cuốn từng sợi thành vòng tròn lỏng, kẹp lại là hết rối.",
+   {
+    "viec": "meo",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Lười cuốn thì có cục này: bốn đầu trong một, kéo ra tới một mét.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Để tui đo thử cái bụng coi mấy mét!",
+   {
+    "viec": "cuoi",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Dây sạc chớ có phải thước dây đâu!",
+   {
+    "viec": "cuoi",
+    "cx": "giận",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Kéo đều hai đầu, tới hết thì ngưng. Kéo nhẹ cái nữa là nó thu vô.",
+   {
+    "viec": "cach_dung",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Sạc nhanh cỡ nào còn tùy cục sạc với máy của bạn nữa nghen.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Ủa, sao nó thu luôn tui vậy trời!",
+   {
+    "viec": "cuoi",
+    "cx": "sốc",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Gửi đứa nào mở balo ra như tô mì gói! Dây ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

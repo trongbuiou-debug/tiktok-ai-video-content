@@ -38,7 +38,7 @@ def soat(d):
             if v not in khai: nhac.append(f"Thiếu \"{v}\": {ly}.")
         if "san_pham" in khai:
             vt = sum(dem(c[3]) for c in cau[:khai.index("san_pham")]) / tong; print(f"Bắt đầu nói tới món hàng ở khoảng {vt:.0%} video.")
-            if not .38 <= vt <= .66: nhac.append("Nên giới thiệu món hàng ở khoảng 40 đến 65% video, sau khi người coi đã hiểu vì sao cần.")
+            if vt > .25: nhac.append("Món hàng ra trễ. Phải choán khung và được gọi tên ở giây 3 đến 6, ngay sau câu hook.")
     if not (d / "nghien-cuu.md").exists(): nhac.append("Chưa có nghien-cuu.md trong thư mục video (xem nghien-cuu-san-pham.md).")
     print("\n".join("NHẮC  " + x for x in nhac) or "Không có gì phải nhắc."); return nhac
 if __name__ == "__main__": soat(sys.argv[1])

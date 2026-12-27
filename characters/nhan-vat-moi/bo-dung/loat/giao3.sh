@@ -1,0 +1,2 @@
+# giao3.sh SO ten : chép video bản c + nguồn
+n=$1; D=/mnt/project-files/videos; S=$D/src/video-${n}c-$2; mkdir -p $S/anh $S/vo; cp /home/user/lo/${n}c/video.mp4 $D/video-${n}c-$2.mp4; cd /home/user/lo/${n}c; cp canh.py tieng.py script.json durs.json timeline.json $S/; sed -i 's|/home/user/lo/them.py|/mnt/project-files/characters/nhan-vat-moi/bo-dung/dau_phim.py|' $S/canh.py; cp anh/* $S/anh/; cp -r vo/* $S/vo/; ls -la $D/video-${n}c-$2.mp4

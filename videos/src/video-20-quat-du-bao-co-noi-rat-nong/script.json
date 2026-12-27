@@ -1,0 +1,128 @@
+[
+ [
+  [
+   "B",
+   "Dự báo thời tiết Sài Gòn: sáng nóng, trưa nóng, chiều có nơi rất nóng!",
+   {
+    "viec": "hook",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Tui đang ở có nơi nè.",
+   {
+    "viec": "hook",
+    "cx": "buồn",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Trời đất, ông chảy thành vũng luôn rồi!",
+   {
+    "viec": "cuoi",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Mồ hôi phải bay hơi thì người mới mát. Đứng gió là nó đọng lại đó.",
+   {
+    "viec": "vi_sao",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Mẹo nè: lau khăn ướt sau gáy rồi quạt, mát lẹ lắm.",
+   {
+    "viec": "meo",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Đi đường thì có bạn này: nhỏ bằng bàn tay, chỉnh gió mạnh nhẹ.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "A a a a! Tui là người máy!",
+   {
+    "viec": "cuoi",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Ai mua quạt cũng làm trò này hết trơn.",
+   {
+    "viec": "cuoi",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Nắng gắt thì vô bóng mát, uống nước. Quạt đâu phải máy lạnh.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Mát rồi, tui đi phơi đồ đây!",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Tin mới: mưa tới liền!",
+   {
+    "viec": "cuoi",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Gửi đứa nào ra đường năm phút là ướt như mới tắm! Quạt ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

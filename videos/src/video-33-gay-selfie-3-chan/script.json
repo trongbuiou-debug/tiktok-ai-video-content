@@ -1,0 +1,107 @@
+[
+ [
+  [
+   "X",
+   "Cứu tui! Đời kê tui lên hộp mì gói để quay video, tui té hoài à!",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Đồ vật",
+    "doc": "Cứu tui! Đời kê tui lên hộp mì gói để quay video, tui té hoài à!"
+   }
+  ],
+  [
+   "M",
+   "Té chút xíu, mì gói chắc lắm mà!",
+   {
+    "viec": "hook",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Muốn quay đẹp thì đặt máy cao hơn mắt chút xíu, và quay mặt ra phía có sáng, đừng ngược sáng.",
+   {
+    "viec": "meo",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Khỏi kê mì gói, có gậy ba chân này: cầm tay hay dựng xuống bàn đều được, cao tới một mét bảy.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Có điều khiển từ xa để bấm chụp, gắn thêm đèn cho sáng mặt.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Mở ba chân ra, kẹp điện thoại vô, rồi bấm nút từ xa, ông chạy ra đứng cười.",
+   {
+    "viec": "huong_dan",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Chân mỏng vậy, gió thổi có ngã hông?",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Nên dựng chỗ phẳng, tránh chỗ gió mạnh, kéo cao hết cỡ cũng dễ đổ hơn nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "X",
+   "Cảm ơn nha, tui hết té rồi, giờ tui đứng như người mẫu!",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Đồ vật"
+   }
+  ],
+  [
+   "B",
+   "Gửi đứa nào quay video bằng hộp mì gói! Gậy ba chân ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

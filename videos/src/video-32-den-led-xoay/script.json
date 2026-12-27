@@ -1,0 +1,108 @@
+[
+ [
+  [
+   "B",
+   "Câu đố Tết! Ông muốn thay bóng đèn trong nhà, việc đầu tiên là gì?",
+   {
+    "viec": "hook",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Leo lên ghế, vặn lẹ cho kịp ăn cơm!",
+   {
+    "viec": "hook",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Sai bét! Phải tắt công tắc, đợi bóng nguội rồi mới vặn, kẻo giật điện hoặc bỏng tay.",
+   {
+    "viec": "meo",
+    "cx": "giận",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Đã vặn bóng thì thay luôn bóng đổi màu cho vui: đèn LED xoay ba trăm sáu mươi độ này nè.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ",
+    "doc": "Đã vặn bóng thì thay luôn bóng đổi màu cho vui: đèn lét xoay ba trăm sáu mươi độ này nè."
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Nó đổi đủ màu, xoay vòng tròn, hắt ánh sáng quét khắp tường, khỏi mua cả chục cái đèn.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Tắt điện, cắm đèn vô đui, rồi bật công tắc lên là tiệc bắt đầu.",
+   {
+    "viec": "huong_dan",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Vậy khỏi cần đèn đọc sách luôn hả?",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Đâu có, đèn này để tạo không khí, học bài thì vẫn xài đèn thường nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ",
+    "doc": "Đâu có, đèn này để tạo không khí, học bài thì vẫn xài đèn thường nha."
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Tui bật tiệc Tết tại gia! Ai tới nhảy nào!",
+   {
+    "viec": "cuoi",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Gửi đứa nào mở tiệc mà nhà tối như hang! Đèn xoay ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

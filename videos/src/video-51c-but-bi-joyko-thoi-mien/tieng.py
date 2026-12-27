@@ -1,0 +1,9 @@
+TIENG = [(0, 0, 0, "dong_ho", .9), (0, 0, "đây", "chuong_gio", .8), (0, 0, "sẽ", "xuoc_dia", .5), (0, 0, "trả", "bung_tay", .9), (0, 0, "mượn", "coi", .3), (0, 0, "qua", "dong_ho", .7), (0, 1, 0, "bung_tay2", .9), (0, 1, "Tui", "bat_nay", .9), (0, 1, "liền", "cuoi_khuc_khich", .7),
+ (1, 0, 0, "lap_lanh", .9), (1, 0, .28, "no_tram", 1.0), (1, 0, "Hộp", "chum_choe", 1.0), (1, 0, "Joyko", "vo_tay", .7), (1, 0, "hai", "rac", .8), (1, 0, "lận", "ding", .7),
+ (2, 0, 0, "vut", .7), (2, 0, "xoắn", "vut_hoat_hinh", .7), (2, 0, "thân", "xuoc_dia", .5), (2, 0, "đủ", "trong_don", .8), (2, 0, "màu", "bong_bong", .8), (2, 0, "ngó", "vut2", .7), (2, 0, "nhận", "chuong_ban", .8), (2, 0, "liền", "hit_ha", .6),
+ (3, 0, 0, "tho_dai", .8), (3, 0, "mua", "xu", .7), (3, 0, "toàn", "vut_ngan", .8), (3, 0, "khác", "vut_cao", .7), (3, 0, "Cho", "vut2", .7), (3, 0, "cái", "bop", .6), (3, 0, "biến", "bong_no", .8), (3, 0, "mất", "ken_buon", .8),
+ (4, 0, 0, "vut_ngan", .7), (4, 0, "bi", "ly", .8), (4, 0, "xíu", "ding", .6), (4, 0, "lăn", "bat_nay", .7), (4, 0, "kéo", "phet", .7), (4, 0, "đó", "len_not", .7),
+ (5, 0, 0, "ken_buon", .5), (5, 0, "Quẹt", "giay", .9), (5, 0, "vòng", "giay", .8), (5, 0, "nháp", "giay", .7), (5, 0, "đậy", "vut_ngan", .7), (5, 0, "nắp", "tach", 1.0), (5, 0, "cắm", "bop2", .8), (5, 0, "đầu", "rac", .8),
+ (6, 0, 0, "trong_don", .7), (6, 0, "bi", "tach", .6), (6, 0, "hông", "dung_roi", .7), (6, 0, "gel", "vai", .7), (6, 0, "Và", "vut", .7), (6, 0, "vỏ", "bop", .7), (6, 0, "hỏi", "chup", .7), (6, 0, "mực", "bong_bong", .8),
+ (7, 0, 0, "lap_lanh", .8), (7, 0, "giỏ", "tien", 1.0), (7, 0, "trái", "xu", .6), (7, 1, 0, "dong_ho", .9), (7, 1, "sẽ", "chuong_gio", .7), (7, 1, "bấm", "bung_tay", .9), (7, 2, 0, "bung_tay2", .8), (7, 2, "Bấm", "tach", 1.0), (7, 2, ("cuoi", .1), "chum_choe", .8), (7, 2, ("cuoi", .4), "cuoi_be", .7)]
+NHAC = {0: "cang", 1: "vui", 3: "bua", 5: "vui", 6: "bua", 7: "vui"}; NEN_TIENG = {}

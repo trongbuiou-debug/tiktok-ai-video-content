@@ -1,0 +1,129 @@
+[
+ [
+  [
+   "B",
+   "Ủa, ông leo lên nóc tủ lạnh chi vậy?",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Suỵt! Chỗ này mới có hai vạch sóng!",
+   {
+    "viec": "hook",
+    "cx": "tỉnh rụi",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Tại sóng WiFi chui qua mỗi bức tường là yếu đi một chút.",
+   {
+    "viec": "vi_sao",
+    "cx": "thường",
+    "ten": "Nợ",
+    "doc": "Tại sóng goai phai chui qua mỗi bức tường là yếu đi một chút."
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Thử đem cục phát ra giữa nhà, để cao lên, đừng nhét trong tủ.",
+   {
+    "viec": "meo",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Nhà dài quá thì thêm bạn sáu râu này, đứng giữa đường chuyền sóng tiếp.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Để tui cắm trong góc hông có sóng luôn!",
+   {
+    "viec": "cuoi",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Sai rồi! Chỗ đó có sóng đâu mà chuyền!",
+   {
+    "viec": "cach_dung",
+    "cx": "giận",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Cắm khoảng giữa, chỗ còn hai ba vạch là vừa.",
+   {
+    "viec": "cach_dung",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Nó kéo sóng đi xa hơn thôi, chớ gói mạng chậm thì vẫn chậm nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Sóng tới phòng rồi, xuống đi ông!",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Thôi, ở đây mát quen rồi.",
+   {
+    "viec": "cuoi",
+    "cx": "tỉnh rụi",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Gửi đứa nào đi khắp nhà săn sóng! Bạn sáu râu ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

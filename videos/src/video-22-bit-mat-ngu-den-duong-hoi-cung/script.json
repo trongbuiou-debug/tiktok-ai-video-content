@@ -1,0 +1,129 @@
+[
+ [
+  [
+   "M",
+   "Tui khai! Tui ăn miếng bánh cuối cùng đó!",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Ông khai với ai vậy? Đèn đường mà!",
+   {
+    "viec": "hook",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Đèn rọi vô mặt, não tưởng còn sớm nên khó ngủ sâu.",
+   {
+    "viec": "vi_sao",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Kéo rèm lại, úp cái điện thoại xuống trước đã.",
+   {
+    "viec": "meo",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Vẫn sáng thì có bạn này: hai cái hốc 3D, hông đè lên mí mắt.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ",
+    "doc": "Vẫn sáng thì có bạn này: hai cái hốc ba đê, hông đè lên mí mắt."
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Ngầu hông? Siêu nhân bóng đêm nè!",
+   {
+    "viec": "cuoi",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Coi chừng cái tủ!",
+   {
+    "viec": "cuoi",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Đeo lên, chỉnh dây vừa khít thôi, đừng siết chặt.",
+   {
+    "viec": "cach_dung",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Mất ngủ hoài thì đi khám nha, bịt mắt chỉ che sáng thôi.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Ngủ đã quá! Mới có sáu giờ sáng hả?",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Sáu giờ chiều đó ông!",
+   {
+    "viec": "cuoi",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Gửi đứa nào ngủ mà bị đèn đường hỏi cung! Bịt mắt ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

@@ -1,6 +1,6 @@
 # Gói skill tạo video TikTok: Bông và Mít
 
-**Phiên bản: 1.6** (đóng gói ngày 23/12/2026)
+**Phiên bản: 1.7** (đẩy lên ngày 27/12/2026)
 
 Gói này là bản sao độc lập, giúp một AI khác (Antigravity, Cursor, Codex...) làm được video cùng phong cách. Xóa lúc nào cũng được, không ảnh hưởng đến Claude hay project gốc.
 
@@ -14,7 +14,20 @@ Mỗi skill nằm riêng, sửa cái này không đụng cái kia. Mới vào th
 | `tiktok-toi-uu-dang-bai` | [cac-skill-khac/tiktok-toi-uu-dang-bai](cac-skill-khac/tiktok-toi-uu-dang-bai/SKILL.md) | Chọn hook trước khi dựng, soạn caption, hashtag, giờ đăng |
 | `tiktok-san-loc-san-pham-viral` | [cac-skill-khac/tiktok-san-loc-san-pham-viral](cac-skill-khac/tiktok-san-loc-san-pham-viral/SKILL.md) | Tìm và chấm điểm 10 sản phẩm mỗi ngày |
 
-## Trong gói có gì (skill tạo video)
+## Bộ dựng Nợ và Đời (đang dùng)
+
+| Thư mục | Có gì |
+|---|---|
+| `characters/nhan-vat-moi/` | Hồ sơ nhân vật, giọng, bối cảnh Sài Gòn |
+| `characters/nhan-vat-moi/bo-dung/` | Bộ dựng video, kho tiếng động. Đọc `HUONG-DAN-DUNG.md` |
+| `videos/src/` | Kịch bản và mã cảnh từng video, để tham khảo cách vẽ |
+| `analysis/` | Bài học từ các video mẫu |
+
+**Chưa có trong repo:** hình và mã khớp của Nợ và Đời (`ma-nguon`, `ma-nguon-khop`), ảnh sản phẩm của shop, file giọng đã thu. Thiếu các thứ này thì bộ dựng chưa chạy được, lấy ở thư mục project trên Claude.
+
+Mã đang trỏ tới `/mnt/project-files`, nên khi dùng ở máy khác hãy tạo liên kết `/mnt/project-files` tới thư mục repo, hoặc sửa lại đường dẫn. Vài script trong `loat/` còn dùng thư mục tạm `/home/user/lo`.
+
+## Trong gói có gì (skill tạo video, bản gấu cũ)
 
 | Thư mục, file | Dùng để làm gì |
 |---|---|
@@ -115,6 +128,7 @@ Khi có bản mới: vào thư mục đó, chạy `git pull`.
 
 ## Lịch sử phiên bản
 
+- **1.7** (27/12/2026): Nhân vật Nợ và Đời thay Bông và Mít (luật, giọng, bộ dựng 1080x1920, kho 59 tiếng thật CC0, mã cảnh các video mới). Món hàng ra ở giây 3 đến 6. Thêm khung "Để vậy thì sao", "Bạn thuộc loại nào".
 - **1.6** (23/12/2026): Có ích là xương sống: tìm hiểu trên mạng trước khi viết (`nghien-cuu-san-pham.md`), 4 khung kịch bản, 7 nhịp, bớt cắt cảnh, lời thoại nối nhau như người nói với người. Thêm sổ học hằng ngày, máy soát kịch bản, máy đo nhịp video, hình giải thích, kịch bản mẫu 15. Kèm thêm 2 skill riêng: tối ưu đăng bài và săn lọc sản phẩm.
 - **1.5** (22/12/2026): Luật kịch bản chặt (bỏ tình tiết thừa, lặp, không dính sản phẩm) và cách nhấn câu bật cười bằng CHOT: dừng, zoom, phụ đề to, nhạc im. Viết lại ví dụ 13 và 14 theo luật này.
 - **1.4** (22/12/2026): Thêm 3 nền: trường quay đồ cổ, trong xe đò, quán hủ tiếu. Thêm ví dụ 13 (cáp sạc, định giá cổ vật) và 14 (cờ vua nam châm, tin nóng vua rớt vô tô hủ tiếu).

@@ -1,0 +1,129 @@
+[
+ [
+  [
+   "M",
+   "Bác sĩ ơi! Nó còn có một phần trăm!",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Tránh ra! Đưa vô phòng cấp pin liền!",
+   {
+    "viec": "hook",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Ông cho nó ăn cục sạc đời nào vậy? Yếu xìu hà.",
+   {
+    "viec": "vi_sao",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Pin cạn thì nạp lẹ, gần tám mươi phần trăm là máy tự nạp chậm lại.",
+   {
+    "viec": "vi_sao",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Máy nóng thì gỡ cái ốp dày ra, đừng để dưới gối.",
+   {
+    "viec": "meo",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Còn cục sạc thì có bộ này: ba mươi oát, chân gập gọn, dây bọc dù.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Sạc luôn cho tui được hông bác sĩ?",
+   {
+    "viec": "cuoi",
+    "cx": "nhõng nhẽo",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Ông thì đi ngủ dùm!",
+   {
+    "viec": "cuoi",
+    "cx": "giận",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Dây này hai đầu đều Type C, coi máy có hợp hông rồi hãy mua nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ",
+    "doc": "Dây này hai đầu đều tai xi, coi máy có hợp hông rồi hãy mua nha."
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Máy đầy pin rồi nè! Ủa, ông đâu?",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Tui còn một phần trăm.",
+   {
+    "viec": "cuoi",
+    "cx": "buồn",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Gửi đứa nào pin đỏ mới chịu kiếm cục sạc! Bộ sạc ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

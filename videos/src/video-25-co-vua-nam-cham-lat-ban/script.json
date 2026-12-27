@@ -1,0 +1,138 @@
+[
+ [
+  [
+   "B",
+   "Bốn nước nữa là ông rửa chén nha!",
+   {
+    "viec": "hook",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Mơ đi nhóc! Tui đánh cờ mười năm rồi!",
+   {
+    "viec": "hook",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Hậu ra đây, tượng ra đây, hai đứa cùng ngó một ô.",
+   {
+    "viec": "vi_sao",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Chiếu hết! Rửa chén đi ông!",
+   {
+    "viec": "cuoi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Ủa? Mới có bốn nước mà!",
+   {
+    "viec": "cuoi",
+    "cx": "sốc",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Muốn đỡ thì đẩy con tốt cột G lên một ô, chặn hậu lại là thoát.",
+   {
+    "viec": "meo",
+    "cx": "thường",
+    "ten": "Nợ",
+    "doc": "Muốn đỡ thì đẩy con tốt cột gờ lên một ô, chặn hậu lại là thoát."
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Lỡ tay! Rớt hết rồi, huề nha!",
+   {
+    "viec": "cuoi",
+    "cx": "tỉnh rụi",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Rớt đâu mà rớt, cờ nam châm mà!",
+   {
+    "viec": "san_pham",
+    "cx": "giận",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Quân bám dính bàn, chơi xong gập lại, bỏ vô túi.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Bàn có mười ba phân, quân nhỏ xíu, để xa em bé nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Ván nữa! Thua tui rửa thêm cái nồi!",
+   {
+    "viec": "cuoi",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Chiếu hết. Lấy cái nồi ra đi.",
+   {
+    "viec": "cuoi",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Gửi đứa hay lật bàn cờ khi sắp thua! Bộ cờ ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

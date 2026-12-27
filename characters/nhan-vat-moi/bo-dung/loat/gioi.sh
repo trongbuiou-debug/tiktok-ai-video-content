@@ -1,0 +1,2 @@
+# gioi.sh SO ten : hạ đỉnh tiếng còn khoảng -2 dBFS, giữ nguyên hình
+cd /home/user/lo/${1}c; ffmpeg -v error -y -i video.mp4 -c:v copy -af "aresample=192000,alimiter=limit=0.8:level=disabled,aresample=48000" -c:a aac -b:a 192k -movflags +faststart v2.mp4 && mv v2.mp4 video.mp4; ffmpeg -hide_banner -i video.mp4 -af loudnorm=print_format=summary -f null - 2>&1 | grep "^Input"; bash ../giao3.sh $1 $2

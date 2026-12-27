@@ -1,0 +1,107 @@
+[
+ [
+  [
+   "B",
+   "Nợ lập hóa đơn! Cái khẩu trang ông đeo năm ngày liền, tính tiền vi khuẩn là bao nhiêu?",
+   {
+    "viec": "hook",
+    "cx": "giận",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Có thấy dơ đâu mà tính!",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Khẩu trang y tế chỉ dùng một lần, ẩm hay dơ là phải thay liền, đeo hoài thành cái khăn lau mặt.",
+   {
+    "viec": "meo",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Thay nhiều thì phải có nhiều, nên có combo hai trăm cái khẩu trang năm đê này.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ",
+    "doc": "Thay nhiều thì phải có nhiều, nên có combo hai trăm cái khẩu trang năm đê này."
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Dành cho người lớn, ngăn bụi mịn, mỗi cái dùng một lần rồi bỏ.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Che kín mũi và miệng, kéo xuống dưới cằm, rồi vắt quai qua tai.",
+   {
+    "viec": "huong_dan",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Đeo cái này đứng giữa khói xe hay hóa chất là yên tâm hả?",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Không đâu, chỗ khói bụi nặng hay hóa chất thì phải dùng loại chuyên dụng nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Rồi, sáng một cái, trưa ướt thay một cái!",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Gửi đứa nào đeo khẩu trang cũ hơn cả hạn bảo hành! Combo ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

@@ -1,0 +1,115 @@
+[
+ [
+  [
+   "B",
+   "Phòng ông tối như hang chuột, bạn tới chơi tưởng vô kho!",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Tui có đèn trần mà, sáng quắc!",
+   {
+    "viec": "hook",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Giờ tui quấn đèn lên rèm, cắm chung ổ với quạt, nồi cơm, máy lạnh luôn!",
+   {
+    "viec": "vi_sao",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Dừng tay! Một ổ gánh nhiều quá là nóng lên rồi chập đó!",
+   {
+    "viec": "vi_sao",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Nhớ ba điều: đừng cắm chung quá nhiều thứ vô một ổ, dây hở thì bỏ, ngủ hay ra khỏi nhà thì tắt đèn.",
+   {
+    "viec": "meo",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Muốn phòng lung linh thì có dây đèn rèm: dài sáu, tám, mười hai hay mười sáu mét, có phích nối.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Treo móc lên thanh trên, thả dây rủ xuống như mưa, rồi cắm phích vô.",
+   {
+    "viec": "huong_dan",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Quấn nó vô rèm vải cho kín luôn hả?",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Để thoáng, đừng bó chặt trong vải, và chọn chiều dài vừa bức tường nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Phòng tui giờ như quán cà phê!",
+   {
+    "viec": "cuoi",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Gửi đứa nào ở phòng tối như hang! Đèn rèm ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

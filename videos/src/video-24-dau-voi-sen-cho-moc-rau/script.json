@@ -1,0 +1,128 @@
+[
+ [
+  [
+   "B",
+   "Ông đứng đây từ hồi nào vậy?",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Từ hôm qua. Chờ nước đầy cái ca.",
+   {
+    "viec": "hook",
+    "cx": "tỉnh rụi",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Coi chừng lưới đầu vòi đóng cặn trắng, nước hết đường ra.",
+   {
+    "viec": "vi_sao",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Tháo ra ngâm giấm chừng một tiếng rồi chà nhẹ thử coi.",
+   {
+    "viec": "meo",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Muốn tia mạnh hơn thì vặn thêm đầu này, một ngàn lỗ nhỏ xíu.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Lỗ nhỏ nên nước bị dồn lại, vọt ra mạnh hơn, như bịt ngón tay đầu ống.",
+   {
+    "viec": "vi_sao",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Để tui mở hết cỡ thử!",
+   {
+    "viec": "cuoi",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Khoan! Từ từ!",
+   {
+    "viec": "cuoi",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Đo ren trước nha: hai mốt hay hai bảy. Nguồn yếu quá thì phải coi lại ống.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Đầy ca rồi! Mất có ba giây!",
+   {
+    "viec": "cuoi",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Còn bộ râu này tính sao đây?",
+   {
+    "viec": "cuoi",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Gửi đứa nào tắm mà nước nhỏ từng giọt! Đầu vòi ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

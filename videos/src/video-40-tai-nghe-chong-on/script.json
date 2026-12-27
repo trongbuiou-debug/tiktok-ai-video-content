@@ -1,0 +1,106 @@
+[
+ [
+  [
+   "B",
+   "Đời ơi! Cháy nhà! Cháy nhà luôn!",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Nợ nói nhỏ chút, tui đang nghe nhạc nè!",
+   {
+    "viec": "hook",
+    "cx": "giận",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Nhạc to trùm tai là hại tai: để âm lượng dưới sáu mươi phần trăm, và nghỉ tai mười phút sau mỗi giờ.",
+   {
+    "viec": "meo",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Muốn nghe rõ mà khỏi vặn to thì có tai nghe chụp tai chống ồn này.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Chụp kín cả tai, gập lại gọn bỏ túi, có mic để nghe điện thoại.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Gập ra, kết nối với điện thoại, chụp lên tai, rồi chỉnh âm lượng vừa phải.",
+   {
+    "viec": "huong_dan",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Chống ồn rồi thì tui nghe được tiếng nhà cháy luôn hả?",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Chống ồn là bớt tiếng ồn thôi, không im hẳn, ngoài đường thì hạ âm lượng cho nghe xe nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Nghe nhạc êm ru luôn!",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Gửi đứa nào gọi ba lần mới quay lại! Tai nghe ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

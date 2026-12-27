@@ -1,0 +1,1 @@
+cd /home/user/lo/$1; ffmpeg -v error -i video.mp4 -f null - && echo giai ma tot; ffmpeg -v error -y -i video.mp4 -vf "fps=0.75,scale=200:-1,tile=9x4" -frames:v 1 fin.jpg; ffmpeg -hide_banner -i video.mp4 -vf blackdetect=d=0.2:pix_th=0.03 -f null - 2>&1 | grep black_start; ffmpeg -v error -y -sseof -0.05 -i video.mp4 -frames:v 1 -s 270x480 cu.jpg

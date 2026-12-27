@@ -1,0 +1,106 @@
+[
+ [
+  [
+   "B",
+   "Phiên tòa mặt Đời bắt đầu! Bị cáo bị tố tội đi ngủ không rửa mặt!",
+   {
+    "viec": "hook",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Oan quá! Mặt tui sạch bong, bóng như đèn dầu!",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Bằng chứng: cả ngày mồ hôi, dầu, bụi bám đầy mặt. Rửa hai lần, sáng và tối, thêm một lần sau khi đổ mồ hôi nhiều.",
+   {
+    "viec": "vi_sao",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Cách rửa: nước ấm, xoa bằng đầu ngón tay nhẹ nhàng, đừng chà, rồi thấm khô bằng khăn mềm.",
+   {
+    "viec": "meo",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Sữa rửa mặt này dành cho da thường đến da dầu nè.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Làm ướt mặt, lấy một lượng vừa đủ, xoa nhẹ, rồi xả sạch.",
+   {
+    "viec": "huong_dan",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Rửa mặt xong khỏi trị mụn luôn hả?",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Không đâu, sữa rửa mặt chỉ làm sạch thôi, da mụn nặng hay kích ứng thì đi khám da liễu nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Con xin nhận án, mai rửa mặt đàng hoàng!",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Gửi đứa nào rửa mặt bằng nước mưa! Sữa rửa mặt ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

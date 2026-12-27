@@ -5,7 +5,12 @@ description: Tự tải và phân tích video từ link TikTok, viết kịch b�
 
 # Video TikTok hoạt hình review sản phẩm
 
-Học từ 11 video mẫu TikTok Shop, học thêm hằng ngày (sổ `so-hoc.md`). Mỗi video gắn 1 sản phẩm, 1 vấn đề, 1 thói quen sai.
+Học từ 14 video mẫu TikTok Shop, học thêm hằng ngày (sổ `so-hoc.md`). Mỗi video gắn 1 sản phẩm, 1 vấn đề, 1 thói quen sai.
+
+## Thay đổi mới nhất (ưu tiên hơn mọi phần bên dưới)
+- **Nhân vật là Nợ và Đời** (người dùng chốt 24/12/2026), thay gấu Bông và Mít. Hồ sơ, giọng và bối cảnh Sài Gòn: `characters/nhan-vat-moi/HO-SO-NHAN-VAT.md`. Bộ dựng: `characters/nhan-vat-moi/bo-dung/HUONG-DAN-DUNG.md`. Phần nhân vật, giọng, bộ dựng gấu bên dưới là bản cũ.
+- **Món hàng choán khung ở giây 3 đến 6** (góp ý 26/12/2026), có tên món và câu nói tên món. Tên món và chữ "Quảng cáo" ghim suốt video. Mọi mốc lộ hàng trễ hơn bên dưới (giây 25 đến 38, 40 đến 65% video) không còn dùng.
+- **Mỗi video một loại phim, một ẩn dụ, một kiểu chuyển cảnh** (góp ý 25/12/2026). Bài học từng video: `so-hoc.md`.
 
 **Luật từ góp ý của người dùng (bắt buộc cho mọi video):**
 0. **Có ích là xương sống, mắc cười là gia vị.** Người coi không mua vẫn phải học được một điều xài được liền. Tìm hiểu trên mạng trước khi viết, nói như người nói với người, không sách vở (mục Viết kịch bản có ích). Luật nào bên dưới chỏi với luật này thì theo luật này.
@@ -48,19 +53,21 @@ Ngân hàng câu hook và cách chọn âm thanh: `hook-va-am-thanh.md`.
 - Hàng là thực phẩm chức năng, thuốc, mỹ phẩm: kiểm tra nhãn cảnh báo bắt buộc trước khi dựng.
 
 ## Viết kịch bản có ích (làm đúng thứ tự này)
-Rút từ 4 video kênh tetzlnzw1mg (`phan-tich/phan-tich-kenh-tetzlnzw1mg.md`). Mẫu lời thoại: `vi-du/kich-ban-15-cap-sac-co-ich.json`.
+Rút từ 7 video kênh tetzlnzw1mg (`phan-tich/phan-tich-kenh-tetzlnzw1mg.md`). Mẫu lời thoại: `vi-du/kich-ban-15-cap-sac-co-ich.json`.
 
 **Bước 1. Tìm hiểu trên mạng.** Làm theo `nghien-cuu-san-pham.md`, ghi ra `video/ten/nghien-cuu.md`. Phải trả lời được 6 câu: người ta hay hỏi gì, vì sao bị vậy, hay làm sai chỗ nào, làm gì được mà khỏi mua, dùng món này sao cho đúng, món này không hợp với ai.
 
 **Bước 2. Viết một câu "người coi được gì".** Ví dụ: "Coi xong biết vì sao dây sạc hư ở cổ và cách rút cho bền". Không viết nổi câu này thì chưa viết thoại.
 
-**Bước 3. Chọn một trong bốn khung.** Bảng 10 kiểu ở mục Mỗi video một kịch bản khác hẳn là lớp áo hài mặc bên ngoài khung.
+**Bước 3. Chọn một trong sáu khung.** Bảng 10 kiểu ở mục Mỗi video một kịch bản khác hẳn là lớp áo hài mặc bên ngoài khung.
 | Khung | Đường đi | Hợp với |
 |---|---|---|
 | Vì sao vậy | Câu hỏi ai cũng thắc mắc → "tại..." → cho thấy bên trong → đổi cách làm → món hàng | đồ hay hư, chuyện hay bị hoài |
 | Làm sai rồi mới biết | Mít làm hết cỡ → bị quê → chỉ đúng một chỗ sai → cách đúng | món cần biết cách dùng |
 | Tự tính cho mình | Công thức dễ → làm mẫu 2, 3 ca → người coi thế số của mình vô → mời bình luận số của họ | cỡ, dung tích, công suất, tiền điện |
 | Đố rồi giải | A hay B? → xét từng cái bằng hình → đáp án hơi bất ngờ → cần thứ gì | món đánh vô một nguyên nhân |
+| Để vậy thì sao | "Điều gì xảy ra nếu..." → cùng một nhân vật, đồng hồ chạy, `thanh_muc()` tụt dần → sáng ra bị gì → đúng bao lâu là đủ → món hàng | món xài quá giờ, để quên, lâu ngày không rửa, không thay |
+| Bạn thuộc loại nào | Có 2 đến 4 loại, mỗi loại một màu → cách tự thử vài giây bằng thứ có sẵn → loại nào nên mua, loại nào không → bình luận loại của mình | món hợp người này mà không hợp người kia, món có nhiều cỡ, nhiều màu |
 
 **Bước 4. Xếp theo 7 nhịp (55 đến 60 giây).**
 | Giây | Việc | `viec` |
@@ -80,12 +87,15 @@ Khai `viec` cho từng câu trong `script.json`, rồi chạy `python scripts/so
 - Một hình cho cả đoạn giải thích. Giữ nguyên khung hình đó, chỉ đổi thứ bên trong theo lời (dây mới, bị giật, sợi đồng đứt). Không nhảy qua ẩn dụ khác giữa chừng.
 - Con số phải đổi ra được việc của người coi: "ba ngón tay", "hai bữa thay một lần". Số lấy từ ngoài thì ghi nguồn bằng nhãn nhỏ.
 - Đi từ thứ thấy được tới thứ không thấy: mặt ngoài sợi dây, rồi `kinh_lup()` soi vô trong.
-- Hàm vẽ sẵn trong `scripts/giai_thich.py`: `the_do` (thẻ đố A/B), `ba_o` (ba ô hiện dần), `kinh_lup` (soi bên trong), `hop_khong` (hợp hay không hợp), `dem_so` (số chạy), `cot` (cột so sánh), `ong_do` (ống đo), `lich` (tờ lịch lật).
+- Hàm vẽ sẵn trong `scripts/giai_thich.py`: `the_do` (thẻ đố A/B), `ba_o` (ba ô hiện dần), `kinh_lup` (soi bên trong), `hop_khong` (hợp hay không hợp), `dem_so` (số chạy), `cot` (cột so sánh), `ong_do` (ống đo), `lich` (tờ lịch lật), `thanh_muc` (thanh tụt theo giờ), `trich_shop` (tô dòng shop ghi), `bo_loai` (phân loại theo màu).
+- **Phân loại thì giữ một bộ màu tới hết phim.** Màu lúc giải thích, lúc tự thử, lúc khuyên mua và lúc mời bình luận phải là một. `bo_loai()` hiện lần đầu lúc chia loại, hiện lại lúc khuyên mua với dấu hợp hoặc không hợp. Cách tự thử phải có nguồn, và chỉ nói là gợi ý khi dính tới sức khỏe.
+- **Nói "shop ghi" thì cho thấy dòng đó.** Dùng `trich_shop()` chép đúng chữ trên trang hàng, tô sáng khi lời nói tới. Số trên hình và số trong lời phải khớp nhau. Mỗi video 1 đến 2 lần.
 
 **Không học theo kênh mẫu mấy chỗ này**
 - Mít và Bông là nhân vật hoạt hình, không được kể như người thật đã xài thử ("mình đeo ba đêm rồi"). Chuyện Mít làm sai là tình huống minh họa.
 - Không tin số liệu của kênh khác. Kênh mẫu nói miếng dán hợp mụn đầu trắng, WebMD lại ghi chỉ dùng cho mụn đã hở miệng. Kiểm tra lại từ đầu.
 - Không khoe "97% người dùng" khi khảo sát chỉ có 33 người.
+- Không gán cho món hàng việc nó không làm. Kênh mẫu nói sợi cáp là thủ phạm chai pin, trong khi máy tự ngừng nhận điện khi đầy; chip E-Marker chỉ báo sợi cáp chịu được dòng bao nhiêu.
 
 ## Dựng video bằng gói này
 Đường dẫn tính từ thư mục chứa SKILL.md. Cài đặt: xem README.md.

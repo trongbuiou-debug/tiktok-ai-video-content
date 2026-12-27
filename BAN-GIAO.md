@@ -4,6 +4,8 @@ Cập nhật ngày 23/12/2026. Viết cho người, hoặc Claude Code, làm ti�
 
 Repo này công khai, nên bản bàn giao không ghi hoa hồng, số liệu tài khoản hay mật khẩu. Những thứ đó nằm trong gói `du-lieu-rieng.zip` ở thư mục project trên Claude (xem mục 5).
 
+> **Cập nhật 27/12/2026:** nhân vật nay là **Nợ và Đời**, bộ dựng ở `characters/nhan-vat-moi/bo-dung/`, món hàng phải ra ở giây 3 đến 6. Đã làm tới video 52. Phần bên dưới viết ngày 23/12, chỗ nào khác thì theo `SKILL.md`, `so-hoc.md` và `so-kich-ban.md`.
+
 ## Bắt đầu nhanh trên máy
 
 ```

@@ -1,0 +1,126 @@
+[
+ [
+  [
+   "M",
+   "Mình chia tay đi! Em cứ chập chờn hoài!",
+   {
+    "viec": "hook",
+    "cx": "buồn",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Trời đất, ông quen ai hồi nào vậy?",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Với sợi dây sạc nè.",
+   {
+    "viec": "cuoi",
+    "cx": "tỉnh rụi",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Tại ông nắm dây mà giựt chớ ai!",
+   {
+    "viec": "vi_sao",
+    "cx": "giận",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Cổ dây bị gập hoài, lõi bên trong đứt từ từ.",
+   {
+    "viec": "vi_sao",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Nhớ nắm đầu cắm mà rút, đừng quấn dây chặt quá.",
+   {
+    "viec": "meo",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Còn hư rồi thì làm quen em này: bọc dù, năm lõi, hai mươi oát.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Trời ơi, em mới! Cưới liền được hông?",
+   {
+    "viec": "cuoi",
+    "cx": "phấn khích",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Coi đầu cắm có hợp máy hông đã!",
+   {
+    "viec": "gioi_han",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Anh hứa hông giựt em nữa đâu.",
+   {
+    "viec": "cuoi",
+    "cx": "nhõng nhẽo",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Ổng vừa giựt đó!",
+   {
+    "viec": "cuoi",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Gửi đứa nào xài dây sạc như người yêu cũ! Dây ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

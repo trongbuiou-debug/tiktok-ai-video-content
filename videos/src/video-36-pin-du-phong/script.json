@@ -1,0 +1,108 @@
+[
+ [
+  [
+   "B",
+   "Vụ án đêm qua: nạn nhân là điện thoại ông Đời, hiện trường còn lại một phần trăm pin.",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Tui đâu có làm gì, nó tự tắt à!",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Hết pin giữa đường thì không bản đồ, không thanh toán, đi mà như người mất trí nhớ.",
+   {
+    "viec": "vi_sao",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Mẹo mang pin dự phòng đi bay: để trong hành lý xách tay, đừng sạc trên máy bay, pin lớn thì hỏi hãng trước.",
+   {
+    "viec": "meo",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Cục pin này ba chục nghìn mili am pe, sạc nhanh hai mươi hai phẩy năm oát, có dây cáp gắn sẵn.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ",
+    "doc": "Cục pin này ba chục nghìn mi li am pe, sạc nhanh hai mươi hai phẩy năm oát, có dây cáp gắn sẵn."
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Cắm dây vô điện thoại, bấm nút nguồn, rồi đi tiếp, khỏi chờ ổ điện.",
+   {
+    "viec": "huong_dan",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Ba chục nghìn lận, sạc cả chục lần luôn hả?",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Không tới vậy đâu, số ghi là dung lượng pin bên trong, sạc thực tế sẽ ít hơn, mà cục này cũng nặng nữa.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ",
+    "doc": "Không tới vậy đâu, số ghi là dung lượng pin bên trong, sạc thực tế sẽ ít hơn, mà cục này cũng nặng nữa."
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Giờ tui hết sợ một phần trăm rồi!",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Gửi đứa nào có pin yếu hơn tình cảm của ông! Pin dự phòng ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

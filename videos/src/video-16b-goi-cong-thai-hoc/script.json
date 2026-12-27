@@ -1,0 +1,148 @@
+[
+ [
+  [
+   "M",
+   "Ủa, sao sáng nay Sài Gòn bị nghiêng vậy?",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Sài Gòn thẳng băng! Cái cổ ông ngủ dậy bị vẹo đó!",
+   {
+    "viec": "vi_sao",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Tại cái gối! Cao quá thì đầu bị gập lên,",
+   {
+    "viec": "vi_sao",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "B",
+   "xẹp quá thì đầu rớt cái bịch!",
+   {
+    "viec": "vi_sao",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Vậy tui kê thêm ba cái quần jean cho vừa!",
+   {
+    "viec": "cuoi",
+    "cx": "tỉnh rụi",
+    "ten": "Đời",
+    "doc": "Vậy tui kê thêm ba cái quần din cho vừa!"
+   }
+  ],
+  [
+   "B",
+   "Trời! Cuốn cái khăn lót dưới cổ còn đỡ hơn!",
+   {
+    "viec": "meo",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Còn hông thì coi cái này: giữa lõm cho đầu nằm, mép nhô lên đỡ cổ.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Trời, nhìn y chang cái yên xe máy của tui!",
+   {
+    "viec": "cuoi",
+    "cx": "sốc",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Ê! Gối để ngủ mà!",
+   {
+    "viec": "cuoi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Đầu vô chỗ lõm, mép sát dưới cổ, đầu ngang lưng là chuẩn.",
+   {
+    "viec": "cach_dung",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Nhớ hỏi shop chiều cao. Mỏi hoài hông bớt thì đi khám nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Cổ thẳng rồi thì đóng tiền nhà đi ông!",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Ui da, Sài Gòn lại nghiêng nữa rồi!",
+   {
+    "viec": "cuoi",
+    "cx": "nhõng nhẽo",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Gửi đứa nào sáng dậy thấy thành phố nghiêng! Combo hai cái ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ",
+    "doc": "Gửi đứa nào sáng dậy thấy thành phố nghiêng! Com bô hai cái ở giỏ hàng nha."
+   }
+  ]
+ ]
+]

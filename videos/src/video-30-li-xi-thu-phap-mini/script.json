@@ -1,0 +1,126 @@
+[
+ [
+  [
+   "B",
+   "Ông lì xì bằng cái bao năm ngoái hả? Trên bao in con ngựa kìa!",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Ngựa chạy nhanh, may mắn tới liền chứ sao!",
+   {
+    "viec": "hook",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Bao cũ in sai con giáp, sai năm, người nhận thấy là mất vui liền.",
+   {
+    "viec": "vi_sao",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Lì xì nhớ ba điều: bao đỏ mới, tiền mới, và đừng mở trước mặt người cho.",
+   {
+    "viec": "meo",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Bao mới thì có bộ lì xì thư pháp mini này: sáu màu, chữ Đại Cát, Phát Tài, Thịnh Vượng.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Mỗi bao một lời chúc: sếp thì Phát Tài, ba má An Khang, bé con Như Ý.",
+   {
+    "viec": "huong_dan",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Bao mini xíu vậy, nhét tiền vô vừa hông?",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Mini thì tiền phải gấp lại, nên coi kích cỡ shop ghi rồi hãy mua nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Lì xì Nợ nè! Bao Phát Tài luôn đó!",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Ủa, trong bao có tờ giấy ghi Đời nợ?",
+   {
+    "viec": "cuoi",
+    "cx": "sốc",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Đừng mở trước mặt người cho chứ!",
+   {
+    "viec": "cuoi",
+    "cx": "nhõng nhẽo",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Gửi đứa nào lì xì bằng lời hứa! Bộ lì xì ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

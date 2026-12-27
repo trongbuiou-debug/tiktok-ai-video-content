@@ -1,0 +1,107 @@
+[
+ [
+  [
+   "B",
+   "Tin nóng! Cái cọ bồn cầu nhà ông Đời đã đi làm ba năm, chưa nghỉ phép ngày nào!",
+   {
+    "viec": "hook",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Có đòi lương đâu mà nghỉ!",
+   {
+    "viec": "hook",
+    "cx": "buồn",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Cọ cũ nhìn vậy mà lông xơ rồi, ố rồi, mùi cũng ở lại luôn.",
+   {
+    "viec": "vi_sao",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Dùng xong xả nước, xịt khử khuẩn, treo cho khô. Sáu tháng thì thay cái mới.",
+   {
+    "viec": "meo",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Thay thì lấy bộ ba trong một này: đầu silicon mềm, cọ nhỏ, có đế đựng luôn.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ",
+    "doc": "Thay thì lấy bộ ba trong một này: đầu si li con mềm, cọ nhỏ, có đế đựng luôn."
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Ba món lận hả? Vậy tui cọ cái nào trước?",
+   {
+    "viec": "huong_dan",
+    "cx": "thường",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Cái cong cọ lòng bồn, cái nhỏ chui vô mấy góc hẹp.",
+   {
+    "viec": "huong_dan",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Nhưng cọ chỉ chà thôi, muốn sạch khuẩn vẫn phải xịt hoặc ngâm nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Vậy cho cái cọ cũ về hưu, có lương hưu luôn!",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Gửi đứa nào xài cọ như cổ vật! Bộ cọ ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

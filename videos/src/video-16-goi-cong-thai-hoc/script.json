@@ -1,0 +1,184 @@
+[
+ [
+  [
+   "M",
+   "Ủa, sao sáng nay Sài Gòn bị nghiêng vậy?",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Sài Gòn thẳng băng! Cái cổ ông ngủ dậy bị vẹo đó!",
+   {
+    "viec": "vi_sao",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Kỳ vậy, tối qua tui nằm gối đàng hoàng mà?",
+   {
+    "viec": "tu_kiem",
+    "cx": "thường",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Thì tại cái gối. Cao quá thì đầu bị đẩy gập tới trước.",
+   {
+    "viec": "vi_sao",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "B",
+   "Còn xẹp quá thì cổ hụt xuống, hông có gì đỡ hết.",
+   {
+    "viec": "vi_sao",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Nằm nghiêng thì vai cao, nên gối phải lấp vừa khoảng đó, cho đầu ngang lưng.",
+   {
+    "viec": "tu_kiem",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Hèn chi tui kê thêm hai cái quần jean mà vẫn mỏi!",
+   {
+    "viec": "cuoi",
+    "cx": "tỉnh rụi",
+    "doc": "Hèn chi tui kê thêm hai cái quần din mà vẫn mỏi!",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Chưa cần mua gì đâu: cuốn cái khăn tắm nhỏ, nhét vô vỏ gối, ngay dưới cổ.",
+   {
+    "viec": "meo",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "B",
+   "Với lại bớt nằm sấp, cổ bị vặn cả đêm đó.",
+   {
+    "viec": "meo",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Mà khăn hay bung lắm, sáng ra nó quấn trên đầu tui!",
+   {
+    "viec": "cuoi",
+    "cx": "nhõng nhẽo",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Vậy coi cái gối này nè: giữa lõm cho đầu nằm, mép nhô lên đỡ cổ.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Trời, nhìn y chang cái yên xe máy của tui!",
+   {
+    "viec": "cuoi",
+    "cx": "sốc",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Một, đặt đầu vô chỗ lõm. Hai, kê mép gối sát dưới cổ.",
+   {
+    "viec": "cach_dung",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "B",
+   "Ba, nhờ ai ngó giùm, đầu ngang lưng là được.",
+   {
+    "viec": "cach_dung",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Nhớ hỏi shop gối cao bao nhiêu nha. Mỏi hoài hông bớt, hay tê tay, thì đi khám.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Cổ thẳng rồi thì đóng tiền nhà đi ông!",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ],
+  [
+   "M",
+   "Ui da, Sài Gòn lại nghiêng nữa rồi!",
+   {
+    "viec": "cuoi",
+    "cx": "nhõng nhẽo",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Gửi đứa nào sáng dậy thấy thành phố nghiêng! Combo hai cái ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ",
+    "doc": "Gửi đứa nào sáng dậy thấy thành phố nghiêng! Com bô hai cái ở giỏ hàng nha."
+   }
+  ]
+ ]
+]

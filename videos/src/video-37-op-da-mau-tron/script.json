@@ -1,0 +1,106 @@
+[
+ [
+  [
+   "M",
+   "Cái ốp này lạ ghê, hổng có lỗ camera, tui chụp hình ra màu đen thui!",
+   {
+    "viec": "hook",
+    "cx": "sốc",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Ông mua ốp cho máy đời mười hai gắn vô máy đời mười sáu đó!",
+   {
+    "viec": "hook",
+    "cx": "giận",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Mua ốp phải biết mẫu máy: vô Cài đặt, Cài đặt chung, Giới thiệu, đọc dòng Tên kiểu máy.",
+   {
+    "viec": "meo",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Biết mẫu rồi thì có ốp da màu trơn này, có nhiều đời máy hãng quả táo để chọn.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Màu trơn, mặt da, thiết kế thời trang, bản mềm ôm sát máy.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Chọn đúng mẫu máy, tháo ốp cũ ra, rồi ấn ốp mới vô từ góc này qua góc kia.",
+   {
+    "viec": "huong_dan",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Ốp đẹp vậy máy khỏi rơi bể luôn hả?",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Ốp giúp đỡ trầy chút chút, chứ ném từ lầu ba xuống vẫn bể nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Giờ ốp vừa khít như in luôn!",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Gửi đứa nào mua ốp theo cảm tính! Ốp ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]

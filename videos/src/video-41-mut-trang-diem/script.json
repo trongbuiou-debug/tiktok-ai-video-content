@@ -1,0 +1,95 @@
+[
+ [
+  [
+   "X",
+   "Tui là cục mút trang điểm của má Đời, tui chưa được tắm từ năm ngoái!",
+   {
+    "viec": "hook",
+    "cx": "buồn",
+    "ten": "Đồ vật"
+   }
+  ],
+  [
+   "M",
+   "Có sao đâu, phấn trên mút vẫn trắng tinh mà!",
+   {
+    "viec": "hook",
+    "cx": "vui",
+    "ten": "Đời"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Mút không giặt thì phấn với dầu bám lại thành ổ vi khuẩn, dặm lên mặt là nổi mụn hoặc ngứa. Giặt sau mỗi lần dùng, nhớ phơi khô.",
+   {
+    "viec": "meo",
+    "cx": "tỉnh rụi",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Muốn đổi mút mới thì có cục mút kháng khuẩn này, bán một cái.",
+   {
+    "viec": "san_pham",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "B",
+   "Làm ẩm mút, bóp bớt nước, rồi vỗ nhẹ nền lên mặt, đừng kéo.",
+   {
+    "viec": "huong_dan",
+    "cx": "vui",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "M",
+   "Kháng khuẩn rồi thì khỏi giặt luôn hả?",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Đời"
+   }
+  ],
+  [
+   "B",
+   "Không đâu, kháng khuẩn là shop ghi, mút vẫn phải giặt, hư hay có mùi thì thay cái mới nha.",
+   {
+    "viec": "gioi_han",
+    "cx": "thường",
+    "ten": "Nợ"
+   }
+  ]
+ ],
+ [
+  [
+   "X",
+   "Cảm ơn nha, tui thơm tho rồi!",
+   {
+    "viec": "cuoi",
+    "cx": "vui",
+    "ten": "Đồ vật"
+   }
+  ],
+  [
+   "B",
+   "Gửi đứa nào có cục mút lâu đời hơn cả bạn! Mút ở giỏ hàng nha.",
+   {
+    "viec": "keu_goi",
+    "cx": "phấn khích",
+    "ten": "Nợ"
+   }
+  ]
+ ]
+]
